@@ -1,141 +1,119 @@
 {
-  "polledAt": "2026-11-29T21:15:23.628072Z",
-  "capturedAt": "2026-11-29T21:13:49.183Z",
+  "polledAt": "2026-11-29T22:15:23.645267Z",
+  "capturedAt": "2026-11-29T22:11:30.481Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 12,
+  "count": 10,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "PINKJAK",
-      "name": "Pinkjak",
-      "address": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+      "symbol": "Haaland",
+      "name": "The Meme King",
+      "address": "iPTMStV6C9ifMygfsKwLeQESdcr59pCpPjJXLqypump",
       "network": 1399811149,
-      "marketCapUsd": 102604.7173552209,
-      "holders": 973,
-      "change24h": 381.3024,
-      "priceUsd": 0.0001026047173552209
+      "marketCapUsd": 35708.66573189426,
+      "holders": 245,
+      "change24h": 24.2214,
+      "priceUsd": 3.5755754036410086e-05
     },
     {
       "rank": 2,
+      "symbol": "Spud",
+      "name": "spud the cub",
+      "address": "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump",
+      "network": 1399811149,
+      "marketCapUsd": 97118.8448746409,
+      "holders": 1303,
+      "change24h": 2950.3969,
+      "priceUsd": 9.905360997027309e-05
+    },
+    {
+      "rank": 3,
       "symbol": "SOLBRO",
       "name": "Sol Bro",
       "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 246950.0460431836,
-      "holders": 1999,
-      "change24h": 793.5953,
-      "priceUsd": 0.0002522889031322969
-    },
-    {
-      "rank": 3,
-      "symbol": "GROKTIMUS",
-      "name": "Groktimus",
-      "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
-      "network": 1399811149,
-      "marketCapUsd": 118644.6607919113,
-      "holders": 1646,
-      "change24h": 199.3621,
-      "priceUsd": 0.0001278922558512117
+      "marketCapUsd": 158714.31635125226,
+      "holders": 1680,
+      "change24h": 5907.0048,
+      "priceUsd": 0.00016214563213796484
     },
     {
       "rank": 4,
       "symbol": "GROKTIMUS",
       "name": "Groktimus",
-      "address": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
+      "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 44465.85554628116,
-      "holders": 1086,
-      "change24h": -3.1708,
-      "priceUsd": 4.579118986907825e-05
+      "marketCapUsd": 147568.5705753264,
+      "holders": 1716,
+      "change24h": 4432.2205,
+      "priceUsd": 0.00015907060502216887
     },
     {
       "rank": 5,
-      "symbol": "PLIM",
-      "name": "PLIMSOLL",
-      "address": "0xd4510d57a0d5dc155bf32541c6db12889d7dad8d",
-      "network": 4663,
-      "marketCapUsd": 36109.36033654056,
-      "holders": 239,
-      "change24h": 1119.5528,
-      "priceUsd": 3.66370540661278e-05
-    },
-    {
-      "rank": 6,
-      "symbol": "Ani",
-      "name": "Ani Grok Companion",
-      "address": "0x8e78cd95ba7efdb290e3b252ebf48f4cb4377777",
-      "network": 56,
-      "marketCapUsd": 34127.73904619915,
-      "holders": 505,
-      "change24h": 3.5565,
-      "priceUsd": 3.412773904619915e-05
-    },
-    {
-      "rank": 7,
       "symbol": "Bully",
       "name": "Bully",
       "address": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
       "network": 1399811149,
-      "marketCapUsd": 134731.0533604856,
-      "holders": 1104,
-      "change24h": 376.1173,
-      "priceUsd": 0.0001412360870706902
+      "marketCapUsd": 148989.79319968706,
+      "holders": 1078,
+      "change24h": 5304.2918,
+      "priceUsd": 0.00015618326198855813
     },
     {
-      "rank": 8,
+      "rank": 6,
       "symbol": "ELON6900",
       "name": "Elon Index 6900",
       "address": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
       "network": 56,
-      "marketCapUsd": 30702.01866942738,
-      "holders": 585,
-      "change24h": -5.5334,
-      "priceUsd": 3.070201866942738e-05
+      "marketCapUsd": 52390.77370616244,
+      "holders": 613,
+      "change24h": 1587.1394,
+      "priceUsd": 5.239077370616244e-05
     },
     {
-      "rank": 9,
+      "rank": 7,
       "symbol": "ELONCOIN",
       "name": "ELONCOIN",
       "address": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
       "network": 56,
-      "marketCapUsd": 40506.01476086678,
-      "holders": 615,
-      "change24h": 34.7549,
-      "priceUsd": 4.050601476086678e-05
+      "marketCapUsd": 35316.9356382238,
+      "holders": 607,
+      "change24h": 759.4997,
+      "priceUsd": 3.53169356382238e-05
     },
     {
-      "rank": 10,
+      "rank": 8,
       "symbol": "DIGGIT",
       "name": "diggit",
       "address": "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump",
       "network": 1399811149,
-      "marketCapUsd": 30355.84153982871,
-      "holders": 508,
-      "change24h": 0.8876,
-      "priceUsd": 3.035584153982871e-05
+      "marketCapUsd": 36569.95318482832,
+      "holders": 499,
+      "change24h": 1571.2032,
+      "priceUsd": 3.6569953184828324e-05
     },
     {
-      "rank": 11,
+      "rank": 9,
+      "symbol": "CSMA",
+      "name": "Chinese Slot Machine Aesthetic",
+      "address": "5ZyZnFDerMbR9nUppZa1NktsRYEYh3Vi78RHAZiMpump",
+      "network": 1399811149,
+      "marketCapUsd": 43547.57358007873,
+      "holders": 207,
+      "change24h": 2208.5299,
+      "priceUsd": 4.6013924428503094e-05
+    },
+    {
+      "rank": 10,
       "symbol": "Fortnite2",
       "name": "Fortnite 2",
       "address": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
       "network": 1399811149,
-      "marketCapUsd": 243796.0792423789,
-      "holders": 3839,
-      "change24h": 692.0431,
-      "priceUsd": 0.0002516262790097432
-    },
-    {
-      "rank": 12,
-      "symbol": "NWO",
-      "name": "NEW WORLD ORDER",
-      "address": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
-      "network": 1399811149,
-      "marketCapUsd": 71766.64275342923,
-      "holders": 357,
-      "change24h": 136.0334,
-      "priceUsd": 7.176682649668072e-05
+      "marketCapUsd": 296848.98857314774,
+      "holders": 4260,
+      "change24h": 12902.2736,
+      "priceUsd": 0.00030638313361267135
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
