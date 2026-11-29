@@ -1,130 +1,163 @@
 {
-  "polledAt": "2026-11-29T07:15:22.907427Z",
-  "capturedAt": "2026-11-29T07:14:40.822Z",
+  "polledAt": "2026-11-29T08:15:23.478177Z",
+  "capturedAt": "2026-11-29T08:11:17.116Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 11,
+  "count": 14,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Samsung",
-      "name": "SAMSUNG",
-      "address": "xGLm6LR8hgK6A5YBtcrcHr98KNuNYVWj5okwBDQpump",
+      "symbol": "cyber",
+      "name": "cyber",
+      "address": "8nr6X5Xg27vDCtDMRGZjf45L6eVUvXz4kc2iYVeMpump",
       "network": 1399811149,
-      "marketCapUsd": 55601.11497066183,
-      "holders": 2573,
-      "change24h": 2167.0134,
-      "priceUsd": 5.560111497066183e-05
+      "marketCapUsd": 79109.99954097465,
+      "holders": 658,
+      "change24h": 2609.7342,
+      "priceUsd": 8.19584558945735e-05
     },
     {
       "rank": 2,
+      "symbol": "COMM",
+      "name": "Commodities",
+      "address": "BNEP64G7suA19SvUZQk38TA83ppfAPBGjSKQzDTcpump",
+      "network": 1399811149,
+      "marketCapUsd": 89539.60438758631,
+      "holders": 2671,
+      "change24h": 3033.7766,
+      "priceUsd": 8.953960438758631e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "GTA 6 Coin",
+      "name": "GTA6",
+      "address": "J7A43SCk1EvUYBz2RSx4ek6LAWSziRoNth3RQ6cXpump",
+      "network": 1399811149,
+      "marketCapUsd": 105590.89989850005,
+      "holders": 2667,
+      "change24h": 3764.2379,
+      "priceUsd": 0.00010559089989850005
+    },
+    {
+      "rank": 4,
+      "symbol": "Anthropic",
+      "name": "Anthropic official",
+      "address": "CbfHccq2ynhKbuv3gr9gWN1iZh81SgXmwZmbbujypump",
+      "network": 1399811149,
+      "marketCapUsd": 54767.070489918864,
+      "holders": 2124,
+      "change24h": 2245.3564,
+      "priceUsd": 5.476707048991887e-05
+    },
+    {
+      "rank": 5,
       "symbol": "EIDOS",
       "name": "Eidos Foundation",
       "address": "0x678030f7cdad53a2283ef5cb66d7d9847b2e7777",
       "network": 56,
-      "marketCapUsd": 140561.1979327126,
-      "holders": 1200,
-      "change24h": 1732.3359,
-      "priceUsd": 0.0001456592724691322
+      "marketCapUsd": 88632.67145957823,
+      "holders": 1159,
+      "change24h": 1620.8705,
+      "priceUsd": 9.184732793738676e-05
     },
     {
-      "rank": 3,
+      "rank": 6,
       "symbol": "PUMPMAN",
       "name": "Pumpman",
       "address": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump",
       "network": 1399811149,
-      "marketCapUsd": 59426.08663206103,
-      "holders": 800,
-      "change24h": 2138.1287,
-      "priceUsd": 6.152328546786845e-05
+      "marketCapUsd": 50727.61239496251,
+      "holders": 817,
+      "change24h": 1604.2249,
+      "priceUsd": 5.251859744237105e-05
     },
     {
-      "rank": 4,
+      "rank": 7,
       "symbol": "Fortnite2",
       "name": "Fortnite 2",
       "address": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
       "network": 1399811149,
-      "marketCapUsd": 224295.32238571323,
-      "holders": 3483,
-      "change24h": 9781.4485,
-      "priceUsd": 0.00023149862691389237
+      "marketCapUsd": 209860.3361593847,
+      "holders": 3473,
+      "change24h": 9705.3161,
+      "priceUsd": 0.0002166000920980291
     },
     {
-      "rank": 5,
+      "rank": 8,
       "symbol": "Cooke",
       "name": "XmasCooke",
       "address": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
       "network": 1399811149,
-      "marketCapUsd": 40698.131068406416,
-      "holders": 202,
-      "change24h": 1843.8402,
-      "priceUsd": 4.069817023411692e-05
+      "marketCapUsd": 38292.03285218361,
+      "holders": 204,
+      "change24h": 1720.5143,
+      "priceUsd": 3.8292069702393534e-05
     },
     {
-      "rank": 6,
+      "rank": 9,
       "symbol": "Charm",
       "name": "Muse Charm",
       "address": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
       "network": 1399811149,
-      "marketCapUsd": 32041.705415492295,
-      "holders": 217,
-      "change24h": 866.4579,
-      "priceUsd": 3.204170606436885e-05
+      "marketCapUsd": 35915.177767455265,
+      "holders": 220,
+      "change24h": 984.5841,
+      "priceUsd": 3.591517849477351e-05
     },
     {
-      "rank": 7,
+      "rank": 10,
       "symbol": "NWO",
       "name": "NEW WORLD ORDER",
       "address": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
       "network": 1399811149,
-      "marketCapUsd": 123345.4438041554,
-      "holders": 317,
-      "change24h": 5993.523,
-      "priceUsd": 0.00012334575960397593
+      "marketCapUsd": 118123.60151499703,
+      "holders": 314,
+      "change24h": 5743.6148,
+      "priceUsd": 0.00011812390394539908
     },
     {
-      "rank": 8,
+      "rank": 11,
       "symbol": "XRP1000",
       "name": "XRP1000",
       "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
       "network": 1399811149,
-      "marketCapUsd": 100097.17743218198,
-      "holders": 515,
-      "change24h": 4446.8655,
-      "priceUsd": 0.0001031334602997851
+      "marketCapUsd": 118433.49359384213,
+      "holders": 527,
+      "change24h": 5188.6695,
+      "priceUsd": 0.00012202597838486435
     },
     {
-      "rank": 9,
+      "rank": 12,
       "symbol": "平头哥",
       "name": "The Honey Badger",
       "address": "0x8a88becb1f8e111e09781ca7bc78fcc1ff6c7777",
       "network": 56,
-      "marketCapUsd": 63584.6223744671,
-      "holders": 653,
-      "change24h": 1727.4686,
-      "priceUsd": 6.35846223744671e-05
+      "marketCapUsd": 46451.63105994855,
+      "holders": 620,
+      "change24h": 1170.6557,
+      "priceUsd": 4.645163105994855e-05
     },
     {
-      "rank": 10,
+      "rank": 13,
       "symbol": "Artcoin",
       "name": "Artcoin",
       "address": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
       "network": 1399811149,
-      "marketCapUsd": 103731.07134034218,
-      "holders": 3411,
-      "change24h": 5101.9175,
-      "priceUsd": 0.0001094892880197077
+      "marketCapUsd": 113977.17785791818,
+      "holders": 3408,
+      "change24h": 5387.8114,
+      "priceUsd": 0.0001203045192819685
     },
     {
-      "rank": 11,
+      "rank": 14,
       "symbol": "BNBunnies",
       "name": "BNBunnies",
       "address": "0x3194e80ab4429407c3cd57e3d3ff2b477bf07777",
       "network": 56,
-      "marketCapUsd": 127289.42577174172,
-      "holders": 774,
-      "change24h": 3186.2004,
-      "priceUsd": 0.00012728942577174172
+      "marketCapUsd": 97299.29585320596,
+      "holders": 746,
+      "change24h": 2375.5716,
+      "priceUsd": 9.729929585320595e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
