@@ -1,64 +1,64 @@
 {
-  "polledAt": "2026-11-29T20:15:26.132448Z",
-  "capturedAt": "2026-11-29T20:15:18.353Z",
+  "polledAt": "2026-11-29T21:15:23.628072Z",
+  "capturedAt": "2026-11-29T21:13:49.183Z",
   "source": "live-fomo",
   "stale": false,
   "count": 12,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Kimchi",
-      "name": "Project Kimchi",
-      "address": "AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
+      "symbol": "PINKJAK",
+      "name": "Pinkjak",
+      "address": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
       "network": 1399811149,
-      "marketCapUsd": 93021.56528002668,
-      "holders": 1852,
-      "change24h": 3216.1296,
-      "priceUsd": 9.618694732191718e-05
+      "marketCapUsd": 102604.7173552209,
+      "holders": 973,
+      "change24h": 381.3024,
+      "priceUsd": 0.0001026047173552209
     },
     {
       "rank": 2,
-      "symbol": "GROKTIMUS",
-      "name": "Groktimus",
-      "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+      "symbol": "SOLBRO",
+      "name": "Sol Bro",
+      "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 127526.8824441387,
-      "holders": 1671,
-      "change24h": 4395.832,
-      "priceUsd": 0.0001374664430029911
+      "marketCapUsd": 246950.0460431836,
+      "holders": 1999,
+      "change24h": 793.5953,
+      "priceUsd": 0.0002522889031322969
     },
     {
       "rank": 3,
       "symbol": "GROKTIMUS",
       "name": "Groktimus",
-      "address": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
+      "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 82974.442366785,
-      "holders": 1298,
-      "change24h": 2068.6866,
-      "priceUsd": 8.544739109678844e-05
+      "marketCapUsd": 118644.6607919113,
+      "holders": 1646,
+      "change24h": 199.3621,
+      "priceUsd": 0.0001278922558512117
     },
     {
       "rank": 4,
+      "symbol": "GROKTIMUS",
+      "name": "Groktimus",
+      "address": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
+      "network": 1399811149,
+      "marketCapUsd": 44465.85554628116,
+      "holders": 1086,
+      "change24h": -3.1708,
+      "priceUsd": 4.579118986907825e-05
+    },
+    {
+      "rank": 5,
       "symbol": "PLIM",
       "name": "PLIMSOLL",
       "address": "0xd4510d57a0d5dc155bf32541c6db12889d7dad8d",
       "network": 4663,
-      "marketCapUsd": 41775.61717286291,
-      "holders": 238,
-      "change24h": 1413.2011,
-      "priceUsd": 4.238611625194655e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "Greg",
-      "name": "Greg",
-      "address": "DscMd4jdHrLbpgkVm4GoTF6hzoF6ENmFoeMZ6NkNWG9d",
-      "network": 1399811149,
-      "marketCapUsd": 38458.94764584192,
-      "holders": 683,
-      "change24h": 994.9126,
-      "priceUsd": 3.973007016075465e-05
+      "marketCapUsd": 36109.36033654056,
+      "holders": 239,
+      "change24h": 1119.5528,
+      "priceUsd": 3.66370540661278e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "Ani Grok Companion",
       "address": "0x8e78cd95ba7efdb290e3b252ebf48f4cb4377777",
       "network": 56,
-      "marketCapUsd": 36158.51919884852,
-      "holders": 514,
-      "change24h": 722.3236,
-      "priceUsd": 3.6158519198848514e-05
+      "marketCapUsd": 34127.73904619915,
+      "holders": 505,
+      "change24h": 3.5565,
+      "priceUsd": 3.412773904619915e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "Bully",
       "address": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
       "network": 1399811149,
-      "marketCapUsd": 96240.94628185315,
-      "holders": 1144,
-      "change24h": 4267.5285,
-      "priceUsd": 0.00010088761515822582
+      "marketCapUsd": 134731.0533604856,
+      "holders": 1104,
+      "change24h": 376.1173,
+      "priceUsd": 0.0001412360870706902
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "Elon Index 6900",
       "address": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
       "network": 56,
-      "marketCapUsd": 50558.938993458,
-      "holders": 607,
-      "change24h": 1239.6892,
-      "priceUsd": 5.0558938993458e-05
+      "marketCapUsd": 30702.01866942738,
+      "holders": 585,
+      "change24h": -5.5334,
+      "priceUsd": 3.070201866942738e-05
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "ELONCOIN",
       "address": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
       "network": 56,
-      "marketCapUsd": 35848.77175642907,
-      "holders": 612,
-      "change24h": 737.1424,
-      "priceUsd": 3.5848771756429074e-05
+      "marketCapUsd": 40506.01476086678,
+      "holders": 615,
+      "change24h": 34.7549,
+      "priceUsd": 4.050601476086678e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "diggit",
       "address": "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump",
       "network": 1399811149,
-      "marketCapUsd": 39541.251804113315,
-      "holders": 494,
-      "change24h": 1834.002,
-      "priceUsd": 3.954125180411331e-05
+      "marketCapUsd": 30355.84153982871,
+      "holders": 508,
+      "change24h": 0.8876,
+      "priceUsd": 3.035584153982871e-05
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Fortnite 2",
       "address": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
       "network": 1399811149,
-      "marketCapUsd": 208394.51815435028,
-      "holders": 3691,
-      "change24h": 8491.5996,
-      "priceUsd": 0.0002150873727159937
+      "marketCapUsd": 243796.0792423789,
+      "holders": 3839,
+      "change24h": 692.0431,
+      "priceUsd": 0.0002516262790097432
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "NEW WORLD ORDER",
       "address": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
       "network": 1399811149,
-      "marketCapUsd": 32448.285616502355,
-      "holders": 338,
-      "change24h": 2146.9143,
-      "priceUsd": 3.2448368693448356e-05
+      "marketCapUsd": 71766.64275342923,
+      "holders": 357,
+      "change24h": 136.0334,
+      "priceUsd": 7.176682649668072e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
