@@ -1,152 +1,174 @@
 {
-  "polledAt": "2026-11-29T09:15:23.415082Z",
-  "capturedAt": "2026-11-29T09:14:57.472Z",
+  "polledAt": "2026-11-29T10:15:24.418114Z",
+  "capturedAt": "2026-11-29T10:11:07.523Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 13,
+  "count": 15,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "TETSUO",
-      "name": "TETSUO",
-      "address": "5RTp2bDzpFvSGNLuq2Avm4tTwE5ZZqPDei5azVFBpump",
+      "symbol": "JENSEN",
+      "name": "Jensen Is Back",
+      "address": "CXddE3naxSS19pcPuTLr5DRsXtHQ3s2Tr8w9AsjCpump",
       "network": 1399811149,
-      "marketCapUsd": 239854.89789767805,
-      "holders": 40,
-      "change24h": 11911.6344,
-      "priceUsd": 0.00023991825170013406
+      "marketCapUsd": 31424.444797732773,
+      "holders": 2668,
+      "change24h": 7.3449,
+      "priceUsd": 3.1424444797732774e-05
     },
     {
       "rank": 2,
+      "symbol": "TVMARE",
+      "name": "Nightmare TV",
+      "address": "HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump",
+      "network": 1399811149,
+      "marketCapUsd": 39010.07010199152,
+      "holders": 589,
+      "change24h": 1939.6499,
+      "priceUsd": 3.901007010199152e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "HAKIMI",
+      "name": "The Greedy Cat",
+      "address": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
+      "network": 1399811149,
+      "marketCapUsd": 124459.24143993844,
+      "holders": 807,
+      "change24h": 4244.8889,
+      "priceUsd": 0.0001245861418740145
+    },
+    {
+      "rank": 4,
       "symbol": "凌龙",
       "name": "Linglong",
       "address": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
       "network": 1399811149,
-      "marketCapUsd": 42893.228446129804,
-      "holders": 704,
-      "change24h": 1611.5638,
-      "priceUsd": 4.496228622129805e-05
+      "marketCapUsd": 70787.90021570449,
+      "holders": 1143,
+      "change24h": 2886.4926,
+      "priceUsd": 7.420252440313499e-05
     },
     {
-      "rank": 3,
+      "rank": 5,
       "symbol": "EIDOS",
       "name": "Eidos Foundation",
       "address": "0x678030f7cdad53a2283ef5cb66d7d9847b2e7777",
       "network": 56,
-      "marketCapUsd": 124316.8799474991,
-      "holders": 1184,
-      "change24h": 1893.1464,
-      "priceUsd": 0.0001288257823290146
+      "marketCapUsd": 112310.89675940391,
+      "holders": 1208,
+      "change24h": 1969.9788,
+      "priceUsd": 0.00011638434897347555
     },
     {
-      "rank": 4,
+      "rank": 6,
       "symbol": "PUMPMAN",
       "name": "Pumpman",
       "address": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump",
       "network": 1399811149,
-      "marketCapUsd": 45288.2748182184,
-      "holders": 794,
-      "change24h": 1373.9694,
-      "priceUsd": 4.688721904588744e-05
+      "marketCapUsd": 35932.95991919719,
+      "holders": 793,
+      "change24h": 1092.5721,
+      "priceUsd": 3.720160614333533e-05
     },
     {
-      "rank": 5,
+      "rank": 7,
       "symbol": "AI",
       "name": "All Inu",
       "address": "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump",
       "network": 1399811149,
-      "marketCapUsd": 67694.93467323274,
-      "holders": 674,
-      "change24h": 3646.4393,
-      "priceUsd": 6.975847183593566e-05
+      "marketCapUsd": 51040.93610723056,
+      "holders": 649,
+      "change24h": 2373.1263,
+      "priceUsd": 5.2596811284373796e-05
     },
     {
-      "rank": 6,
+      "rank": 8,
       "symbol": "Fortnite2",
       "name": "Fortnite 2",
       "address": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
       "network": 1399811149,
-      "marketCapUsd": 245476.90688509986,
-      "holders": 3543,
-      "change24h": 10506.6313,
-      "priceUsd": 0.00025336050447794076
+      "marketCapUsd": 214731.60969601158,
+      "holders": 3554,
+      "change24h": 9246.7915,
+      "priceUsd": 0.0002216278674756356
     },
     {
-      "rank": 7,
+      "rank": 9,
       "symbol": "Cooke",
       "name": "XmasCooke",
       "address": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
       "network": 1399811149,
-      "marketCapUsd": 35538.138357268166,
-      "holders": 216,
-      "change24h": 1595.7464,
-      "priceUsd": 3.553817255727692e-05
+      "marketCapUsd": 38039.048167432,
+      "holders": 217,
+      "change24h": 1711.6808,
+      "priceUsd": 3.803908477418296e-05
     },
     {
-      "rank": 8,
+      "rank": 10,
       "symbol": "Charm",
       "name": "Muse Charm",
       "address": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
       "network": 1399811149,
-      "marketCapUsd": 41374.559115170865,
-      "holders": 230,
-      "change24h": 1200.6689,
-      "priceUsd": 4.137455995304704e-05
+      "marketCapUsd": 41605.04512407443,
+      "holders": 228,
+      "change24h": 1156.3874,
+      "priceUsd": 4.160504596661817e-05
     },
     {
-      "rank": 9,
+      "rank": 11,
       "symbol": "NWO",
       "name": "NEW WORLD ORDER",
       "address": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
       "network": 1399811149,
-      "marketCapUsd": 125084.77830586249,
-      "holders": 328,
-      "change24h": 5562.5961,
-      "priceUsd": 0.00012508509855887974
+      "marketCapUsd": 142312.75404552,
+      "holders": 381,
+      "change24h": 6300.7258,
+      "priceUsd": 0.00014231311840711135
     },
     {
-      "rank": 10,
+      "rank": 12,
       "symbol": "XRP1000",
       "name": "XRP1000",
       "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
       "network": 1399811149,
-      "marketCapUsd": 129938.58764238028,
-      "holders": 565,
-      "change24h": 5752.6852,
-      "priceUsd": 0.00013388006049526276
+      "marketCapUsd": 134367.6434901079,
+      "holders": 578,
+      "change24h": 6035.6648,
+      "priceUsd": 0.0001384434644508501
     },
     {
-      "rank": 11,
+      "rank": 13,
       "symbol": "平头哥",
       "name": "The Honey Badger",
       "address": "0x8a88becb1f8e111e09781ca7bc78fcc1ff6c7777",
       "network": 56,
-      "marketCapUsd": 54528.77537104784,
-      "holders": 621,
-      "change24h": 1522.255,
-      "priceUsd": 5.452877537104784e-05
+      "marketCapUsd": 60895.93910546157,
+      "holders": 618,
+      "change24h": 1625.2799,
+      "priceUsd": 6.089593910546157e-05
     },
     {
-      "rank": 12,
+      "rank": 14,
       "symbol": "Artcoin",
       "name": "Artcoin",
       "address": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
       "network": 1399811149,
-      "marketCapUsd": 122869.11537854622,
-      "holders": 3362,
-      "change24h": 5300.748,
-      "priceUsd": 0.0001296900847873539
+      "marketCapUsd": 116774.01223012799,
+      "holders": 3319,
+      "change24h": 5344.0102,
+      "priceUsd": 0.000123256617421119
     },
     {
-      "rank": 13,
+      "rank": 15,
       "symbol": "BNBunnies",
       "name": "BNBunnies",
       "address": "0x3194e80ab4429407c3cd57e3d3ff2b477bf07777",
       "network": 56,
-      "marketCapUsd": 134815.06915066927,
-      "holders": 809,
-      "change24h": 3514.4962,
-      "priceUsd": 0.00013481506915066926
+      "marketCapUsd": 121762.85079068328,
+      "holders": 801,
+      "change24h": 2994.9009,
+      "priceUsd": 0.00012176285079068328
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
