@@ -1,53 +1,53 @@
 {
-  "polledAt": "2026-11-30T15:15:25.871650Z",
-  "capturedAt": "2026-11-30T15:14:17.834Z",
+  "polledAt": "2026-11-30T16:15:27.647629Z",
+  "capturedAt": "2026-11-30T16:11:07.108Z",
   "source": "live-fomo",
   "stale": false,
   "count": 12,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "Pikachu",
+      "name": "Pikachu",
+      "address": "0xeb88d8e07f867d0da7fcf0701184811560317777",
+      "network": 56,
+      "marketCapUsd": 233060.46066960736,
+      "holders": 1096,
+      "change24h": 7194.16,
+      "priceUsd": 0.00023306046066960735
+    },
+    {
+      "rank": 2,
       "symbol": "TCC",
       "name": "Trading Card Coin",
       "address": "0x5dca35e149721d7fa598fdb6f239f5e3e4227777",
       "network": 56,
-      "marketCapUsd": 633059.1572103321,
-      "holders": 1020,
-      "change24h": 1619.3102,
-      "priceUsd": 0.0006330591572103322
-    },
-    {
-      "rank": 2,
-      "symbol": "INFINITE",
-      "name": "FORTNITE INFINITE",
-      "address": "Fu1qKCAtSg9ZPuNSG7RY64kriAXWAx2UDx42NFQqpump",
-      "network": 1399811149,
-      "marketCapUsd": 138984.10601242952,
-      "holders": 1745,
-      "change24h": 4023.8925,
-      "priceUsd": 0.00014031054458418728
+      "marketCapUsd": 1395949.098276441,
+      "holders": 1728,
+      "change24h": 41963.9776,
+      "priceUsd": 0.001395949098276441
     },
     {
       "rank": 3,
       "symbol": "INFINITE",
       "name": "FORTNITE INFINITE",
-      "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "address": "Fu1qKCAtSg9ZPuNSG7RY64kriAXWAx2UDx42NFQqpump",
       "network": 1399811149,
-      "marketCapUsd": 283354.2143433594,
-      "holders": 2521,
-      "change24h": 14980.3278,
-      "priceUsd": 0.0002943332446029712
+      "marketCapUsd": 103535.19358022332,
+      "holders": 1563,
+      "change24h": 3015.2476,
+      "priceUsd": 0.00010452331429588953
     },
     {
       "rank": 4,
-      "symbol": "红羊",
-      "name": "红羊",
-      "address": "0x9e5d41757d9712fcce288c7cfe9467ba8d1b7777",
-      "network": 56,
-      "marketCapUsd": 136087.05983058224,
-      "holders": 1271,
-      "change24h": 26.0615,
-      "priceUsd": 0.00013608705983058223
+      "symbol": "INFINITE",
+      "name": "FORTNITE INFINITE",
+      "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "network": 1399811149,
+      "marketCapUsd": 256387.28318291617,
+      "holders": 2485,
+      "change24h": 11930.7045,
+      "priceUsd": 0.00026632216854552475
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "汇金财富 1092924034",
       "address": "0xd68bbccde9ac5fafd2725a2a2e745f432d2e7777",
       "network": 56,
-      "marketCapUsd": 177113.01557136755,
-      "holders": 1882,
-      "change24h": 143.4951,
-      "priceUsd": 0.00017783359369906928
+      "marketCapUsd": 161661.8652391369,
+      "holders": 2091,
+      "change24h": 106.7073,
+      "priceUsd": 0.0001623195809005127
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "one",
       "address": "0xd865a4ad63303f815a96f0e094131d7a9d857777",
       "network": 56,
-      "marketCapUsd": 61115.1377000964,
-      "holders": 546,
-      "change24h": 1882.7384,
-      "priceUsd": 6.151754289025966e-05
+      "marketCapUsd": 46178.15204238329,
+      "holders": 493,
+      "change24h": 1112.8062,
+      "priceUsd": 4.648220646741282e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "りくくん",
       "address": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
       "network": 1399811149,
-      "marketCapUsd": 110641.54286722395,
-      "holders": 1088,
-      "change24h": 4225.1806,
-      "priceUsd": 0.00011562074335106466
+      "marketCapUsd": 62515.06412236989,
+      "holders": 1044,
+      "change24h": 2607.5064,
+      "priceUsd": 6.53284290616042e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "Normal People Coin",
       "address": "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
       "network": 1399811149,
-      "marketCapUsd": 58430.221854453266,
-      "holders": 675,
-      "change24h": 2453.1795,
-      "priceUsd": 6.0778539568087475e-05
+      "marketCapUsd": 55343.208299784696,
+      "holders": 660,
+      "change24h": 2255.0153,
+      "priceUsd": 5.7567458563688614e-05
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "The Elf on the Shelf",
       "address": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
       "network": 1399811149,
-      "marketCapUsd": 58625.6322604171,
-      "holders": 202,
-      "change24h": 2753.6873,
-      "priceUsd": 5.862563244075183e-05
+      "marketCapUsd": 48289.57959993964,
+      "holders": 207,
+      "change24h": 2218.864,
+      "priceUsd": 4.828957974848027e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "fish + duck",
       "address": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
       "network": 1399811149,
-      "marketCapUsd": 242485.10043419938,
-      "holders": 2730,
-      "change24h": 11687.9581,
-      "priceUsd": 0.000251015601252306
+      "marketCapUsd": 410117.4429750422,
+      "holders": 2971,
+      "change24h": 20174.7663,
+      "priceUsd": 0.00042454516317951615
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Sol Bro",
       "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 90793.79139146561,
-      "holders": 1593,
-      "change24h": 3290.086,
-      "priceUsd": 9.275769471134335e-05
+      "marketCapUsd": 60735.35205012073,
+      "holders": 1546,
+      "change24h": 2143.7604,
+      "priceUsd": 6.204908373105992e-05
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "Groktimus",
       "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 146503.28931225356,
-      "holders": 1731,
-      "change24h": 4463.0871,
-      "priceUsd": 0.00015792261657133255
+      "marketCapUsd": 96783.27995730694,
+      "holders": 1691,
+      "change24h": 3054.1406,
+      "priceUsd": 0.00010432713752001292
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
