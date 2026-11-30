@@ -1,75 +1,75 @@
 {
-  "polledAt": "2026-11-30T06:15:26.801612Z",
-  "capturedAt": "2026-11-30T06:15:26.750Z",
+  "polledAt": "2026-11-30T07:15:25.787657Z",
+  "capturedAt": "2026-11-30T07:12:59.977Z",
   "source": "live-fomo",
   "stale": false,
   "count": 12,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "NPC",
-      "name": "Normal People Coin",
-      "address": "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
+      "symbol": "GTAVI",
+      "name": "Official Grand Theft Auto VI",
+      "address": "B7D9ksXpUqyhE4vq52JQSAFCEDccSDby5gQPBaMRpump",
       "network": 1399811149,
-      "marketCapUsd": 53273.56646034077,
-      "holders": 811,
-      "change24h": 2657.5381,
-      "priceUsd": 5.5405134500101034e-05
+      "marketCapUsd": 37763.219835182506,
+      "holders": 2719,
+      "change24h": 15.5718,
+      "priceUsd": 3.7763219835182506e-05
     },
     {
       "rank": 2,
-      "symbol": "FOMO",
-      "name": "FomoFamily | Offical Team",
-      "address": "Bov3pFPRnw4LMthUqRidTs886wLk96K8RYmVeYiwpump",
-      "network": 1399811149,
-      "marketCapUsd": 88659.91424264264,
-      "holders": 2691,
-      "change24h": 2265.1542,
-      "priceUsd": 8.865991424264264e-05
+      "symbol": "MemeMode",
+      "name": "Meme Mode",
+      "address": "0x91255b818559cf841886958c2b7a9a7ba0a67777",
+      "network": 56,
+      "marketCapUsd": 129396.25355334717,
+      "holders": 769,
+      "change24h": 312.5686,
+      "priceUsd": 0.00012939625355334717
     },
     {
       "rank": 3,
-      "symbol": "BASKET",
-      "name": "Basket",
-      "address": "HzAa6i8t6wQRKrtb6SFoiMVUCknFmaCLsg55xPmSpump",
+      "symbol": "Rockstar",
+      "name": "Rockstar Games",
+      "address": "BwPQhW8h318dCBDJEJz3kuKxJzRPNNpnduJNAuogpump",
       "network": 1399811149,
-      "marketCapUsd": 74262.40425420328,
-      "holders": 2744,
-      "change24h": 2366.3696,
-      "priceUsd": 7.426240425420329e-05
+      "marketCapUsd": 46386.845631704,
+      "holders": 2672,
+      "change24h": 1558.8025,
+      "priceUsd": 4.6386845631704e-05
     },
     {
       "rank": 4,
-      "symbol": "TikTok",
-      "name": "Tiktok Coin",
-      "address": "FDCNioVJS8GFRe332dQZJ5XX4Wxs6D9rwp4pb4uMpump",
-      "network": 1399811149,
-      "marketCapUsd": 102736.6859842117,
-      "holders": 1974,
-      "change24h": 4018.9496,
-      "priceUsd": 0.0001027366859842117
+      "symbol": "ElonCoin",
+      "name": "ElonCoin",
+      "address": "0x60efd96151a2f2ef2f2c4cf1a110583ae1017777",
+      "network": 56,
+      "marketCapUsd": 33305.65042753741,
+      "holders": 551,
+      "change24h": 467.8084,
+      "priceUsd": 3.330565042753741e-05
     },
     {
       "rank": 5,
-      "symbol": "学中文能飞",
-      "name": "学中文能飞",
-      "address": "0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777",
-      "network": 56,
-      "marketCapUsd": 41997.38669038908,
-      "holders": 864,
-      "change24h": 1178.9325,
-      "priceUsd": 4.1997386690389085e-05
-    },
-    {
-      "rank": 6,
       "symbol": "fuck",
       "name": "fish + duck",
       "address": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
       "network": 1399811149,
-      "marketCapUsd": 137784.09068708622,
-      "holders": 2210,
-      "change24h": 6566.8256,
-      "priceUsd": 0.00014262727575931722
+      "marketCapUsd": 148771.8265783229,
+      "holders": 2222,
+      "change24h": 6730.6838,
+      "priceUsd": 0.00015400133578243727
+    },
+    {
+      "rank": 6,
+      "symbol": "MERX",
+      "name": "Merx",
+      "address": "0x944df824e87964fb3e46e245c626147d15404ac7",
+      "network": 4663,
+      "marketCapUsd": 36959.76528003431,
+      "holders": 338,
+      "change24h": 1167.508,
+      "priceUsd": 3.737553891426573e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "Sol Bro",
       "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 63936.91867832961,
-      "holders": 1511,
-      "change24h": 2721.0123,
-      "priceUsd": 6.531919960208501e-05
+      "marketCapUsd": 73314.80891751048,
+      "holders": 1512,
+      "change24h": 2623.1089,
+      "priceUsd": 7.489983465679115e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "Groktimus",
       "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 132390.02826207603,
-      "holders": 1727,
-      "change24h": 4506.5326,
-      "priceUsd": 0.00014270928502184158
+      "marketCapUsd": 176357.3693228876,
+      "holders": 1771,
+      "change24h": 5002.2718,
+      "priceUsd": 0.00019010369900805915
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "Bully",
       "address": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
       "network": 1399811149,
-      "marketCapUsd": 196160.37745489774,
-      "holders": 1162,
-      "change24h": 7935.279,
-      "priceUsd": 0.00020564720824370263
+      "marketCapUsd": 206327.8897300192,
+      "holders": 1221,
+      "change24h": 8715.2849,
+      "priceUsd": 0.00021630644810289953
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "Elon Index 6900",
       "address": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
       "network": 56,
-      "marketCapUsd": 94225.7444501687,
-      "holders": 712,
-      "change24h": 2458.2201,
-      "priceUsd": 9.422574445016869e-05
+      "marketCapUsd": 115732.60714595148,
+      "holders": 720,
+      "change24h": 2936.3605,
+      "priceUsd": 0.00011573260714595148
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "ELONCOIN",
       "address": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
       "network": 56,
-      "marketCapUsd": 31139.45288873883,
-      "holders": 544,
-      "change24h": 630.6924,
-      "priceUsd": 3.113945288873883e-05
+      "marketCapUsd": 45791.12840242522,
+      "holders": 575,
+      "change24h": 903.6674,
+      "priceUsd": 4.5791128402425224e-05
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "CryptographyIncidentReviewGroup",
       "address": "D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p",
       "network": 1399811149,
-      "marketCapUsd": 40560.04305216222,
-      "holders": 367,
-      "change24h": 1766.4254,
-      "priceUsd": 4.1844092691712454e-05
+      "marketCapUsd": 47307.80424123826,
+      "holders": 378,
+      "change24h": 2213.5182,
+      "priceUsd": 4.8805474470674485e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
