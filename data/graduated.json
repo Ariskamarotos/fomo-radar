@@ -1,64 +1,64 @@
 {
-  "polledAt": "2026-11-30T05:15:24.428675Z",
-  "capturedAt": "2026-11-30T05:15:24.405Z",
+  "polledAt": "2026-11-30T06:15:26.801612Z",
+  "capturedAt": "2026-11-30T06:15:26.750Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 13,
+  "count": 12,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Coinbase",
-      "name": "Coinbase official",
-      "address": "6qHYXXB1UnbcF688FSivzue2AJ3SvFJn3GCHWmQDpump",
+      "symbol": "NPC",
+      "name": "Normal People Coin",
+      "address": "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
       "network": 1399811149,
-      "marketCapUsd": 47118.130928167295,
-      "holders": 1890,
-      "change24h": 2257.8996,
-      "priceUsd": 4.711813092816729e-05
+      "marketCapUsd": 53273.56646034077,
+      "holders": 811,
+      "change24h": 2657.5381,
+      "priceUsd": 5.5405134500101034e-05
     },
     {
       "rank": 2,
-      "symbol": "Anthropic",
-      "name": "Anthropic | Official Team",
-      "address": "SoD6UBdae91TCiwKjukDeiG1TCMYQwLnjuEqwA4pump",
+      "symbol": "FOMO",
+      "name": "FomoFamily | Offical Team",
+      "address": "Bov3pFPRnw4LMthUqRidTs886wLk96K8RYmVeYiwpump",
       "network": 1399811149,
-      "marketCapUsd": 35366.83068407226,
-      "holders": 256,
-      "change24h": 3020.9496,
-      "priceUsd": 3.5366830684072255e-05
+      "marketCapUsd": 88659.91424264264,
+      "holders": 2691,
+      "change24h": 2265.1542,
+      "priceUsd": 8.865991424264264e-05
     },
     {
       "rank": 3,
-      "symbol": "Coin",
-      "name": "The last coin",
-      "address": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
+      "symbol": "BASKET",
+      "name": "Basket",
+      "address": "HzAa6i8t6wQRKrtb6SFoiMVUCknFmaCLsg55xPmSpump",
       "network": 1399811149,
-      "marketCapUsd": 66219.08656626748,
-      "holders": 1089,
-      "change24h": 2184.415,
-      "priceUsd": 6.776725520242538e-05
+      "marketCapUsd": 74262.40425420328,
+      "holders": 2744,
+      "change24h": 2366.3696,
+      "priceUsd": 7.426240425420329e-05
     },
     {
       "rank": 4,
+      "symbol": "TikTok",
+      "name": "Tiktok Coin",
+      "address": "FDCNioVJS8GFRe332dQZJ5XX4Wxs6D9rwp4pb4uMpump",
+      "network": 1399811149,
+      "marketCapUsd": 102736.6859842117,
+      "holders": 1974,
+      "change24h": 4018.9496,
+      "priceUsd": 0.0001027366859842117
+    },
+    {
+      "rank": 5,
       "symbol": "学中文能飞",
       "name": "学中文能飞",
       "address": "0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777",
       "network": 56,
-      "marketCapUsd": 51923.541285237225,
-      "holders": 687,
-      "change24h": 1122.7519,
-      "priceUsd": 5.1923541285237224e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "TikTok",
-      "name": "Tiktok Coin",
-      "address": "2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK",
-      "network": 1399811149,
-      "marketCapUsd": 32702.86127286302,
-      "holders": 1922,
-      "change24h": 1504.2743,
-      "priceUsd": 3.3257023585926754e-05
+      "marketCapUsd": 41997.38669038908,
+      "holders": 864,
+      "change24h": 1178.9325,
+      "priceUsd": 4.1997386690389085e-05
     },
     {
       "rank": 6,
@@ -66,87 +66,76 @@
       "name": "fish + duck",
       "address": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
       "network": 1399811149,
-      "marketCapUsd": 93606.65769249918,
-      "holders": 2169,
-      "change24h": 4695.4427,
-      "priceUsd": 9.689698217725655e-05
+      "marketCapUsd": 137784.09068708622,
+      "holders": 2210,
+      "change24h": 6566.8256,
+      "priceUsd": 0.00014262727575931722
     },
     {
       "rank": 7,
-      "symbol": "MERX",
-      "name": "Merx",
-      "address": "0x944df824e87964fb3e46e245c626147d15404ac7",
-      "network": 4663,
-      "marketCapUsd": 37017.80220810904,
-      "holders": 337,
-      "change24h": 1153.389,
-      "priceUsd": 3.7434228720526305e-05
-    },
-    {
-      "rank": 8,
       "symbol": "SOLBRO",
       "name": "Sol Bro",
       "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 58867.17598234848,
-      "holders": 1538,
-      "change24h": 2270.9321,
-      "priceUsd": 6.013985186473085e-05
+      "marketCapUsd": 63936.91867832961,
+      "holders": 1511,
+      "change24h": 2721.0123,
+      "priceUsd": 6.531919960208501e-05
     },
     {
-      "rank": 9,
+      "rank": 8,
       "symbol": "GROKTIMUS",
       "name": "Groktimus",
       "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 187500.5008892506,
-      "holders": 1703,
-      "change24h": 5954.1406,
-      "priceUsd": 0.00020211539172854112
+      "marketCapUsd": 132390.02826207603,
+      "holders": 1727,
+      "change24h": 4506.5326,
+      "priceUsd": 0.00014270928502184158
     },
     {
-      "rank": 10,
+      "rank": 9,
       "symbol": "Bully",
       "name": "Bully",
       "address": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
       "network": 1399811149,
-      "marketCapUsd": 190801.6837764324,
-      "holders": 1187,
-      "change24h": 7811.6276,
-      "priceUsd": 0.00020002935392458802
+      "marketCapUsd": 196160.37745489774,
+      "holders": 1162,
+      "change24h": 7935.279,
+      "priceUsd": 0.00020564720824370263
     },
     {
-      "rank": 11,
+      "rank": 10,
       "symbol": "ELON6900",
       "name": "Elon Index 6900",
       "address": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
       "network": 56,
-      "marketCapUsd": 117025.66787440355,
-      "holders": 732,
-      "change24h": 2975.542,
-      "priceUsd": 0.00011702566787440354
+      "marketCapUsd": 94225.7444501687,
+      "holders": 712,
+      "change24h": 2458.2201,
+      "priceUsd": 9.422574445016869e-05
     },
     {
-      "rank": 12,
+      "rank": 11,
       "symbol": "ELONCOIN",
       "name": "ELONCOIN",
       "address": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
       "network": 56,
-      "marketCapUsd": 35693.51473273928,
-      "holders": 560,
-      "change24h": 715.7105,
-      "priceUsd": 3.569351473273928e-05
+      "marketCapUsd": 31139.45288873883,
+      "holders": 544,
+      "change24h": 630.6924,
+      "priceUsd": 3.113945288873883e-05
     },
     {
-      "rank": 13,
+      "rank": 12,
       "symbol": "CIRG",
       "name": "CryptographyIncidentReviewGroup",
       "address": "D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p",
       "network": 1399811149,
-      "marketCapUsd": 35721.65023471245,
-      "holders": 390,
-      "change24h": 1815.9708,
-      "priceUsd": 3.685252605871079e-05
+      "marketCapUsd": 40560.04305216222,
+      "holders": 367,
+      "change24h": 1766.4254,
+      "priceUsd": 4.1844092691712454e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
