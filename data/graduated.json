@@ -1,119 +1,119 @@
 {
-  "polledAt": "2026-11-30T14:15:25.055940Z",
-  "capturedAt": "2026-11-30T14:12:23.871Z",
+  "polledAt": "2026-11-30T15:15:25.871650Z",
+  "capturedAt": "2026-11-30T15:14:17.834Z",
   "source": "live-fomo",
   "stale": false,
   "count": 12,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "TCC",
+      "name": "Trading Card Coin",
+      "address": "0x5dca35e149721d7fa598fdb6f239f5e3e4227777",
+      "network": 56,
+      "marketCapUsd": 633059.1572103321,
+      "holders": 1020,
+      "change24h": 1619.3102,
+      "priceUsd": 0.0006330591572103322
+    },
+    {
+      "rank": 2,
       "symbol": "INFINITE",
       "name": "FORTNITE INFINITE",
       "address": "Fu1qKCAtSg9ZPuNSG7RY64kriAXWAx2UDx42NFQqpump",
       "network": 1399811149,
-      "marketCapUsd": 220355.69402548106,
-      "holders": 1326,
-      "change24h": 4229.6957,
-      "priceUsd": 0.0002224587030515496
-    },
-    {
-      "rank": 2,
-      "symbol": "HULKED",
-      "name": "HULK FUCKS",
-      "address": "TBBW3sWwV8hCCo3dYS6ep2naoTBF5bRFxiS9eqipump",
-      "network": 1399811149,
-      "marketCapUsd": 39736.329665291,
-      "holders": 232,
-      "change24h": 1551.2964,
-      "priceUsd": 3.977938012109981e-05
+      "marketCapUsd": 138984.10601242952,
+      "holders": 1745,
+      "change24h": 4023.8925,
+      "priceUsd": 0.00014031054458418728
     },
     {
       "rank": 3,
-      "symbol": "Marvin",
-      "name": "Marvin the Martian",
-      "address": "0x1824b7edf5f3f8bbf18925244130c979ebaa7777",
-      "network": 56,
-      "marketCapUsd": 60341.79654200263,
-      "holders": 182,
-      "change24h": 1206.2856,
-      "priceUsd": 6.034179654200263e-05
+      "symbol": "INFINITE",
+      "name": "FORTNITE INFINITE",
+      "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "network": 1399811149,
+      "marketCapUsd": 283354.2143433594,
+      "holders": 2521,
+      "change24h": 14980.3278,
+      "priceUsd": 0.0002943332446029712
     },
     {
       "rank": 4,
+      "symbol": "红羊",
+      "name": "红羊",
+      "address": "0x9e5d41757d9712fcce288c7cfe9467ba8d1b7777",
+      "network": 56,
+      "marketCapUsd": 136087.05983058224,
+      "holders": 1271,
+      "change24h": 26.0615,
+      "priceUsd": 0.00013608705983058223
+    },
+    {
+      "rank": 5,
       "symbol": "汇金财富",
       "name": "汇金财富 1092924034",
       "address": "0xd68bbccde9ac5fafd2725a2a2e745f432d2e7777",
       "network": 56,
-      "marketCapUsd": 252287.76051953097,
-      "holders": 1558,
-      "change24h": 230.2384,
-      "priceUsd": 0.00025331418447561776
+      "marketCapUsd": 177113.01557136755,
+      "holders": 1882,
+      "change24h": 143.4951,
+      "priceUsd": 0.00017783359369906928
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "ONE",
       "name": "one",
       "address": "0xd865a4ad63303f815a96f0e094131d7a9d857777",
       "network": 56,
-      "marketCapUsd": 69933.78652819415,
-      "holders": 575,
-      "change24h": 2421.7599,
-      "priceUsd": 7.039425703886879e-05
+      "marketCapUsd": 61115.1377000964,
+      "holders": 546,
+      "change24h": 1882.7384,
+      "priceUsd": 6.151754289025966e-05
     },
     {
-      "rank": 6,
+      "rank": 7,
       "symbol": "RIKU",
       "name": "りくくん",
       "address": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
       "network": 1399811149,
-      "marketCapUsd": 134917.12590144656,
-      "holders": 1124,
-      "change24h": 6224.2135,
-      "priceUsd": 0.00014098880025772216
+      "marketCapUsd": 110641.54286722395,
+      "holders": 1088,
+      "change24h": 4225.1806,
+      "priceUsd": 0.00011562074335106466
     },
     {
-      "rank": 7,
+      "rank": 8,
       "symbol": "NPC",
       "name": "Normal People Coin",
       "address": "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
       "network": 1399811149,
-      "marketCapUsd": 84610.26237272998,
-      "holders": 702,
-      "change24h": 190.7468,
-      "priceUsd": 8.801075909478678e-05
+      "marketCapUsd": 58430.221854453266,
+      "holders": 675,
+      "change24h": 2453.1795,
+      "priceUsd": 6.0778539568087475e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "ELF",
       "name": "The Elf on the Shelf",
       "address": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
       "network": 1399811149,
-      "marketCapUsd": 40849.97665222731,
-      "holders": 181,
-      "change24h": 1358.2009,
-      "priceUsd": 4.084997677788343e-05
+      "marketCapUsd": 58625.6322604171,
+      "holders": 202,
+      "change24h": 2753.6873,
+      "priceUsd": 5.862563244075183e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "fuck",
       "name": "fish + duck",
       "address": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
       "network": 1399811149,
-      "marketCapUsd": 292143.03738001303,
-      "holders": 2871,
-      "change24h": 13945.483,
-      "priceUsd": 0.00030241256303516456
-    },
-    {
-      "rank": 10,
-      "symbol": "MERX",
-      "name": "Merx",
-      "address": "0x944df824e87964fb3e46e245c626147d15404ac7",
-      "network": 4663,
-      "marketCapUsd": 41327.56291245115,
-      "holders": 353,
-      "change24h": 22.2705,
-      "priceUsd": 4.179247146627576e-05
+      "marketCapUsd": 242485.10043419938,
+      "holders": 2730,
+      "change24h": 11687.9581,
+      "priceUsd": 0.000251015601252306
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Sol Bro",
       "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 129245.31091898332,
-      "holders": 1630,
-      "change24h": 5547.4689,
-      "priceUsd": 0.00013204093484108645
+      "marketCapUsd": 90793.79139146561,
+      "holders": 1593,
+      "change24h": 3290.086,
+      "priceUsd": 9.275769471134335e-05
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "Groktimus",
       "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 186351.40386165393,
-      "holders": 1764,
-      "change24h": 6203.231,
-      "priceUsd": 0.00020087672732623115
+      "marketCapUsd": 146503.28931225356,
+      "holders": 1731,
+      "change24h": 4463.0871,
+      "priceUsd": 0.00015792261657133255
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
