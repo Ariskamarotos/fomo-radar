@@ -1,152 +1,119 @@
 {
-  "polledAt": "2026-11-29T23:15:23.693298Z",
-  "capturedAt": "2026-11-29T23:15:02.006Z",
+  "polledAt": "2026-11-30T00:15:24.993957Z",
+  "capturedAt": "2026-11-30T00:13:10.153Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 13,
+  "count": 10,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Simpsons",
-      "name": "TheSimpsons",
-      "address": "14N2nf6GNQCDWhtQizjyp7FAovNZJrDEAKRwbhVXpump",
+      "symbol": "USAID",
+      "name": "USAID",
+      "address": "GSiRurmtgvq1jW2RzouAqoYkBecoEfJCgmpjf44Kpump",
       "network": 1399811149,
-      "marketCapUsd": 40326.72552648985,
-      "holders": 235,
-      "change24h": 36.1358,
-      "priceUsd": 4.036015573128609e-05
+      "marketCapUsd": 62608.97308736224,
+      "holders": 1558,
+      "change24h": 2548.4474,
+      "priceUsd": 6.260897308736224e-05
     },
     {
       "rank": 2,
+      "symbol": "CIRG",
+      "name": "CryptographyIncidentReviewGroup",
+      "address": "F3whvWF9mZE2Zo6WiafHX6Nqn45RnKHZv7LPVYoZpump",
+      "network": 1399811149,
+      "marketCapUsd": 38580.39229141042,
+      "holders": 303,
+      "change24h": 1784.3719,
+      "priceUsd": 3.8580392291410415e-05
+    },
+    {
+      "rank": 3,
       "symbol": "fuck",
       "name": "fish + duck",
       "address": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
       "network": 1399811149,
-      "marketCapUsd": 102070.64476694974,
-      "holders": 980,
-      "change24h": 2799.4106,
-      "priceUsd": 0.00010565763126286939
-    },
-    {
-      "rank": 3,
-      "symbol": "Spud",
-      "name": "spud the cub",
-      "address": "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump",
-      "network": 1399811149,
-      "marketCapUsd": 38155.41490917783,
-      "holders": 742,
-      "change24h": 1334.7144,
-      "priceUsd": 3.891553273256143e-05
+      "marketCapUsd": 96902.83608414342,
+      "holders": 1325,
+      "change24h": 4447.5418,
+      "priceUsd": 0.00010030827411619012
     },
     {
       "rank": 4,
-      "symbol": "MERX",
-      "name": "Merx",
-      "address": "0x944df824e87964fb3e46e245c626147d15404ac7",
-      "network": 4663,
-      "marketCapUsd": 33520.86897825394,
-      "holders": 293,
-      "change24h": 958.9124,
-      "priceUsd": 3.389795723658259e-05
-    },
-    {
-      "rank": 5,
       "symbol": "SOLBRO",
       "name": "Sol Bro",
       "address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
       "network": 1399811149,
-      "marketCapUsd": 114066.51308269236,
-      "holders": 1598,
-      "change24h": 4998.6564,
-      "priceUsd": 0.00011653256804278614
+      "marketCapUsd": 124775.55025040044,
+      "holders": 1554,
+      "change24h": 5070.5859,
+      "priceUsd": 0.00012747312883922696
     },
     {
-      "rank": 6,
+      "rank": 5,
       "symbol": "GROKTIMUS",
       "name": "Groktimus",
       "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
       "network": 1399811149,
-      "marketCapUsd": 177691.92875879668,
-      "holders": 1758,
-      "change24h": 5969.6651,
-      "priceUsd": 0.0001915418879848115
+      "marketCapUsd": 186554.07471488445,
+      "holders": 1802,
+      "change24h": 6120.2024,
+      "priceUsd": 0.0002010947820294825
     },
     {
-      "rank": 7,
+      "rank": 6,
       "symbol": "Ani",
       "name": "Ani Grok Companion",
       "address": "0x8e78cd95ba7efdb290e3b252ebf48f4cb4377777",
       "network": 56,
-      "marketCapUsd": 30160.92731110895,
+      "marketCapUsd": 33103.34968768883,
       "holders": 496,
-      "change24h": 525.1849,
-      "priceUsd": 3.016092731110895e-05
+      "change24h": 721.9003,
+      "priceUsd": 3.310334968768883e-05
     },
     {
-      "rank": 8,
+      "rank": 7,
       "symbol": "Bully",
       "name": "Bully",
       "address": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
       "network": 1399811149,
-      "marketCapUsd": 108041.87506813044,
-      "holders": 1101,
-      "change24h": 4156.595,
-      "priceUsd": 0.00011325831197634232
+      "marketCapUsd": 132920.6937753716,
+      "holders": 1099,
+      "change24h": 5400.8328,
+      "priceUsd": 0.000139338320389476
     },
     {
-      "rank": 9,
+      "rank": 8,
       "symbol": "ELON6900",
       "name": "Elon Index 6900",
       "address": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
       "network": 56,
-      "marketCapUsd": 61540.067124721194,
-      "holders": 634,
-      "change24h": 1711.9741,
-      "priceUsd": 6.15400671247212e-05
+      "marketCapUsd": 59399.245254046684,
+      "holders": 630,
+      "change24h": 1463.065,
+      "priceUsd": 5.9399245254046684e-05
     },
     {
-      "rank": 10,
+      "rank": 9,
       "symbol": "ELONCOIN",
       "name": "ELONCOIN",
       "address": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
       "network": 56,
-      "marketCapUsd": 34633.890714387584,
-      "holders": 590,
-      "change24h": 740.925,
-      "priceUsd": 3.463389071438758e-05
+      "marketCapUsd": 32236.834395469596,
+      "holders": 582,
+      "change24h": 657.4325,
+      "priceUsd": 3.2236834395469596e-05
     },
     {
-      "rank": 11,
-      "symbol": "CIRG",
-      "name": "CryptographyIncidentReviewGroup",
-      "address": "D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p",
-      "network": 1399811149,
-      "marketCapUsd": 36086.05759211856,
-      "holders": 268,
-      "change24h": 1521.2951,
-      "priceUsd": 3.722846982241028e-05
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "symbol": "DIGGIT",
       "name": "diggit",
       "address": "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump",
       "network": 1399811149,
-      "marketCapUsd": 36027.0967037428,
-      "holders": 500,
-      "change24h": 1655.5639,
-      "priceUsd": 3.60270967037428e-05
-    },
-    {
-      "rank": 13,
-      "symbol": "CSMA",
-      "name": "Chinese Slot Machine Aesthetic",
-      "address": "5ZyZnFDerMbR9nUppZa1NktsRYEYh3Vi78RHAZiMpump",
-      "network": 1399811149,
-      "marketCapUsd": 37008.47045714308,
-      "holders": 214,
-      "change24h": 1947.9503,
-      "priceUsd": 3.9104474091949906e-05
+      "marketCapUsd": 32976.858601014275,
+      "holders": 509,
+      "change24h": 1505.0653,
+      "priceUsd": 3.297685860101427e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
