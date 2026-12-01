@@ -1,97 +1,97 @@
 {
-  "polledAt": "2026-12-01T05:15:24.446672Z",
-  "capturedAt": "2026-12-01T05:14:16.936Z",
+  "polledAt": "2026-12-01T09:15:32.087365Z",
+  "capturedAt": "2026-12-01T09:11:47.663Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 14,
+  "count": 13,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "DVD",
+      "name": "Bouncing DVD",
+      "address": "FHCH9MhUKn8TQy7jeNTL3TbwapsJoR9AxYwd62aYpump",
+      "network": 1399811149,
+      "marketCapUsd": 38949.96206418255,
+      "holders": 560,
+      "change24h": 1328.9683,
+      "priceUsd": 4.0564072507488755e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "Froggie",
+      "name": "神经蛙",
+      "address": "0x43763504c30c109306dfb2def93e3aa4c8557777",
+      "network": 56,
+      "marketCapUsd": 110314.37759696561,
+      "holders": 3747,
+      "change24h": 1789.3008,
+      "priceUsd": 0.00011031437759696562
+    },
+    {
+      "rank": 3,
       "symbol": "FOLD",
       "name": "The Fold",
       "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
       "network": 1399811149,
-      "marketCapUsd": 40834.7249372562,
-      "holders": 323,
-      "change24h": 1738.3928,
-      "priceUsd": 4.2445770256017e-05
+      "marketCapUsd": 125499.79088416942,
+      "holders": 761,
+      "change24h": 6407.9407,
+      "priceUsd": 0.00013045111236166353
     },
     {
-      "rank": 2,
-      "symbol": "코테",
-      "name": "Kotte",
-      "address": "0x662aded24e6d36d5877c357b2b8adf9d5c807777",
-      "network": 56,
-      "marketCapUsd": 111203.12660471638,
-      "holders": 959,
-      "change24h": 2870.0901,
-      "priceUsd": 0.00011120312660471639
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "symbol": "LMSM",
       "name": "LarpMogSlopMaxx",
       "address": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
       "network": 1399811149,
-      "marketCapUsd": 111253.21726295976,
-      "holders": 1878,
-      "change24h": 5324.2607,
-      "priceUsd": 0.00011483345251751873
+      "marketCapUsd": 33770.8832731797,
+      "holders": 1558,
+      "change24h": 1852.4282,
+      "priceUsd": 3.486920731023027e-05
     },
     {
-      "rank": 4,
+      "rank": 5,
       "symbol": "pork",
       "name": "pork",
       "address": "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump",
       "network": 1399811149,
-      "marketCapUsd": 32688.65266305894,
-      "holders": 1257,
-      "change24h": 1456.0687,
-      "priceUsd": 3.357873819537272e-05
+      "marketCapUsd": 48213.99100694062,
+      "holders": 1177,
+      "change24h": 1858.8962,
+      "priceUsd": 4.9526818925935324e-05
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "geeg",
       "name": "geeg",
       "address": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
       "network": 1399811149,
-      "marketCapUsd": 62142.017885498215,
-      "holders": 1376,
-      "change24h": 2633.6343,
-      "priceUsd": 6.464171950218749e-05
+      "marketCapUsd": 68682.27638252896,
+      "holders": 1367,
+      "change24h": 3356.9534,
+      "priceUsd": 7.144256022090222e-05
     },
     {
-      "rank": 6,
+      "rank": 7,
       "symbol": "LTNS",
       "name": "Latens",
       "address": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
       "network": 4663,
-      "marketCapUsd": 55786.18029110057,
+      "marketCapUsd": 65828.88770544183,
       "holders": 309,
-      "change24h": 1886.9099,
-      "priceUsd": 5.7125048618086986e-05
+      "change24h": 2292.5168,
+      "priceUsd": 6.740878101037243e-05
     },
     {
-      "rank": 7,
+      "rank": 8,
       "symbol": "BENI",
       "name": "Beni",
       "address": "0x9eca2565b6cdd6aaae2ec681d9bb716863ea59bc",
       "network": 4663,
-      "marketCapUsd": 134195.82794995658,
-      "holders": 860,
-      "change24h": 3741.9085,
-      "priceUsd": 0.00013419582794995657
-    },
-    {
-      "rank": 8,
-      "symbol": "Valueless",
-      "name": "Valueless Coin",
-      "address": "0x4f87bf470717441aa2b9d92735076fe878b27777",
-      "network": 56,
-      "marketCapUsd": 38870.50043053309,
-      "holders": 307,
-      "change24h": 921.9633,
-      "priceUsd": 3.8870500430533084e-05
+      "marketCapUsd": 127095.46535001637,
+      "holders": 841,
+      "change24h": 3578.8378,
+      "priceUsd": 0.00012709546535001636
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "Pikachu",
       "address": "0xeb88d8e07f867d0da7fcf0701184811560317777",
       "network": 56,
-      "marketCapUsd": 195019.28861656482,
-      "holders": 1024,
-      "change24h": 5979.9738,
-      "priceUsd": 0.00019501928861656484
+      "marketCapUsd": 168262.84578548715,
+      "holders": 1014,
+      "change24h": 5046.8092,
+      "priceUsd": 0.00016826284578548716
     },
     {
       "rank": 10,
@@ -110,54 +110,43 @@
       "name": "Trading Card Coin",
       "address": "0x5dca35e149721d7fa598fdb6f239f5e3e4227777",
       "network": 56,
-      "marketCapUsd": 1483136.1352924018,
-      "holders": 1943,
-      "change24h": 41099.0113,
-      "priceUsd": 0.0014831361352924018
+      "marketCapUsd": 1627123.0237325225,
+      "holders": 1983,
+      "change24h": 46053.8978,
+      "priceUsd": 0.0016271230237325225
     },
     {
       "rank": 11,
-      "symbol": "INFINITE",
-      "name": "FORTNITE INFINITE",
-      "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-      "network": 1399811149,
-      "marketCapUsd": 478257.0670978186,
-      "holders": 5934,
-      "change24h": 22440.1454,
-      "priceUsd": 0.0004967935310318857
-    },
-    {
-      "rank": 12,
       "symbol": "汇金财富",
       "name": "汇金财富 1092924034",
       "address": "0xd68bbccde9ac5fafd2725a2a2e745f432d2e7777",
       "network": 56,
-      "marketCapUsd": 102724.97835063652,
-      "holders": 2506,
-      "change24h": 169.2801,
-      "priceUsd": 0.0002089907230318243
+      "marketCapUsd": 194421.26125979528,
+      "holders": 2288,
+      "change24h": 153.7214,
+      "priceUsd": 0.0001952122573815204
     },
     {
-      "rank": 13,
+      "rank": 12,
       "symbol": "ONE",
       "name": "one",
       "address": "0xd865a4ad63303f815a96f0e094131d7a9d857777",
       "network": 56,
-      "marketCapUsd": 37435.27419222558,
-      "holders": 480,
-      "change24h": 950.5631,
-      "priceUsd": 3.7681762201531214e-05
+      "marketCapUsd": 214318.2154011303,
+      "holders": 812,
+      "change24h": 7067.0774,
+      "priceUsd": 0.00021598136539602644
     },
     {
-      "rank": 14,
+      "rank": 13,
       "symbol": "RIKU",
       "name": "りくくん",
       "address": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
       "network": 1399811149,
-      "marketCapUsd": 39887.935433116414,
-      "holders": 847,
-      "change24h": 1684.1462,
-      "priceUsd": 4.1686683056830485e-05
+      "marketCapUsd": 45834.73392057356,
+      "holders": 814,
+      "change24h": 2006.5955,
+      "priceUsd": 4.789743409086952e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
