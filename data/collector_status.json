@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T00:15:40.937109Z",
+  "checkedAt": "2026-12-02T01:15:46.233570Z",
   "fresh": false,
   "reason": "upstream_source_not_live_or_stale",
   "message": "Upstream freshness is mandatory. No stale data was relabeled as current."
