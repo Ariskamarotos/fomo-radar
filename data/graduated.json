@@ -1,130 +1,119 @@
 {
-  "polledAt": "2026-12-02T16:15:28.050864Z",
-  "capturedAt": "2026-12-02T16:14:12.418Z",
+  "polledAt": "2026-12-02T18:15:28.817598Z",
+  "capturedAt": "2026-12-02T18:14:37.060Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 11,
+  "count": 10,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "SpaceX",
+      "name": "SpaceX",
+      "address": "D4Dgu8jEQFXB97pML7bbGewJXobRUw1tNtcgJWiGpump",
+      "network": 1399811149,
+      "marketCapUsd": 46869.65194518085,
+      "holders": 2264,
+      "change24h": 2247.6636,
+      "priceUsd": 4.6929203350041474e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "JOB",
+      "name": "DogWifJob",
+      "address": "BtA94MyzGgA1KHBqw6GCRukL53eSDyxLgZ5h9A7Lpump",
+      "network": 1399811149,
+      "marketCapUsd": 37190.132294230425,
+      "holders": 2162,
+      "change24h": 1244.4937,
+      "priceUsd": 3.719013229423042e-05
+    },
+    {
+      "rank": 3,
       "symbol": "SIE",
       "name": "SIE",
       "address": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
       "network": 1399811149,
-      "marketCapUsd": 68983.10742603,
-      "holders": 841,
-      "change24h": 3555.9336,
-      "priceUsd": 7.368250790403303e-05
+      "marketCapUsd": 52505.4630707181,
+      "holders": 807,
+      "change24h": 2576.6754,
+      "priceUsd": 5.6082341635037415e-05
     },
     {
-      "rank": 2,
-      "symbol": "WRAPPED",
-      "name": "Trench Wrapped",
-      "address": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "network": 1399811149,
-      "marketCapUsd": 33659.34279673439,
-      "holders": 717,
-      "change24h": 1591.9293,
-      "priceUsd": 3.4711713400626415e-05
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "symbol": "鲸来",
       "name": "鲸来",
       "address": "0xc8b1a55cb8ae9df203605b00529c9685f3be7777",
       "network": 56,
-      "marketCapUsd": 3109331.0068725813,
-      "holders": 1233,
-      "change24h": 485.5801,
-      "priceUsd": 0.0031223639263586894
+      "marketCapUsd": 3587668.858016686,
+      "holders": 1239,
+      "change24h": 563.9832,
+      "priceUsd": 0.003602706755000314
     },
     {
-      "rank": 4,
+      "rank": 5,
       "symbol": "Jellykit",
       "name": "Jellykit",
       "address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
       "network": 1399811149,
-      "marketCapUsd": 474911.4534964342,
-      "holders": 4566,
-      "change24h": 35062.6492,
-      "priceUsd": 0.0004933923315653928
+      "marketCapUsd": 646709.524466964,
+      "holders": 4743,
+      "change24h": 29960.8647,
+      "priceUsd": 0.0006718758155296787
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "Goonberg",
       "name": "Goonberg Terminal",
       "address": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
       "network": 1399811149,
-      "marketCapUsd": 40824.36628723349,
-      "holders": 244,
-      "change24h": 1040.9525,
-      "priceUsd": 4.253930756611655e-05
+      "marketCapUsd": 59508.71261023013,
+      "holders": 272,
+      "change24h": 4997.856,
+      "priceUsd": 6.20085419276147e-05
     },
     {
-      "rank": 6,
+      "rank": 7,
       "symbol": "GROKIA",
       "name": "Grokia",
       "address": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
       "network": 1399811149,
-      "marketCapUsd": 79380.93210187813,
-      "holders": 456,
-      "change24h": 2247.0555,
-      "priceUsd": 8.267041913815804e-05
+      "marketCapUsd": 66541.98586659353,
+      "holders": 449,
+      "change24h": 1998.9037,
+      "priceUsd": 6.929943647948827e-05
     },
     {
-      "rank": 7,
+      "rank": 8,
       "symbol": "OFFCUT",
       "name": "Offcut",
       "address": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
       "network": 1399811149,
-      "marketCapUsd": 76461.79397148447,
-      "holders": 961,
-      "change24h": 3685.2982,
-      "priceUsd": 7.918693219316847e-05
+      "marketCapUsd": 87606.42118794868,
+      "holders": 922,
+      "change24h": 4417.0605,
+      "priceUsd": 9.072875973696651e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "$BROKE",
       "name": "Broke Santa",
       "address": "CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump",
       "network": 1399811149,
-      "marketCapUsd": 32360.634867750585,
-      "holders": 158,
-      "change24h": 1546.7802,
-      "priceUsd": 3.236063486775058e-05
+      "marketCapUsd": 31430.507014263618,
+      "holders": 152,
+      "change24h": 1470.0167,
+      "priceUsd": 3.143050701426362e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "SANTA",
       "name": "DEGEN SANTA",
       "address": "6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump",
       "network": 1399811149,
-      "marketCapUsd": 77798.20645186838,
-      "holders": 215,
-      "change24h": 3209.5786,
-      "priceUsd": 7.914656377498455e-05
-    },
-    {
-      "rank": 10,
-      "symbol": "charity",
-      "name": "coins.charity",
-      "address": "8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump",
-      "network": 1399811149,
-      "marketCapUsd": 30253.247002656357,
-      "holders": 576,
-      "change24h": 2026.2283,
-      "priceUsd": 3.108852252161101e-05
-    },
-    {
-      "rank": 11,
-      "symbol": "duh",
-      "name": "duh cat",
-      "address": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
-      "network": 1399811149,
-      "marketCapUsd": 67365.57576142946,
-      "holders": 311,
-      "change24h": 3740.7442,
-      "priceUsd": 6.987510067074263e-05
+      "marketCapUsd": 81485.66269284808,
+      "holders": 218,
+      "change24h": 3233.2843,
+      "priceUsd": 8.289792905516906e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
