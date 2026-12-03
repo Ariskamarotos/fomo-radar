@@ -1,53 +1,53 @@
 {
-  "polledAt": "2026-12-03T00:15:26.348786Z",
-  "capturedAt": "2026-12-03T00:11:28.427Z",
+  "polledAt": "2026-12-03T01:15:30.504782Z",
+  "capturedAt": "2026-12-03T01:10:39.994Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 14,
+  "count": 13,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "BFT's Legacy",
-      "name": "Buffett's $160B Legacy",
-      "address": "DskEVSg8fUfeZz5dHzfNJHXRoGzsXDRB7uJmyakbpump",
+      "symbol": "TWIN",
+      "name": "Find My Audio Twin",
+      "address": "G5qsRcW6wXui5gj1SRYZ7JsTTzfb4pjCEVuFbsnDpump",
       "network": 1399811149,
-      "marketCapUsd": 80764.6861631049,
-      "holders": 749,
-      "change24h": 1752.7003,
-      "priceUsd": 8.076468616310489e-05
+      "marketCapUsd": 46050.49497360707,
+      "holders": 332,
+      "change24h": 1224.9235,
+      "priceUsd": 4.6050494974253846e-05
     },
     {
       "rank": 2,
+      "symbol": "SOLANA",
+      "name": "Vamp69LarpPairFeesDrill",
+      "address": "GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump",
+      "network": 1399811149,
+      "marketCapUsd": 34201.49400576902,
+      "holders": 501,
+      "change24h": 1608.2771,
+      "priceUsd": 3.494061076578079e-05
+    },
+    {
+      "rank": 3,
       "symbol": "Omni",
       "name": "Omni",
       "address": "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
       "network": 1399811149,
-      "marketCapUsd": 81763.68705073901,
-      "holders": 984,
-      "change24h": 1322.4207,
-      "priceUsd": 8.259784757211058e-05
-    },
-    {
-      "rank": 3,
-      "symbol": "CHUD",
-      "name": "Chudjak",
-      "address": "12WCpy9SbASzWaSGt3cXkU8bhHbzKtzCpHD3ZGWEJjsu",
-      "network": 1399811149,
-      "marketCapUsd": 64164.88342197928,
-      "holders": 206,
-      "change24h": 744.9979,
-      "priceUsd": 6.416488342197928e-05
+      "marketCapUsd": 149984.28474852373,
+      "holders": 1453,
+      "change24h": 7234.6902,
+      "priceUsd": 0.00015189019428989787
     },
     {
       "rank": 4,
-      "symbol": "Sola-tan",
-      "name": "Sola-tan",
-      "address": "0xd4258e47e27cdaec88a03ec8d6271f5dd5fb7777",
+      "symbol": "Soratan",
+      "name": "Soratan",
+      "address": "0x049d62f45f1d4a22db9eeabcb37d2f873b027777",
       "network": 56,
-      "marketCapUsd": 69629.70748777968,
-      "holders": 334,
-      "change24h": 1712.2013,
-      "priceUsd": 6.962970748777969e-05
+      "marketCapUsd": 113830.83462468843,
+      "holders": 504,
+      "change24h": 3349.1106,
+      "priceUsd": 0.00011383083462468844
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "TERMINUSCOIN",
       "address": "0x4ffedee20946db3888216dfa24570db2dacd7777",
       "network": 56,
-      "marketCapUsd": 102506.26271280102,
-      "holders": 705,
-      "change24h": 2179.4203,
-      "priceUsd": 0.00010250626271280103
+      "marketCapUsd": 98969.25075630101,
+      "holders": 664,
+      "change24h": 2184.3907,
+      "priceUsd": 9.896925075630101e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "Soratan",
       "address": "AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump",
       "network": 1399811149,
-      "marketCapUsd": 72673.75265430771,
-      "holders": 585,
-      "change24h": 2377.5163,
-      "priceUsd": 7.500870313987148e-05
+      "marketCapUsd": 60833.819129229894,
+      "holders": 536,
+      "change24h": 1451.1808,
+      "priceUsd": 6.278836186751621e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "2027",
       "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
       "network": 1399811149,
-      "marketCapUsd": 50978.91852231266,
-      "holders": 528,
-      "change24h": 1690.9646,
-      "priceUsd": 5.356288696353874e-05
+      "marketCapUsd": 71920.32214504654,
+      "holders": 533,
+      "change24h": 1963.869,
+      "priceUsd": 7.556574751091172e-05
     },
     {
       "rank": 8,
@@ -88,76 +88,65 @@
       "name": "Mr. Mmmmm",
       "address": "95CwyFCDJNn8wWWpPybAr2KDyGabn3zMPjNY93Ekd2az",
       "network": 1399811149,
-      "marketCapUsd": 30357.610903454766,
-      "holders": 267,
-      "change24h": 1757.9691,
-      "priceUsd": 3.147070878053209e-05
+      "marketCapUsd": 46553.3795377092,
+      "holders": 299,
+      "change24h": 2381.3624,
+      "priceUsd": 4.826031451684822e-05
     },
     {
       "rank": 9,
-      "symbol": "FLASET",
-      "name": "Flaset",
-      "address": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "network": 4663,
-      "marketCapUsd": 57052.53378696077,
-      "holders": 373,
-      "change24h": 1844.4618,
-      "priceUsd": 6.055812237500506e-05
-    },
-    {
-      "rank": 10,
       "symbol": "ishoespeed",
       "name": "I Shoe Speed",
       "address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
       "network": 1399811149,
-      "marketCapUsd": 115005.32495611448,
-      "holders": 1590,
-      "change24h": 4230.7975,
-      "priceUsd": 0.00011891568881735597
+      "marketCapUsd": 105964.94720088373,
+      "holders": 1630,
+      "change24h": 3865.951,
+      "priceUsd": 0.00010956792384784176
     },
     {
-      "rank": 11,
+      "rank": 10,
       "symbol": "SIE",
       "name": "SIE",
       "address": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
       "network": 1399811149,
-      "marketCapUsd": 46329.23977714311,
-      "holders": 778,
-      "change24h": 2113.5867,
-      "priceUsd": 4.955753892766627e-05
+      "marketCapUsd": 51096.76745415833,
+      "holders": 774,
+      "change24h": 2642.978,
+      "priceUsd": 5.465727593131493e-05
     },
     {
-      "rank": 12,
+      "rank": 11,
       "symbol": "鲸来",
       "name": "鲸来",
       "address": "0xc8b1a55cb8ae9df203605b00529c9685f3be7777",
       "network": 56,
-      "marketCapUsd": 3984969.1253532,
-      "holders": 1328,
-      "change24h": 619.4803,
-      "priceUsd": 0.004001672326669033
+      "marketCapUsd": 4766368.790922746,
+      "holders": 1384,
+      "change24h": 719.5558,
+      "priceUsd": 0.0047863472687869205
     },
     {
-      "rank": 13,
+      "rank": 12,
       "symbol": "Jellykit",
       "name": "Jellykit",
       "address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
       "network": 1399811149,
-      "marketCapUsd": 529289.3664411269,
-      "holders": 5232,
-      "change24h": 23778.8242,
-      "priceUsd": 0.0005498943358698688
+      "marketCapUsd": 435796.1755550239,
+      "holders": 5269,
+      "change24h": 21875.3385,
+      "priceUsd": 0.00045276150197911467
     },
     {
-      "rank": 14,
+      "rank": 13,
       "symbol": "Goonberg",
       "name": "Goonberg Terminal",
       "address": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
       "network": 1399811149,
-      "marketCapUsd": 46407.96389790142,
-      "holders": 369,
-      "change24h": 2355.3026,
-      "priceUsd": 4.835747178711806e-05
+      "marketCapUsd": 64064.42052458263,
+      "holders": 337,
+      "change24h": 3168.5817,
+      "priceUsd": 6.67556416586435e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
