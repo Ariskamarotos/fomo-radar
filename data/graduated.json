@@ -1,64 +1,64 @@
 {
-  "polledAt": "2026-12-03T07:15:41.331374Z",
-  "capturedAt": "2026-12-03T07:12:37.713Z",
+  "polledAt": "2026-12-03T09:15:36.898270Z",
+  "capturedAt": "2026-12-03T09:11:24.524Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 13,
+  "count": 16,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "q/acc",
+      "name": "Quantum Accelerationism",
+      "address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+      "network": 1399811149,
+      "marketCapUsd": 237956.49033439095,
+      "holders": 1466,
+      "change24h": 6612.0787,
+      "priceUsd": 0.00024584229284553506
+    },
+    {
+      "rank": 2,
+      "symbol": "Warren",
+      "name": "Warren Currency",
+      "address": "8uZ1W1pMjWs9nBK8dqkHCSHpwj8xBNpg2HHSf2tipump",
+      "network": 1399811149,
+      "marketCapUsd": 105786.00278948125,
+      "holders": 2191,
+      "change24h": 2336.1701,
+      "priceUsd": 0.00010578600278948126
+    },
+    {
+      "rank": 3,
+      "symbol": "Wheel",
+      "name": "MemeWheel",
+      "address": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+      "network": 1399811149,
+      "marketCapUsd": 30442.517645430627,
+      "holders": 198,
+      "change24h": 1532.3764,
+      "priceUsd": 3.163067100965442e-05
+    },
+    {
+      "rank": 4,
       "symbol": "MRV",
       "name": "Minerva",
       "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "network": 4663,
-      "marketCapUsd": 100107.06922781373,
-      "holders": 83,
-      "change24h": 1746.2649,
-      "priceUsd": 0.00010010706922781373
+      "marketCapUsd": 169969.09178091396,
+      "holders": 181,
+      "change24h": 4445.1953,
+      "priceUsd": 0.00016996909178091396
     },
     {
-      "rank": 2,
-      "symbol": "SFC",
-      "name": "safecoin",
-      "address": "9BUiVm4tPWcHVPni6Eg9mAZr3yGwA1XHdn2h4xNLpump",
-      "network": 1399811149,
-      "marketCapUsd": 49202.63950839775,
-      "holders": 654,
-      "change24h": 1345.2199,
-      "priceUsd": 5.028725164680711e-05
-    },
-    {
-      "rank": 3,
-      "symbol": "Rockstar",
-      "name": "Rockstar Games",
-      "address": "8eH4wZUbpL2gaS7pcwaeC7q85okTtX3Q6mmNghDjpump",
-      "network": 1399811149,
-      "marketCapUsd": 61039.2934480157,
-      "holders": 2189,
-      "change24h": 1809.8887,
-      "priceUsd": 6.112822053935748e-05
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "symbol": "SAFE",
       "name": "Ur btc is safe ",
       "address": "0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777",
       "network": 56,
-      "marketCapUsd": 74048.92940164797,
-      "holders": 798,
-      "change24h": 1982.6907,
-      "priceUsd": 7.404892940164797e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "PQC",
-      "name": "Post-Quantum Cat",
-      "address": "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj",
-      "network": 1399811149,
-      "marketCapUsd": 49654.48994237339,
-      "holders": 856,
-      "change24h": 1987.889,
-      "priceUsd": 5.3957220133991675e-05
+      "marketCapUsd": 42197.40048954069,
+      "holders": 670,
+      "change24h": 1008.0463,
+      "priceUsd": 4.219740048954069e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "Post-Quantum Cat",
       "address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "network": 1399811149,
-      "marketCapUsd": 200297.66931413207,
-      "holders": 1804,
-      "change24h": 7340.0067,
-      "priceUsd": 0.0002077690499052507
+      "marketCapUsd": 318044.8674931552,
+      "holders": 2411,
+      "change24h": 16949.033,
+      "priceUsd": 0.0003303927429070799
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "Epstein Files 2.0",
       "address": "GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump",
       "network": 1399811149,
-      "marketCapUsd": 147452.34214985932,
-      "holders": 825,
-      "change24h": 4738.0827,
-      "priceUsd": 0.00014745234214985932
+      "marketCapUsd": 44547.744048628694,
+      "holders": 813,
+      "change24h": 5842.3565,
+      "priceUsd": 4.45477440486287e-05
     },
     {
       "rank": 8,
@@ -88,65 +88,98 @@
       "name": "The Game Informer Vault",
       "address": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
       "network": 1399811149,
-      "marketCapUsd": 75718.39659111827,
-      "holders": 823,
-      "change24h": 2311.289,
-      "priceUsd": 7.958121724777813e-05
+      "marketCapUsd": 65611.34768797795,
+      "holders": 759,
+      "change24h": 2012.2392,
+      "priceUsd": 6.895855101729596e-05
     },
     {
       "rank": 9,
+      "symbol": "雪球",
+      "name": "Snowball",
+      "address": "0x292255fb398c08e9267365c8105f88a8280b7777",
+      "network": 56,
+      "marketCapUsd": 32733.60687908359,
+      "holders": 428,
+      "change24h": 1064.8685,
+      "priceUsd": 3.394977013004573e-05
+    },
+    {
+      "rank": 10,
       "symbol": "TERMINUS",
       "name": "TERMINUSCOIN",
       "address": "0x4ffedee20946db3888216dfa24570db2dacd7777",
       "network": 56,
-      "marketCapUsd": 39931.80378826096,
-      "holders": 620,
-      "change24h": 692.1163,
-      "priceUsd": 3.9931803788260954e-05
+      "marketCapUsd": 45020.54498973811,
+      "holders": 625,
+      "change24h": 1087.7674,
+      "priceUsd": 4.502054498973811e-05
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "symbol": "羊必富",
+      "name": "扣扣群1134864648",
+      "address": "0x0da46cfa60faed8f1b65cf576301846c8a707777",
+      "network": 56,
+      "marketCapUsd": 41066.827323389494,
+      "holders": 491,
+      "change24h": 1176.4322,
+      "priceUsd": 4.3064758304507165e-05
+    },
+    {
+      "rank": 12,
       "symbol": "2027",
       "name": "2027",
       "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
       "network": 1399811149,
-      "marketCapUsd": 132707.0425775601,
-      "holders": 649,
-      "change24h": 5194.6365,
-      "priceUsd": 0.0001394335644397054
+      "marketCapUsd": 147372.41509711448,
+      "holders": 666,
+      "change24h": 4032.9777,
+      "priceUsd": 0.00015484228069560771
     },
     {
-      "rank": 11,
+      "rank": 13,
       "symbol": "FLASET",
       "name": "Flaset",
       "address": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
       "network": 4663,
-      "marketCapUsd": 65242.43602171558,
-      "holders": 388,
-      "change24h": 2002.7219,
-      "priceUsd": 6.945963142232689e-05
+      "marketCapUsd": 50836.50530476439,
+      "holders": 382,
+      "change24h": 1465.3496,
+      "priceUsd": 5.4122518050871035e-05
     },
     {
-      "rank": 12,
+      "rank": 14,
       "symbol": "ishoespeed",
       "name": "I Shoe Speed",
       "address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
       "network": 1399811149,
-      "marketCapUsd": 49370.07951433732,
-      "holders": 1504,
-      "change24h": 2080.2053,
-      "priceUsd": 5.104874069661869e-05
+      "marketCapUsd": 40950.047384905025,
+      "holders": 1407,
+      "change24h": 1600.0108,
+      "priceUsd": 4.234241409028292e-05
     },
     {
-      "rank": 13,
+      "rank": 15,
+      "symbol": "BALUN",
+      "name": "BALUN",
+      "address": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
+      "network": 1399811149,
+      "marketCapUsd": 31644.970048524297,
+      "holders": 588,
+      "change24h": 1032.847,
+      "priceUsd": 3.2706105534265905e-05
+    },
+    {
+      "rank": 16,
       "symbol": "鲸来",
       "name": "鲸来",
       "address": "0xc8b1a55cb8ae9df203605b00529c9685f3be7777",
       "network": 56,
-      "marketCapUsd": 5909484.22807196,
-      "holders": 1511,
-      "change24h": 972.8681,
-      "priceUsd": 0.005934254132587965
+      "marketCapUsd": 6254197.553144678,
+      "holders": 1526,
+      "change24h": 998.937,
+      "priceUsd": 0.006280412341142541
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
