@@ -1,31 +1,31 @@
 {
-  "polledAt": "2026-12-03T15:15:25.620145Z",
-  "capturedAt": "2026-12-03T15:10:40.249Z",
+  "polledAt": "2026-12-03T16:15:27.235980Z",
+  "capturedAt": "2026-12-03T16:13:00.844Z",
   "source": "live-fomo",
   "stale": false,
   "count": 15,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Coca-Cola",
-      "name": "CocaCola | Offical",
-      "address": "eF1B85zKyGdb2sz2cCwMEexEdyGyYbY8AB3LSD1pump",
+      "symbol": "TikTok US",
+      "name": "TikTok | Official Team",
+      "address": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
       "network": 1399811149,
-      "marketCapUsd": 56059.66333529029,
-      "holders": 477,
-      "change24h": 1245.8691,
-      "priceUsd": 5.605966333529029e-05
+      "marketCapUsd": 55405.7821641138,
+      "holders": 554,
+      "change24h": 1669.6065,
+      "priceUsd": 5.54057821641138e-05
     },
     {
       "rank": 2,
-      "symbol": "Pear",
-      "name": "Pearpad",
-      "address": "H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump",
-      "network": 1399811149,
-      "marketCapUsd": 62811.7420184259,
-      "holders": 2672,
-      "change24h": 703.0885,
-      "priceUsd": 6.28117420184259e-05
+      "symbol": "QVLT",
+      "name": "QVault",
+      "address": "0xe6a245c24d93031eed384a584537fb887c057777",
+      "network": 56,
+      "marketCapUsd": 32435.77235926871,
+      "holders": 318,
+      "change24h": 527.5832,
+      "priceUsd": 3.579051349022709e-05
     },
     {
       "rank": 3,
@@ -33,87 +33,87 @@
       "name": "LMEOW",
       "address": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
       "network": 1399811149,
-      "marketCapUsd": 227217.1766245924,
-      "holders": 1254,
-      "change24h": 773.4341,
-      "priceUsd": 0.0002300335363330442
+      "marketCapUsd": 241214.2910408975,
+      "holders": 1471,
+      "change24h": 7000.5352,
+      "priceUsd": 0.00024420414836791825
     },
     {
       "rank": 4,
-      "symbol": "TIME",
-      "name": "OpenTimestamps",
-      "address": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
-      "network": 1399811149,
-      "marketCapUsd": 51367.5752987291,
-      "holders": 699,
-      "change24h": -5.5866,
-      "priceUsd": 5.316735960397467e-05
-    },
-    {
-      "rank": 5,
       "symbol": "GCC",
       "name": "GCC FUND",
       "address": "0xb98731ded1a63e3e749eb2a42338fa8d908f7777",
       "network": 56,
-      "marketCapUsd": 48632.11365666272,
-      "holders": 410,
-      "change24h": 44.9623,
-      "priceUsd": 4.863211365666272e-05
+      "marketCapUsd": 227067.14500831242,
+      "holders": 983,
+      "change24h": 5088.009,
+      "priceUsd": 0.00022706714500831242
     },
     {
-      "rank": 6,
-      "symbol": "Warren",
-      "name": "Warren Currency",
-      "address": "F6nc8uToGbTnh3nUz1vvry1rPcdpceEpU5vbS2xipump",
-      "network": 1399811149,
-      "marketCapUsd": 62072.69948046881,
-      "holders": 689,
-      "change24h": 64.7301,
-      "priceUsd": 6.214025557748823e-05
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "symbol": "七",
       "name": "quantum Inu",
       "address": "0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777",
       "network": 56,
-      "marketCapUsd": 54766.39866465925,
-      "holders": 565,
-      "change24h": 87.7196,
-      "priceUsd": 5.476639866465925e-05
+      "marketCapUsd": 49348.512006692516,
+      "holders": 534,
+      "change24h": 1010.097,
+      "priceUsd": 4.934851200669252e-05
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "symbol": "PQI",
+      "name": "Post Quantum Inu",
+      "address": "C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6",
+      "network": 1399811149,
+      "marketCapUsd": 42311.78443871534,
+      "holders": 321,
+      "change24h": 1185.9202,
+      "priceUsd": 4.231178443871534e-05
+    },
+    {
+      "rank": 7,
       "symbol": "q/acc",
       "name": "Quantum Accelerationism",
       "address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
       "network": 1399811149,
-      "marketCapUsd": 90027.24363453947,
-      "holders": 1585,
-      "change24h": 252.7391,
-      "priceUsd": 9.301073703049382e-05
+      "marketCapUsd": 129766.94925642507,
+      "holders": 1523,
+      "change24h": 6002.1172,
+      "priceUsd": 0.00013406741232170938
     },
     {
-      "rank": 9,
+      "rank": 8,
       "symbol": "MRV",
       "name": "Minerva",
       "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "network": 4663,
-      "marketCapUsd": 436896.1640361895,
-      "holders": 338,
-      "change24h": 679.3621,
-      "priceUsd": 0.000439470730717117
+      "marketCapUsd": 354893.8129237948,
+      "holders": 352,
+      "change24h": 14407.8142,
+      "priceUsd": 0.00035698515146423854
+    },
+    {
+      "rank": 9,
+      "symbol": "SAFE",
+      "name": "Ur btc is safe ",
+      "address": "0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777",
+      "network": 56,
+      "marketCapUsd": 34025.21049798853,
+      "holders": 582,
+      "change24h": 980.6487,
+      "priceUsd": 3.4025210497988533e-05
     },
     {
       "rank": 10,
-      "symbol": "SAFE",
-      "name": "Ur btc is safe",
-      "address": "0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777",
-      "network": 56,
-      "marketCapUsd": 30120.02501670248,
-      "holders": 598,
-      "change24h": 19.2394,
-      "priceUsd": 3.012002501670247e-05
+      "symbol": "PQC",
+      "name": "Post-Quantum Cat",
+      "address": "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj",
+      "network": 1399811149,
+      "marketCapUsd": 34226.62651071732,
+      "holders": 675,
+      "change24h": 2326.4787,
+      "priceUsd": 3.719247995011781e-05
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Post-Quantum Cat",
       "address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "network": 1399811149,
-      "marketCapUsd": 182674.1114561804,
-      "holders": 2794,
-      "change24h": 706.9886,
-      "priceUsd": 0.0001897873162614705
+      "marketCapUsd": 144079.53410833076,
+      "holders": 2669,
+      "change24h": 8671.076,
+      "priceUsd": 0.00014973721770563484
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "The Game Informer Vault",
       "address": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
       "network": 1399811149,
-      "marketCapUsd": 55764.27987520936,
-      "holders": 723,
-      "change24h": 11.5898,
-      "priceUsd": 5.86091289727005e-05
+      "marketCapUsd": 67041.42305232292,
+      "holders": 693,
+      "change24h": 2348.0352,
+      "priceUsd": 7.046158255750664e-05
     },
     {
       "rank": 13,
@@ -143,32 +143,32 @@
       "name": "2027",
       "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
       "network": 1399811149,
-      "marketCapUsd": 129972.7524247032,
-      "holders": 717,
-      "change24h": 409.1606,
-      "priceUsd": 0.000136560707634471
+      "marketCapUsd": 174682.69553882896,
+      "holders": 711,
+      "change24h": 4987.209,
+      "priceUsd": 0.00018353683732104582
     },
     {
       "rank": 14,
+      "symbol": "FLASET",
+      "name": "Flaset",
+      "address": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
+      "network": 4663,
+      "marketCapUsd": 33998.92121736734,
+      "holders": 410,
+      "change24h": 1374.2012,
+      "priceUsd": 3.619657205517334e-05
+    },
+    {
+      "rank": 15,
       "symbol": "ishoespeed",
       "name": "I Shoe Speed",
       "address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
       "network": 1399811149,
-      "marketCapUsd": 31117.34120780535,
-      "holders": 1223,
-      "change24h": 32.1154,
-      "priceUsd": 3.217538027306911e-05
-    },
-    {
-      "rank": 15,
-      "symbol": "BALUN",
-      "name": "BALUN",
-      "address": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
-      "network": 1399811149,
-      "marketCapUsd": 41748.79852449741,
-      "holders": 656,
-      "change24h": 39.9649,
-      "priceUsd": 4.314874080706206e-05
+      "marketCapUsd": 35940.64039290289,
+      "holders": 1205,
+      "change24h": 1149.1126,
+      "priceUsd": 3.7162679297587636e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
