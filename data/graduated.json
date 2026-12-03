@@ -1,119 +1,119 @@
 {
-  "polledAt": "2026-12-03T16:15:27.235980Z",
-  "capturedAt": "2026-12-03T16:13:00.844Z",
+  "polledAt": "2026-12-03T17:15:27.332417Z",
+  "capturedAt": "2026-12-03T17:15:02.066Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 15,
+  "count": 13,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "TikTok US",
-      "name": "TikTok | Official Team",
-      "address": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
+      "symbol": "Warren",
+      "name": "Warren Currency",
+      "address": "G9NGfkq1SmFMyMn12ED73pmN7PiNioNwK8TVBAGapump",
       "network": 1399811149,
-      "marketCapUsd": 55405.7821641138,
-      "holders": 554,
-      "change24h": 1669.6065,
-      "priceUsd": 5.54057821641138e-05
+      "marketCapUsd": 34842.23425383333,
+      "holders": 1209,
+      "change24h": 19.5336,
+      "priceUsd": 3.4842234253833334e-05
     },
     {
       "rank": 2,
-      "symbol": "QVLT",
-      "name": "QVault",
-      "address": "0xe6a245c24d93031eed384a584537fb887c057777",
-      "network": 56,
-      "marketCapUsd": 32435.77235926871,
-      "holders": 318,
-      "change24h": 527.5832,
-      "priceUsd": 3.579051349022709e-05
+      "symbol": "HEHE",
+      "name": "Hehe Cat",
+      "address": "HYZKYSGoQm4wPK2ip8C3m3y99T9K8YjMY5Vy5Yhcpump",
+      "network": 1399811149,
+      "marketCapUsd": 33852.239728930115,
+      "holders": 169,
+      "change24h": 1266.4291,
+      "priceUsd": 3.3852239728930114e-05
     },
     {
       "rank": 3,
+      "symbol": "Anthropic",
+      "name": "Anthropic | Official Team",
+      "address": "LJ43qcPswjAmXBRkuxBL6vbrDHAy4i55hXpr66gpump",
+      "network": 1399811149,
+      "marketCapUsd": 42917.366761808764,
+      "holders": 966,
+      "change24h": 1782.3497,
+      "priceUsd": 4.2917366761808765e-05
+    },
+    {
+      "rank": 4,
       "symbol": "LMEOW",
       "name": "LMEOW",
       "address": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
       "network": 1399811149,
-      "marketCapUsd": 241214.2910408975,
-      "holders": 1471,
-      "change24h": 7000.5352,
-      "priceUsd": 0.00024420414836791825
+      "marketCapUsd": 123819.12516475515,
+      "holders": 1454,
+      "change24h": 5091.5343,
+      "priceUsd": 0.00012535388154873134
     },
     {
-      "rank": 4,
+      "rank": 5,
       "symbol": "GCC",
       "name": "GCC FUND",
       "address": "0xb98731ded1a63e3e749eb2a42338fa8d908f7777",
       "network": 56,
-      "marketCapUsd": 227067.14500831242,
-      "holders": 983,
-      "change24h": 5088.009,
-      "priceUsd": 0.00022706714500831242
+      "marketCapUsd": 126688.71343249503,
+      "holders": 917,
+      "change24h": 3560.8974,
+      "priceUsd": 0.00012668871343249504
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "七",
       "name": "quantum Inu",
       "address": "0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777",
       "network": 56,
-      "marketCapUsd": 49348.512006692516,
-      "holders": 534,
-      "change24h": 1010.097,
-      "priceUsd": 4.934851200669252e-05
-    },
-    {
-      "rank": 6,
-      "symbol": "PQI",
-      "name": "Post Quantum Inu",
-      "address": "C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6",
-      "network": 1399811149,
-      "marketCapUsd": 42311.78443871534,
-      "holders": 321,
-      "change24h": 1185.9202,
-      "priceUsd": 4.231178443871534e-05
+      "marketCapUsd": 33597.50818810611,
+      "holders": 501,
+      "change24h": 699.345,
+      "priceUsd": 3.359750818810611e-05
     },
     {
       "rank": 7,
+      "symbol": "INO",
+      "name": "It's Not Over",
+      "address": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
+      "network": 1399811149,
+      "marketCapUsd": 35335.436232842585,
+      "holders": 316,
+      "change24h": 1153.8773,
+      "priceUsd": 3.57091929210024e-05
+    },
+    {
+      "rank": 8,
       "symbol": "q/acc",
       "name": "Quantum Accelerationism",
       "address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
       "network": 1399811149,
-      "marketCapUsd": 129766.94925642507,
-      "holders": 1523,
-      "change24h": 6002.1172,
-      "priceUsd": 0.00013406741232170938
+      "marketCapUsd": 75084.25389529855,
+      "holders": 1486,
+      "change24h": 3402.5866,
+      "priceUsd": 7.757253906942653e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "symbol": "Wheel",
+      "name": "MemeWheel",
+      "address": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+      "network": 1399811149,
+      "marketCapUsd": 38123.27286336927,
+      "holders": 239,
+      "change24h": 1911.9914,
+      "priceUsd": 3.961120153718685e-05
+    },
+    {
+      "rank": 10,
       "symbol": "MRV",
       "name": "Minerva",
       "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "network": 4663,
-      "marketCapUsd": 354893.8129237948,
-      "holders": 352,
-      "change24h": 14407.8142,
-      "priceUsd": 0.00035698515146423854
-    },
-    {
-      "rank": 9,
-      "symbol": "SAFE",
-      "name": "Ur btc is safe ",
-      "address": "0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777",
-      "network": 56,
-      "marketCapUsd": 34025.21049798853,
-      "holders": 582,
-      "change24h": 980.6487,
-      "priceUsd": 3.4025210497988533e-05
-    },
-    {
-      "rank": 10,
-      "symbol": "PQC",
-      "name": "Post-Quantum Cat",
-      "address": "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj",
-      "network": 1399811149,
-      "marketCapUsd": 34226.62651071732,
-      "holders": 675,
-      "change24h": 2326.4787,
-      "priceUsd": 3.719247995011781e-05
+      "marketCapUsd": 287478.0903691809,
+      "holders": 349,
+      "change24h": 10260.2884,
+      "priceUsd": 0.0002891721576874278
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Post-Quantum Cat",
       "address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "network": 1399811149,
-      "marketCapUsd": 144079.53410833076,
-      "holders": 2669,
-      "change24h": 8671.076,
-      "priceUsd": 0.00014973721770563484
+      "marketCapUsd": 161471.37119059783,
+      "holders": 2612,
+      "change24h": 8227.2697,
+      "priceUsd": 0.00016781262442631256
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "The Game Informer Vault",
       "address": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
       "network": 1399811149,
-      "marketCapUsd": 67041.42305232292,
-      "holders": 693,
-      "change24h": 2348.0352,
-      "priceUsd": 7.046158255750664e-05
+      "marketCapUsd": 76422.62468919065,
+      "holders": 678,
+      "change24h": 2554.0802,
+      "priceUsd": 8.032154928899257e-05
     },
     {
       "rank": 13,
@@ -143,32 +143,10 @@
       "name": "2027",
       "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
       "network": 1399811149,
-      "marketCapUsd": 174682.69553882896,
-      "holders": 711,
-      "change24h": 4987.209,
-      "priceUsd": 0.00018353683732104582
-    },
-    {
-      "rank": 14,
-      "symbol": "FLASET",
-      "name": "Flaset",
-      "address": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "network": 4663,
-      "marketCapUsd": 33998.92121736734,
-      "holders": 410,
-      "change24h": 1374.2012,
-      "priceUsd": 3.619657205517334e-05
-    },
-    {
-      "rank": 15,
-      "symbol": "ishoespeed",
-      "name": "I Shoe Speed",
-      "address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
-      "network": 1399811149,
-      "marketCapUsd": 35940.64039290289,
-      "holders": 1205,
-      "change24h": 1149.1126,
-      "priceUsd": 3.7162679297587636e-05
+      "marketCapUsd": 187926.02043778796,
+      "holders": 750,
+      "change24h": 5824.6568,
+      "priceUsd": 0.00019745146467358107
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
