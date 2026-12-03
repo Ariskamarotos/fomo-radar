@@ -1,9 +1,9 @@
 {
-  "polledAt": "2026-12-03T12:15:26.543278Z",
-  "capturedAt": "2026-12-03T12:12:05.782Z",
+  "polledAt": "2026-12-03T13:15:26.876739Z",
+  "capturedAt": "2026-12-03T13:12:41.458Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 13,
+  "count": 10,
   "tokens": [
     {
       "rank": 1,
@@ -11,142 +11,109 @@
       "name": "Post Quantum Inu",
       "address": "C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6",
       "network": 1399811149,
-      "marketCapUsd": 44156.179069799204,
-      "holders": 317,
-      "change24h": 1112.0205,
-      "priceUsd": 4.4156179069799206e-05
+      "marketCapUsd": 38565.00832911999,
+      "holders": 320,
+      "change24h": 1865.8382,
+      "priceUsd": 3.8565008329119994e-05
     },
     {
       "rank": 2,
-      "symbol": "MUSKCLAW",
-      "name": "MUSKCLAW",
-      "address": "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump",
+      "symbol": "PRUNCE",
+      "name": "Matthew Prunce",
+      "address": "3AevkpxaGGe7nXQsaJveKwXChZ6LpitduTFp6RMopump",
       "network": 1399811149,
-      "marketCapUsd": 46460.491868448546,
-      "holders": 642,
-      "change24h": 1655.2896,
-      "priceUsd": 4.782052674755603e-05
+      "marketCapUsd": 44277.33965047492,
+      "holders": 516,
+      "change24h": 1318.1065,
+      "priceUsd": 4.619211226013185e-05
     },
     {
       "rank": 3,
-      "symbol": "QAL",
-      "name": "Quantlana ",
-      "address": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
-      "network": 1399811149,
-      "marketCapUsd": 35997.75731189145,
-      "holders": 764,
-      "change24h": 2688.7278,
-      "priceUsd": 3.698158265104213e-05
-    },
-    {
-      "rank": 4,
-      "symbol": "BUFFETT",
-      "name": "Warren Buffett",
-      "address": "dynx9By6aoA4ugaAwKm6NdvAuUkTAgp2GouQ7FWpump",
-      "network": 1399811149,
-      "marketCapUsd": 73253.49249600235,
-      "holders": 2188,
-      "change24h": 1741.9527,
-      "priceUsd": 7.332593745508006e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "PqSC",
-      "name": "Post Quantum Shitcoin",
-      "address": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump",
-      "network": 1399811149,
-      "marketCapUsd": 31403.195754607405,
-      "holders": 346,
-      "change24h": 804.7972,
-      "priceUsd": 3.1403195754619936e-05
-    },
-    {
-      "rank": 6,
       "symbol": "q/acc",
       "name": "Quantum Accelerationism",
       "address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
       "network": 1399811149,
-      "marketCapUsd": 236092.64784918953,
-      "holders": 1700,
-      "change24h": 13277.0766,
-      "priceUsd": 0.00024391672204979726
+      "marketCapUsd": 228402.8753957459,
+      "holders": 1737,
+      "change24h": 9410.8405,
+      "priceUsd": 0.0002359721226907809
     },
     {
-      "rank": 7,
+      "rank": 4,
       "symbol": "MRV",
       "name": "Minerva",
       "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "network": 4663,
-      "marketCapUsd": 273092.74985182524,
-      "holders": 238,
-      "change24h": 5983.0035,
-      "priceUsd": 0.00027470204641345206
+      "marketCapUsd": 181135.43393851016,
+      "holders": 274,
+      "change24h": 8559.2726,
+      "priceUsd": 0.00018220283917421922
     },
     {
-      "rank": 8,
+      "rank": 5,
       "symbol": "SAFE",
       "name": "Ur btc is safe ",
       "address": "0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777",
       "network": 56,
-      "marketCapUsd": 41741.35385955657,
-      "holders": 648,
-      "change24h": 988.0726,
-      "priceUsd": 4.174135385955657e-05
+      "marketCapUsd": 36385.331836189296,
+      "holders": 630,
+      "change24h": 1270.5355,
+      "priceUsd": 3.6385331836189296e-05
     },
     {
-      "rank": 9,
-      "symbol": "PQC",
-      "name": "Post-Quantum Cat",
-      "address": "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj",
-      "network": 1399811149,
-      "marketCapUsd": 38555.236233041025,
-      "holders": 762,
-      "change24h": 2973.6278,
-      "priceUsd": 4.189617840719474e-05
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "symbol": "PQC",
       "name": "Post-Quantum Cat",
       "address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "network": 1399811149,
-      "marketCapUsd": 251670.84510244904,
-      "holders": 2736,
-      "change24h": 14151.5006,
-      "priceUsd": 0.0002614707354671194
+      "marketCapUsd": 239987.30669003603,
+      "holders": 2780,
+      "change24h": 12642.4687,
+      "priceUsd": 0.0002493322480697874
     },
     {
-      "rank": 11,
+      "rank": 7,
       "symbol": "VAULT",
       "name": "The Game Informer Vault",
       "address": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
       "network": 1399811149,
-      "marketCapUsd": 49025.32792288867,
-      "holders": 773,
-      "change24h": 2113.1043,
-      "priceUsd": 5.152638523426695e-05
+      "marketCapUsd": 54860.45448782119,
+      "holders": 758,
+      "change24h": 1654.5175,
+      "priceUsd": 5.765919437627467e-05
     },
     {
-      "rank": 12,
+      "rank": 8,
       "symbol": "2027",
       "name": "2027",
       "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
       "network": 1399811149,
-      "marketCapUsd": 120183.36087196926,
-      "holders": 701,
-      "change24h": 3816.7685,
-      "priceUsd": 0.00012627509487997358
+      "marketCapUsd": 140593.54387569553,
+      "holders": 704,
+      "change24h": 4205.467,
+      "priceUsd": 0.00014771980882884327
     },
     {
-      "rank": 13,
+      "rank": 9,
+      "symbol": "FLASET",
+      "name": "Flaset",
+      "address": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
+      "network": 4663,
+      "marketCapUsd": 59948.83977472459,
+      "holders": 400,
+      "change24h": 1650.0299,
+      "priceUsd": 6.38238632530908e-05
+    },
+    {
+      "rank": 10,
       "symbol": "BALUN",
       "name": "BALUN",
       "address": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
       "network": 1399811149,
-      "marketCapUsd": 34040.61437439501,
-      "holders": 610,
-      "change24h": 1177.5296,
-      "priceUsd": 3.5182081843434404e-05
+      "marketCapUsd": 45402.823880934615,
+      "holders": 629,
+      "change24h": 1398.2789,
+      "priceUsd": 4.6925294829684425e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
