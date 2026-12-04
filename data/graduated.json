@@ -1,42 +1,42 @@
 {
-  "polledAt": "2026-12-03T23:15:28.296379Z",
-  "capturedAt": "2026-12-03T23:15:03.503Z",
+  "polledAt": "2026-12-04T00:15:23.934712Z",
+  "capturedAt": "2026-12-04T00:15:02.197Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 17,
+  "count": 14,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "BUFFVAULT",
+      "name": "Buffett Vault",
+      "address": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump",
+      "network": 1399811149,
+      "marketCapUsd": 106666.04576427222,
+      "holders": 833,
+      "change24h": 1373.271,
+      "priceUsd": 0.00010680760302811145
+    },
+    {
+      "rank": 2,
       "symbol": "FALQ",
       "name": "Falqon",
       "address": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
       "network": 1399811149,
-      "marketCapUsd": 42995.01344371502,
-      "holders": 377,
-      "change24h": 1765.234,
-      "priceUsd": 4.299501344371502e-05
+      "marketCapUsd": 35486.04777603441,
+      "holders": 431,
+      "change24h": 2242.4141,
+      "priceUsd": 3.548604777603441e-05
     },
     {
-      "rank": 2,
+      "rank": 3,
       "symbol": "HILLHOUSE",
       "name": "Jacob Hillhouse",
       "address": "GyLuCXcH18a2D44cfXZs1GUghxxbktLUnEzXTFdRpump",
       "network": 1399811149,
-      "marketCapUsd": 55399.17578526782,
-      "holders": 608,
-      "change24h": 1296.1363,
-      "priceUsd": 5.724186161638307e-05
-    },
-    {
-      "rank": 3,
-      "symbol": "GCM",
-      "name": "Goy Capital Markets",
-      "address": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
-      "network": 1399811149,
-      "marketCapUsd": 578706.0129331151,
-      "holders": 3249,
-      "change24h": 16303.4139,
-      "priceUsd": 0.000582152126469026
+      "marketCapUsd": 39341.013195545354,
+      "holders": 523,
+      "change24h": 1437.4245,
+      "priceUsd": 4.0649572873005886e-05
     },
     {
       "rank": 4,
@@ -44,10 +44,10 @@
       "name": "OP_CAT",
       "address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "network": 1399811149,
-      "marketCapUsd": 88590.10501112572,
-      "holders": 261,
-      "change24h": 2741.3228,
-      "priceUsd": 8.897589895647006e-05
+      "marketCapUsd": 33376.99787643663,
+      "holders": 216,
+      "change24h": 1486.9229,
+      "priceUsd": 3.352234868839112e-05
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "OP_CAT",
       "address": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
       "network": 1399811149,
-      "marketCapUsd": 130953.67146175096,
-      "holders": 1475,
-      "change24h": 6359.3192,
-      "priceUsd": 0.0001360696390765754
+      "marketCapUsd": 171446.09382981044,
+      "holders": 1534,
+      "change24h": 4193.6184,
+      "priceUsd": 0.00017814397907373543
     },
     {
       "rank": 6,
@@ -66,21 +66,21 @@
       "name": "X",
       "address": "0x71fb4669d9fc5610c3aca37705989e2f85fa7777",
       "network": 56,
-      "marketCapUsd": 76229.30998981957,
-      "holders": 471,
-      "change24h": 722.2627,
-      "priceUsd": 7.622930998981957e-05
+      "marketCapUsd": 79279.79581153028,
+      "holders": 475,
+      "change24h": 2892.0902,
+      "priceUsd": 7.927979581153028e-05
     },
     {
       "rank": 7,
-      "symbol": "2FA",
-      "name": "2 Fucking Apes",
-      "address": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump",
+      "symbol": "HAMSTER",
+      "name": "HAMSTER",
+      "address": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
       "network": 1399811149,
-      "marketCapUsd": 36576.29541867268,
-      "holders": 526,
-      "change24h": 2154.8581,
-      "priceUsd": 3.673550293113359e-05
+      "marketCapUsd": 38176.547049939516,
+      "holders": 221,
+      "change24h": 1646.7253,
+      "priceUsd": 3.817654704993955e-05
     },
     {
       "rank": 8,
@@ -88,109 +88,76 @@
       "name": "SUPER QUANTUM INU",
       "address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
       "network": 1399811149,
-      "marketCapUsd": 175682.92602305303,
-      "holders": 1032,
-      "change24h": 8004.5618,
-      "priceUsd": 0.00018712193963746937
+      "marketCapUsd": 201062.04922482534,
+      "holders": 1144,
+      "change24h": 10200.4003,
+      "priceUsd": 0.0002141535406434247
     },
     {
       "rank": 9,
-      "symbol": "LMEOW",
-      "name": "LMEOW",
-      "address": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
-      "network": 1399811149,
-      "marketCapUsd": 30771.65258523895,
-      "holders": 938,
-      "change24h": 884.3494,
-      "priceUsd": 3.115307177381626e-05
-    },
-    {
-      "rank": 10,
       "symbol": "GCC",
       "name": "GCC FUND",
       "address": "0xb98731ded1a63e3e749eb2a42338fa8d908f7777",
       "network": 56,
-      "marketCapUsd": 107999.81569540463,
-      "holders": 895,
-      "change24h": 2461.1822,
-      "priceUsd": 0.00010799981569540463
+      "marketCapUsd": 98729.33768741234,
+      "holders": 888,
+      "change24h": 2106.7002,
+      "priceUsd": 9.872933768741233e-05
     },
     {
-      "rank": 11,
-      "symbol": "BPAD",
-      "name": "BunkerPad",
-      "address": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
-      "network": 1399811149,
-      "marketCapUsd": 34972.481315386845,
-      "holders": 321,
-      "change24h": 1179.7878,
-      "priceUsd": 3.4972481315386916e-05
-    },
-    {
-      "rank": 12,
-      "symbol": "SOLQ",
-      "name": "Solana Qubit",
-      "address": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
-      "network": 1399811149,
-      "marketCapUsd": 31256.307421554906,
-      "holders": 1291,
-      "change24h": 2265.1143,
-      "priceUsd": 3.261323622841152e-05
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "symbol": "q/acc",
       "name": "Quantum Accelerationism",
       "address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
       "network": 1399811149,
-      "marketCapUsd": 51092.06862247626,
-      "holders": 1338,
-      "change24h": 2980.5604,
-      "priceUsd": 5.2785257613786006e-05
+      "marketCapUsd": 68376.02812595137,
+      "holders": 1307,
+      "change24h": 2897.4057,
+      "priceUsd": 7.064200680353844e-05
     },
     {
-      "rank": 14,
+      "rank": 11,
       "symbol": "Wheel",
       "name": "MemeWheel",
       "address": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
       "network": 1399811149,
-      "marketCapUsd": 36936.31357776971,
-      "holders": 730,
-      "change24h": 1844.367,
-      "priceUsd": 3.837791593637225e-05
+      "marketCapUsd": 36864.61519539277,
+      "holders": 723,
+      "change24h": 1840.1399,
+      "priceUsd": 3.830341920875912e-05
     },
     {
-      "rank": 15,
+      "rank": 12,
       "symbol": "MRV",
       "name": "Minerva",
       "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "network": 4663,
-      "marketCapUsd": 785400.616982112,
-      "holders": 692,
-      "change24h": 31483.6342,
-      "priceUsd": 0.0007900288706178994
+      "marketCapUsd": 615268.4391047998,
+      "holders": 728,
+      "change24h": 32068.0357,
+      "priceUsd": 0.000618894128120953
     },
     {
-      "rank": 16,
+      "rank": 13,
       "symbol": "PQC",
       "name": "Post-Quantum Cat",
       "address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "network": 1399811149,
-      "marketCapUsd": 66516.59820358631,
-      "holders": 2355,
-      "change24h": 4135.1108,
-      "priceUsd": 6.91557823553626e-05
+      "marketCapUsd": 85926.89060238925,
+      "holders": 2295,
+      "change24h": 3312.6587,
+      "priceUsd": 8.933621840949006e-05
     },
     {
-      "rank": 17,
+      "rank": 14,
       "symbol": "VAULT",
       "name": "The Game Informer Vault",
       "address": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
       "network": 1399811149,
-      "marketCapUsd": 118059.4630854448,
-      "holders": 694,
-      "change24h": 3091.7386,
-      "priceUsd": 0.00012408233933813766
+      "marketCapUsd": 109073.38464707992,
+      "holders": 722,
+      "change24h": 3669.8719,
+      "priceUsd": 0.00011463783057138739
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
