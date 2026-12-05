@@ -1,64 +1,64 @@
 {
-  "polledAt": "2026-12-05T07:15:24.634553Z",
-  "capturedAt": "2026-12-05T07:15:04.060Z",
+  "polledAt": "2026-12-05T08:15:24.027062Z",
+  "capturedAt": "2026-12-05T08:11:07.159Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 17,
+  "count": 16,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "P=3N15",
-      "name": "P=3N15",
-      "address": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump",
+      "symbol": "Planck",
+      "name": "Planck Fun",
+      "address": "F8Y8dsK1RF72PK45v4i6343tPPAnX2LXkdeqa3Ripump",
       "network": 1399811149,
-      "marketCapUsd": 99277.29646491753,
-      "holders": 437,
-      "change24h": 957.7378,
-      "priceUsd": 0.0001005420315430267
+      "marketCapUsd": 53455.53370365348,
+      "holders": 199,
+      "change24h": 689.3852,
+      "priceUsd": 5.345553370365348e-05
     },
     {
       "rank": 2,
-      "symbol": "fork",
-      "name": "forkcoin",
-      "address": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+      "symbol": "Erebor",
+      "name": "Erebor Bank",
+      "address": "89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump",
       "network": 1399811149,
-      "marketCapUsd": 35700.46787888386,
-      "holders": 247,
-      "change24h": 753.7254,
-      "priceUsd": 3.570051601256594e-05
+      "marketCapUsd": 39302.036007147966,
+      "holders": 273,
+      "change24h": 1074.7743,
+      "priceUsd": 3.948822955623015e-05
     },
     {
       "rank": 3,
-      "symbol": "QTC",
-      "name": "Quantus",
-      "address": "E7w8xmWLDD52Pad8KkbYBew4QEkQ4k5esi3WRnuHpump",
+      "symbol": "NO",
+      "name": "No Freeze",
+      "address": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
       "network": 1399811149,
-      "marketCapUsd": 38615.66861624176,
-      "holders": 808,
-      "change24h": 899.5068,
-      "priceUsd": 3.861566861624176e-05
+      "marketCapUsd": 90108.2720285293,
+      "holders": 586,
+      "change24h": 1671.7865,
+      "priceUsd": 9.275310838468966e-05
     },
     {
       "rank": 4,
+      "symbol": "D33P",
+      "name": "D33P",
+      "address": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+      "network": 1399811149,
+      "marketCapUsd": 36584.72442030263,
+      "holders": 703,
+      "change24h": 1285.5417,
+      "priceUsd": 3.9042115848685107e-05
+    },
+    {
+      "rank": 5,
       "symbol": "2027Fortune",
       "name": "2027 Big Fortune",
       "address": "0x48301c9875f37851e2b39818a6384c601c697777",
       "network": 56,
-      "marketCapUsd": 80712.0039931859,
-      "holders": 168,
-      "change24h": 68.1082,
-      "priceUsd": 8.07120039931859e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "KINDELIA",
-      "name": "Kindelia",
-      "address": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2",
-      "network": 1399811149,
-      "marketCapUsd": 33959.5989193292,
-      "holders": 856,
-      "change24h": 294.0507,
-      "priceUsd": 3.450767277204031e-05
+      "marketCapUsd": 60330.84451053049,
+      "holders": 236,
+      "change24h": 37.1962,
+      "priceUsd": 6.033084451053048e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "Safemoon",
       "address": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
       "network": 1399811149,
-      "marketCapUsd": 73583.66484366872,
-      "holders": 648,
-      "change24h": 80.747,
-      "priceUsd": 7.629681272843986e-05
+      "marketCapUsd": 54402.45423749932,
+      "holders": 630,
+      "change24h": 2152.0664,
+      "priceUsd": 5.6408360085684725e-05
     },
     {
       "rank": 7,
@@ -77,120 +77,109 @@
       "name": "华人的命也是命",
       "address": "0x5d51d49b976cf499ab36eea683e6724cb2a67777",
       "network": 56,
-      "marketCapUsd": 87808.4444625616,
-      "holders": 768,
-      "change24h": 230.1942,
-      "priceUsd": 8.78084444625616e-05
+      "marketCapUsd": 53793.06468926956,
+      "holders": 694,
+      "change24h": 101.9588,
+      "priceUsd": 5.379306468926956e-05
     },
     {
       "rank": 8,
-      "symbol": "Warren",
-      "name": "Warren Currency",
-      "address": "2nAsrRHqVuM8QXVP9K5724ArYvTGi85mTcnybJoppump",
-      "network": 1399811149,
-      "marketCapUsd": 110862.3834441766,
-      "holders": 1168,
-      "change24h": 355.5921,
-      "priceUsd": 0.0001152048096033342
-    },
-    {
-      "rank": 9,
       "symbol": "safecoin",
       "name": "safecoin",
       "address": "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r",
       "network": 1399811149,
-      "marketCapUsd": 64496.53627323011,
-      "holders": 858,
-      "change24h": 262.7565,
-      "priceUsd": 6.757730162765849e-05
+      "marketCapUsd": 62472.43735760462,
+      "holders": 839,
+      "change24h": 210.9513,
+      "priceUsd": 6.547011499108087e-05
     },
     {
-      "rank": 10,
+      "rank": 9,
       "symbol": "BRO",
       "name": "brohowtheFUCKDOBITCOINSWORK",
       "address": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH",
       "network": 1399811149,
-      "marketCapUsd": 52858.37836619501,
-      "holders": 402,
-      "change24h": 52.4619,
-      "priceUsd": 5.415834035489465e-05
+      "marketCapUsd": 77932.34025548317,
+      "holders": 396,
+      "change24h": 2743.1855,
+      "priceUsd": 7.984895372630668e-05
     },
     {
-      "rank": 11,
+      "rank": 10,
       "symbol": "bro",
       "name": "brohowtheFUCKDOBITCOINSWORK",
       "address": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
       "network": 1399811149,
-      "marketCapUsd": 204805.4478000593,
-      "holders": 2484,
-      "change24h": 59.5642,
-      "priceUsd": 0.0002086387874368498
+      "marketCapUsd": 209441.54945542951,
+      "holders": 2442,
+      "change24h": 6913.7345,
+      "priceUsd": 0.00021336166291794888
     },
     {
-      "rank": 12,
+      "rank": 11,
       "symbol": "P=NIS",
       "name": "p=nis",
       "address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
       "network": 1399811149,
-      "marketCapUsd": 503183.4376919177,
-      "holders": 5080,
-      "change24h": 1771.9228,
-      "priceUsd": 0.0005209019221029955
+      "marketCapUsd": 489510.7796456289,
+      "holders": 5126,
+      "change24h": 19368.1231,
+      "priceUsd": 0.0005067481212148996
     },
     {
-      "rank": 13,
+      "rank": 12,
       "symbol": "机遇",
       "name": "危机就是机遇",
       "address": "0x3215d1d0865b51de1a90da9598f531f824927777",
       "network": 56,
-      "marketCapUsd": 81349.82894241012,
-      "holders": 869,
-      "change24h": 250.6804,
-      "priceUsd": 8.134982894241013e-05
+      "marketCapUsd": 56479.31234265932,
+      "holders": 825,
+      "change24h": 145.9307,
+      "priceUsd": 5.647931234265932e-05
     },
     {
-      "rank": 14,
+      "rank": 13,
       "symbol": "MEMEHUB",
       "name": "MemeHub",
       "address": "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
       "network": 1399811149,
-      "marketCapUsd": 74577.98244226527,
-      "holders": 153,
-      "change24h": 181.093,
-      "priceUsd": 7.459367929998407e-05
+      "marketCapUsd": 74269.89104236629,
+      "holders": 156,
+      "change24h": 180.7419,
+      "priceUsd": 7.428552305431276e-05
     },
     {
-      "rank": 15,
+      "rank": 14,
       "symbol": "GOONER",
       "name": "GoonerTube",
       "address": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
       "network": 1399811149,
-      "marketCapUsd": 96970.45940536527,
-      "holders": 461,
-      "change24h": 266.8411,
-      "priceUsd": 9.903348561366225e-05
+      "marketCapUsd": 97406.2334139059,
+      "holders": 463,
+      "change24h": 267.0552,
+      "priceUsd": 9.947853062293884e-05
     },
     {
-      "rank": 16,
+      "rank": 15,
       "symbol": "miao",
       "name": "miao biao",
       "address": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777",
       "network": 56,
-      "marketCapUsd": 127748.6660559194,
-      "holders": 796,
-      "change24h": 354.3205,
-      "priceUsd": 0.0001277486660559194
+      "marketCapUsd": 125918.78274969054,
+      "holders": 799,
+      "change24h": 3924.5864,
+      "priceUsd": 0.00012591878274969054
     },
     {
-      "rank": 17,
+      "rank": 16,
       "symbol": "Speter",
       "name": "Speter",
       "address": "FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump",
       "network": 1399811149,
-      "marketCapUsd": 46955.31533137905,
-      "holders": 788,
-      "change24h": 41.4734,
-      "priceUsd": 4.861175453665076e-05
+      "marketCapUsd": 52943.983708331354,
+      "holders": 781,
+      "change24h": 2740.1941,
+      "priceUsd": 5.481168472745624e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
