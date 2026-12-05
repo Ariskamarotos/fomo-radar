@@ -1,31 +1,31 @@
 {
-  "polledAt": "2026-12-04T23:15:32.681254Z",
-  "capturedAt": "2026-12-04T23:15:32.636Z",
+  "polledAt": "2026-12-05T00:15:24.102823Z",
+  "capturedAt": "2026-12-05T00:11:17.363Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 10,
+  "count": 11,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Jeff",
-      "name": "Jeff",
-      "address": "9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump",
+      "symbol": "fomo",
+      "name": "fomo",
+      "address": "Dgkyst3MWYVRpBLbraYakcUAebbgEevFZVh9r618pump",
       "network": 1399811149,
-      "marketCapUsd": 60051.79920637545,
-      "holders": 978,
-      "change24h": 23.1743,
-      "priceUsd": 6.219474477677363e-05
+      "marketCapUsd": 44289.85507007494,
+      "holders": 2247,
+      "change24h": 872.2486,
+      "priceUsd": 4.428985507007494e-05
     },
     {
       "rank": 2,
-      "symbol": "QI",
-      "name": "Quantum Inu",
-      "address": "HSxYYPh3gdRFSRbb8eHT2SSuF8VTgkKEtvaHkCWZpump",
+      "symbol": "Jesus",
+      "name": "So Did Jesus",
+      "address": "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump",
       "network": 1399811149,
-      "marketCapUsd": 38074.49266735866,
-      "holders": 2683,
-      "change24h": 1061.2889,
-      "priceUsd": 3.807449266735866e-05
+      "marketCapUsd": 31905.44860000674,
+      "holders": 536,
+      "change24h": 37.2355,
+      "priceUsd": 3.252837172078999e-05
     },
     {
       "rank": 3,
@@ -33,10 +33,10 @@
       "name": "危机就是机遇",
       "address": "0x3215d1d0865b51de1a90da9598f531f824927777",
       "network": 56,
-      "marketCapUsd": 137861.1328217787,
-      "holders": 909,
-      "change24h": 641.6068,
-      "priceUsd": 0.0001378611328217787
+      "marketCapUsd": 182560.3954748914,
+      "holders": 915,
+      "change24h": 496.394,
+      "priceUsd": 0.0001825603954748914
     },
     {
       "rank": 4,
@@ -44,10 +44,10 @@
       "name": "Falcon-512",
       "address": "3JpsrHbm6VXMLfqctxeRp65JULFVyjYXJB1Zxcq8pump",
       "network": 1399811149,
-      "marketCapUsd": 34126.72754545947,
-      "holders": 853,
-      "change24h": 74.4917,
-      "priceUsd": 3.507876306329447e-05
+      "marketCapUsd": 43391.36800061685,
+      "holders": 821,
+      "change24h": 35.8103,
+      "priceUsd": 4.460185979034407e-05
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "MemeHub",
       "address": "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
       "network": 1399811149,
-      "marketCapUsd": 83196.90634812559,
-      "holders": 144,
-      "change24h": 203.9123,
-      "priceUsd": 8.321441728042523e-05
+      "marketCapUsd": 67623.41939989176,
+      "holders": 141,
+      "change24h": 217.7324,
+      "priceUsd": 6.763765249065149e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "GoonerTube",
       "address": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
       "network": 1399811149,
-      "marketCapUsd": 122400.592376692,
-      "holders": 479,
-      "change24h": 449.8309,
-      "priceUsd": 0.000125004639336278
+      "marketCapUsd": 98783.95088923482,
+      "holders": 474,
+      "change24h": 338.217,
+      "priceUsd": 0.0001008855587489202
     },
     {
       "rank": 7,
@@ -77,43 +77,54 @@
       "name": "miao biao",
       "address": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777",
       "network": 56,
-      "marketCapUsd": 152502.1025199015,
-      "holders": 845,
-      "change24h": 415.2959,
-      "priceUsd": 0.0001525021025199015
+      "marketCapUsd": 81259.52828431543,
+      "holders": 808,
+      "change24h": 390.9788,
+      "priceUsd": 8.125952828431542e-05
     },
     {
       "rank": 8,
+      "symbol": "TENDIES",
+      "name": "Tendies.today",
+      "address": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "network": 1399811149,
+      "marketCapUsd": 46479.3217728633,
+      "holders": 179,
+      "change24h": 14.9987,
+      "priceUsd": 4.702040743636872e-05
+    },
+    {
+      "rank": 9,
       "symbol": "Speter",
       "name": "Speter",
       "address": "FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump",
       "network": 1399811149,
-      "marketCapUsd": 41357.51799163103,
-      "holders": 812,
-      "change24h": 28.6579,
-      "priceUsd": 4.281648411187955e-05
+      "marketCapUsd": 40754.26502836366,
+      "holders": 805,
+      "change24h": 47.8581,
+      "priceUsd": 4.219195023819767e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "Jesus",
       "name": "So Did Jesus",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
       "network": 1399811149,
-      "marketCapUsd": 700166.8000103661,
-      "holders": 6720,
-      "change24h": 3160.0193,
-      "priceUsd": 0.0007412298112300155
+      "marketCapUsd": 658561.6182159681,
+      "holders": 6754,
+      "change24h": 1794.0075,
+      "priceUsd": 0.0006971845907951199
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "GIFTMAS",
       "name": "Giftmas",
       "address": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
       "network": 1399811149,
-      "marketCapUsd": 98680.47374022947,
-      "holders": 390,
-      "change24h": 104.7316,
-      "priceUsd": 9.886435963260693e-05
+      "marketCapUsd": 97029.7796548393,
+      "holders": 393,
+      "change24h": 87.5074,
+      "priceUsd": 9.721058956527799e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
