@@ -1,20 +1,20 @@
 {
-  "polledAt": "2026-12-05T04:15:24.082745Z",
-  "capturedAt": "2026-12-05T04:14:15.201Z",
+  "polledAt": "2026-12-05T05:15:24.188198Z",
+  "capturedAt": "2026-12-05T05:15:09.720Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 13,
+  "count": 14,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "QRL",
-      "name": "Quantum Resistant Ledger",
-      "address": "yYDZPw93vhuoqYw1YKPbomNeQ8ERZBu6VaXLTJ1pump",
-      "network": 1399811149,
-      "marketCapUsd": 34002.69936065769,
-      "holders": 493,
-      "change24h": 0,
-      "priceUsd": 3.400269936065769e-05
+      "symbol": "CLM",
+      "name": "华人的命也是命",
+      "address": "0x5d51d49b976cf499ab36eea683e6724cb2a67777",
+      "network": 56,
+      "marketCapUsd": 57647.53283274074,
+      "holders": 533,
+      "change24h": 241.2984,
+      "priceUsd": 5.764753283274074e-05
     },
     {
       "rank": 2,
@@ -22,10 +22,10 @@
       "name": "safecoin",
       "address": "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r",
       "network": 1399811149,
-      "marketCapUsd": 61830.16822643321,
-      "holders": 535,
+      "marketCapUsd": 97084.28841680006,
+      "holders": 868,
       "change24h": 87.8579,
-      "priceUsd": 6.471547374196831e-05
+      "priceUsd": 0.0001017216523668073
     },
     {
       "rank": 3,
@@ -33,10 +33,10 @@
       "name": "Practical Quantum Safe Bitcoin",
       "address": "2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk",
       "network": 1399811149,
-      "marketCapUsd": 64262.37132809269,
-      "holders": 670,
+      "marketCapUsd": 61752.81615043995,
+      "holders": 656,
       "change24h": 251.5335,
-      "priceUsd": 6.650596579429189e-05
+      "priceUsd": 6.390879442705821e-05
     },
     {
       "rank": 4,
@@ -44,10 +44,10 @@
       "name": "brohowtheFUCKDOBITCOINSWORK",
       "address": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH",
       "network": 1399811149,
-      "marketCapUsd": 58676.88673893961,
-      "holders": 529,
+      "marketCapUsd": 41847.02230965126,
+      "holders": 421,
       "change24h": 100.7915,
-      "priceUsd": 6.011994505307137e-05
+      "priceUsd": 4.287617870877385e-05
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "brohowtheFUCKDOBITCOINSWORK",
       "address": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
       "network": 1399811149,
-      "marketCapUsd": 192058.34050493,
-      "holders": 2148,
+      "marketCapUsd": 306434.4985938136,
+      "holders": 2424,
       "change24h": 511.4669,
-      "priceUsd": 0.0001956535493235989
+      "priceUsd": 0.0003121653819636684
     },
     {
       "rank": 6,
@@ -66,46 +66,57 @@
       "name": "p=nis",
       "address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
       "network": 1399811149,
-      "marketCapUsd": 613215.7505646767,
-      "holders": 4805,
+      "marketCapUsd": 560023.2188653596,
+      "holders": 5000,
       "change24h": 2761.5253,
-      "priceUsd": 0.0006348460318901783
+      "priceUsd": 0.0005797427264503883
     },
     {
       "rank": 7,
+      "symbol": "Jesus",
+      "name": "So Did Jesus",
+      "address": "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump",
+      "network": 1399811149,
+      "marketCapUsd": 30788.59305693075,
+      "holders": 742,
+      "change24h": -17.34,
+      "priceUsd": 3.176726472236372e-05
+    },
+    {
+      "rank": 8,
       "symbol": "机遇",
       "name": "危机就是机遇",
       "address": "0x3215d1d0865b51de1a90da9598f531f824927777",
       "network": 56,
-      "marketCapUsd": 97323.7444460075,
-      "holders": 976,
+      "marketCapUsd": 99568.04688454076,
+      "holders": 944,
       "change24h": 449.931,
-      "priceUsd": 9.73237444460075e-05
+      "priceUsd": 9.956804688454076e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "ARC",
       "name": "Arcadia",
       "address": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
       "network": 1399811149,
-      "marketCapUsd": 33505.18395084851,
-      "holders": 163,
+      "marketCapUsd": 31056.53355479706,
+      "holders": 174,
       "change24h": 4.2839,
-      "priceUsd": 3.477097814064081e-05
+      "priceUsd": 3.222982004641641e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "FALCON",
       "name": "Falcon-512",
       "address": "3JpsrHbm6VXMLfqctxeRp65JULFVyjYXJB1Zxcq8pump",
       "network": 1399811149,
-      "marketCapUsd": 36614.35088930064,
-      "holders": 722,
+      "marketCapUsd": 32511.72145321931,
+      "holders": 704,
       "change24h": -2.2227,
-      "priceUsd": 3.764359255808294e-05
+      "priceUsd": 3.34230409682596e-05
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "MEMEHUB",
       "name": "MemeHub",
       "address": "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
@@ -116,37 +127,37 @@
       "priceUsd": 6.630639452323443e-05
     },
     {
-      "rank": 11,
+      "rank": 12,
       "symbol": "GOONER",
       "name": "GoonerTube",
       "address": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
       "network": 1399811149,
-      "marketCapUsd": 85351.40401262217,
-      "holders": 462,
+      "marketCapUsd": 100104.3926930224,
+      "holders": 471,
       "change24h": 256.3448,
-      "priceUsd": 8.716723725165951e-05
+      "priceUsd": 0.0001022340926754475
     },
     {
-      "rank": 12,
+      "rank": 13,
       "symbol": "miao",
       "name": "miao biao",
       "address": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777",
       "network": 56,
-      "marketCapUsd": 54498.12934209887,
-      "holders": 743,
+      "marketCapUsd": 107374.3754050197,
+      "holders": 788,
       "change24h": 113.861,
-      "priceUsd": 5.449812934209887e-05
+      "priceUsd": 0.0001073743754050197
     },
     {
-      "rank": 13,
+      "rank": 14,
       "symbol": "Speter",
       "name": "Speter",
       "address": "FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump",
       "network": 1399811149,
-      "marketCapUsd": 77388.66688546538,
-      "holders": 794,
+      "marketCapUsd": 64233.10753829298,
+      "holders": 798,
       "change24h": 47.33,
-      "priceUsd": 8.011870119506636e-05
+      "priceUsd": 6.649905414842594e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
