@@ -1,199 +1,166 @@
 {
-  "polledAt": "2026-12-05T09:15:23.316496Z",
-  "capturedAt": "2026-12-05T09:12:21.014Z",
+  "polledAt": "2026-12-05T10:15:23.452256Z",
+  "capturedAt": "2026-12-05T10:14:30.131Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 21,
+  "count": 18,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "FREEZE",
-      "name": "Freeze",
-      "address": "qBzAE3ncMLtdZDB57G4716fdgY65hB2PYXdqMS2pump",
+      "symbol": "PlanB",
+      "name": "Plan ₿",
+      "address": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
       "network": 1399811149,
-      "marketCapUsd": 81406.0476624312,
-      "holders": 533,
-      "change24h": 127.9258,
-      "priceUsd": 8.585107475260129e-05
+      "marketCapUsd": 55034.93758661646,
+      "holders": 366,
+      "change24h": 686.2519,
+      "priceUsd": 5.503493758661646e-05
     },
     {
       "rank": 2,
-      "symbol": "FREEZE",
-      "name": "Freeze",
-      "address": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
-      "network": 1399811149,
-      "marketCapUsd": 45090.062398547154,
-      "holders": 322,
-      "change24h": 1654.7735,
-      "priceUsd": 4.5090062398547155e-05
-    },
-    {
-      "rank": 3,
-      "symbol": "Warren",
-      "name": "Warren Currency",
-      "address": "27u7HjLbQghhUeXzEHEo8bAoRSyJV5T4mAVKx1Ftpump",
-      "network": 1399811149,
-      "marketCapUsd": 41460.88163425862,
-      "holders": 1177,
-      "change24h": 2134.037,
-      "priceUsd": 4.146088163425862e-05
-    },
-    {
-      "rank": 4,
       "symbol": "QTC",
       "name": "Quantus",
       "address": "EeGve33nnnmXV5Ber7mbCMTE93ZbhX2C2h5msxTRpump",
       "network": 1399811149,
-      "marketCapUsd": 65636.30516185584,
-      "holders": 1557,
-      "change24h": 3182.6844,
-      "priceUsd": 6.563630516185583e-05
+      "marketCapUsd": 209768.9553079866,
+      "holders": 2429,
+      "change24h": 3218.6517,
+      "priceUsd": 0.0002097689553079866
     },
     {
-      "rank": 5,
-      "symbol": "PQSP",
-      "name": "Post-Quantum Support Program",
-      "address": "0x20701984aee35abfc6700165af10652d0e9f7777",
-      "network": 56,
-      "marketCapUsd": 32077.574389853056,
-      "holders": 494,
-      "change24h": 1266.7812,
-      "priceUsd": 3.2077574389853055e-05
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "symbol": "Erebor",
       "name": "Erebor Bank",
       "address": "89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump",
       "network": 1399811149,
-      "marketCapUsd": 52236.29833668602,
-      "holders": 357,
-      "change24h": 1579.7844,
-      "priceUsd": 5.2483768004070535e-05
+      "marketCapUsd": 60326.29913870907,
+      "holders": 361,
+      "change24h": 1622.5193,
+      "priceUsd": 6.061209521648954e-05
     },
     {
-      "rank": 7,
+      "rank": 4,
       "symbol": "NO",
       "name": "No Freeze",
       "address": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
       "network": 1399811149,
-      "marketCapUsd": 280878.5520782429,
-      "holders": 1620,
-      "change24h": 8760.6414,
-      "priceUsd": 0.00028912288261519155
+      "marketCapUsd": 143086.82334076174,
+      "holders": 1734,
+      "change24h": 8720.343,
+      "priceUsd": 0.00014728670188931018
     },
     {
-      "rank": 8,
+      "rank": 5,
       "symbol": "2027Fortune",
       "name": "2027 Big Fortune",
       "address": "0x48301c9875f37851e2b39818a6384c601c697777",
       "network": 56,
-      "marketCapUsd": 63891.45887255853,
+      "marketCapUsd": 59670.72034671767,
       "holders": 236,
       "change24h": 32.2868,
-      "priceUsd": 6.389145887255852e-05
+      "priceUsd": 5.967072034671766e-05
     },
     {
-      "rank": 9,
+      "rank": 6,
       "symbol": "SAFEMOON",
       "name": "Safemoon",
       "address": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
       "network": 1399811149,
-      "marketCapUsd": 64153.00181852383,
-      "holders": 665,
-      "change24h": 2110.418,
-      "priceUsd": 6.651842601362795e-05
+      "marketCapUsd": 88953.375608196,
+      "holders": 681,
+      "change24h": 2091.7036,
+      "priceUsd": 9.223322940981587e-05
     },
     {
-      "rank": 10,
+      "rank": 7,
       "symbol": "CLM",
       "name": "华人的命也是命",
       "address": "0x5d51d49b976cf499ab36eea683e6724cb2a67777",
       "network": 56,
-      "marketCapUsd": 41157.128967958844,
-      "holders": 642,
-      "change24h": 1100.5258,
-      "priceUsd": 4.115712896795884e-05
+      "marketCapUsd": 48972.49046447629,
+      "holders": 654,
+      "change24h": 1071.1354,
+      "priceUsd": 4.897249046447629e-05
     },
     {
-      "rank": 11,
+      "rank": 8,
       "symbol": "safecoin",
       "name": "safecoin",
       "address": "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r",
       "network": 1399811149,
-      "marketCapUsd": 50639.86264796486,
-      "holders": 814,
-      "change24h": 3217.211,
-      "priceUsd": 5.305874501612724e-05
+      "marketCapUsd": 51110.52107942328,
+      "holders": 812,
+      "change24h": 3313.0694,
+      "priceUsd": 5.355188509192178e-05
     },
     {
-      "rank": 12,
+      "rank": 9,
       "symbol": "PQSB",
       "name": "Practical Quantum Safe Bitcoin",
       "address": "2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk",
       "network": 1399811149,
-      "marketCapUsd": 41855.65650097772,
-      "holders": 540,
-      "change24h": 1678.1339,
-      "priceUsd": 4.331696453185143e-05
+      "marketCapUsd": 33649.999468816706,
+      "holders": 523,
+      "change24h": 1784.9405,
+      "priceUsd": 3.4824823102547774e-05
     },
     {
-      "rank": 13,
+      "rank": 10,
       "symbol": "BRO",
       "name": "brohowtheFUCKDOBITCOINSWORK",
       "address": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH",
       "network": 1399811149,
-      "marketCapUsd": 63246.5033829774,
-      "holders": 397,
+      "marketCapUsd": 78352.54125591394,
+      "holders": 390,
       "change24h": 68.8433,
-      "priceUsd": 6.480194365294633e-05
+      "priceUsd": 8.027948885625594e-05
     },
     {
-      "rank": 14,
+      "rank": 11,
       "symbol": "bro",
       "name": "brohowtheFUCKDOBITCOINSWORK",
       "address": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
       "network": 1399811149,
-      "marketCapUsd": 233263.9651286985,
-      "holders": 2409,
-      "change24h": 570.812,
-      "priceUsd": 0.0002376299622882843
+      "marketCapUsd": 143374.61048787032,
+      "holders": 2335,
+      "change24h": 7878.6015,
+      "priceUsd": 0.00014605815032138638
     },
     {
-      "rank": 15,
+      "rank": 12,
       "symbol": "P=NIS",
       "name": "p=nis",
       "address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
       "network": 1399811149,
-      "marketCapUsd": 528982.8573621834,
-      "holders": 5180,
-      "change24h": 24345.547,
-      "priceUsd": 0.0005476101452091266
+      "marketCapUsd": 692291.359841894,
+      "holders": 5364,
+      "change24h": 24669.8321,
+      "priceUsd": 0.0007166692962045794
     },
     {
-      "rank": 16,
+      "rank": 13,
       "symbol": "机遇",
       "name": "危机就是机遇",
       "address": "0x3215d1d0865b51de1a90da9598f531f824927777",
       "network": 56,
-      "marketCapUsd": 46968.46062236121,
-      "holders": 795,
+      "marketCapUsd": 51373.29709910574,
+      "holders": 784,
       "change24h": 182.2091,
-      "priceUsd": 4.696846062236121e-05
+      "priceUsd": 5.137329709910574e-05
     },
     {
-      "rank": 17,
+      "rank": 14,
       "symbol": "FEPE",
       "name": "Pump Quantum Fepe",
       "address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
       "network": 1399811149,
-      "marketCapUsd": 40808.77346595797,
-      "holders": 264,
-      "change24h": 62.0984,
-      "priceUsd": 4.33420723866933e-05
+      "marketCapUsd": 59372.21738586004,
+      "holders": 329,
+      "change24h": 1900.1416,
+      "priceUsd": 6.305788498747838e-05
     },
     {
-      "rank": 18,
+      "rank": 15,
       "symbol": "MEMEHUB",
       "name": "MemeHub",
       "address": "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
@@ -204,37 +171,37 @@
       "priceUsd": 7.428990721287112e-05
     },
     {
-      "rank": 19,
+      "rank": 16,
       "symbol": "GOONER",
       "name": "GoonerTube",
       "address": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
       "network": 1399811149,
-      "marketCapUsd": 88443.22543513832,
-      "holders": 453,
+      "marketCapUsd": 93177.96577948582,
+      "holders": 452,
       "change24h": 227.5548,
-      "priceUsd": 9.032483652719543e-05
+      "priceUsd": 9.516030748042905e-05
     },
     {
-      "rank": 20,
+      "rank": 17,
       "symbol": "miao",
       "name": "miao biao",
       "address": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777",
       "network": 56,
-      "marketCapUsd": 137944.5554014376,
-      "holders": 821,
-      "change24h": 383.8899,
-      "priceUsd": 0.0001379445554014376
+      "marketCapUsd": 117370.04968784525,
+      "holders": 808,
+      "change24h": 4150.2191,
+      "priceUsd": 0.00011737004968784525
     },
     {
-      "rank": 21,
+      "rank": 18,
       "symbol": "TENDIES",
       "name": "Tendies.today",
       "address": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
       "network": 1399811149,
-      "marketCapUsd": 38390.89903277672,
-      "holders": 207,
-      "change24h": -7.3378,
-      "priceUsd": 3.88378239078262e-05
+      "marketCapUsd": 31095.026884395196,
+      "holders": 208,
+      "change24h": 1218.3857,
+      "priceUsd": 3.1457017391392804e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
