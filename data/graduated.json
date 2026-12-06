@@ -1,130 +1,130 @@
 {
-  "polledAt": "2026-12-06T18:15:23.316383Z",
-  "capturedAt": "2026-12-06T18:11:12.429Z",
+  "polledAt": "2026-12-06T19:15:26.279204Z",
+  "capturedAt": "2026-12-06T19:14:45.682Z",
   "source": "live-fomo",
   "stale": false,
   "count": 12,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "Clavicular",
+      "name": "Clavicular Coin",
+      "address": "5cyqixAww7U2LUeYC7pwwbZtdNzxo14bNrTLGJsupump",
+      "network": 1399811149,
+      "marketCapUsd": 39762.39886131921,
+      "holders": 659,
+      "change24h": 51.1861,
+      "priceUsd": 4.110121442722505e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "P=NIS",
+      "name": "p=nis",
+      "address": "Hw5XMwDioGRi9DdqsVUzdeHokx5zona1qLr8MxLupump",
+      "network": 1399811149,
+      "marketCapUsd": 58612.37607787601,
+      "holders": 1097,
+      "change24h": 114.5114,
+      "priceUsd": 5.861237607787601e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "QTC",
+      "name": "Quantus",
+      "address": "7dYdQB5gwVu6SC7VGVMJoQ3rS9BDEppsFCD5J9pQpump",
+      "network": 1399811149,
+      "marketCapUsd": 48125.70932952696,
+      "holders": 2190,
+      "change24h": 86.6726,
+      "priceUsd": 4.812570932952696e-05
+    },
+    {
+      "rank": 4,
       "symbol": "ELEVENPAY",
       "name": "ELEVENPAY",
       "address": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
       "network": 1399811149,
-      "marketCapUsd": 47320.52302514366,
-      "holders": 269,
-      "change24h": 82.7033,
-      "priceUsd": 4.732052302514366e-05
+      "marketCapUsd": 44314.45816211648,
+      "holders": 261,
+      "change24h": 71.0942,
+      "priceUsd": 4.431445816211648e-05
     },
     {
-      "rank": 2,
+      "rank": 5,
       "symbol": "SOL2.0",
       "name": "SOL2.0",
       "address": "5EHhN7giEyRnrFnqzuE3ceZRQMyM5htLFWGDHSp2pump",
       "network": 1399811149,
-      "marketCapUsd": 76121.88639176352,
-      "holders": 848,
-      "change24h": 191.0271,
-      "priceUsd": 7.612188639176352e-05
+      "marketCapUsd": 96621.91836595493,
+      "holders": 857,
+      "change24h": 272.0097,
+      "priceUsd": 9.662191836595493e-05
     },
     {
-      "rank": 3,
+      "rank": 6,
       "symbol": "Clavicular",
       "name": "The Market Mover",
       "address": "GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump",
       "network": 1399811149,
-      "marketCapUsd": 73368.58448684668,
-      "holders": 1057,
-      "change24h": 95.7782,
-      "priceUsd": 7.651348068004736e-05
+      "marketCapUsd": 40042.82449193169,
+      "holders": 977,
+      "change24h": 2.9297,
+      "priceUsd": 4.175923386783094e-05
     },
     {
-      "rank": 4,
+      "rank": 7,
       "symbol": "Orion",
       "name": "Free Willy",
       "address": "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q",
       "network": 1399811149,
-      "marketCapUsd": 40028.92414394245,
-      "holders": 723,
-      "change24h": 48.0024,
-      "priceUsd": 4.18544179311636e-05
+      "marketCapUsd": 47651.46065339611,
+      "holders": 733,
+      "change24h": 100.2892,
+      "priceUsd": 4.982457540067196e-05
     },
     {
-      "rank": 5,
-      "symbol": "Blip",
-      "name": "Blip",
-      "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-      "network": 1399811149,
-      "marketCapUsd": 477738.8629271541,
-      "holders": 4089,
-      "change24h": 1237.3538,
-      "priceUsd": 0.0005047971093613921
-    },
-    {
-      "rank": 6,
-      "symbol": "Oscar",
-      "name": "Oscar's Pajama Party",
-      "address": "94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump",
-      "network": 1399811149,
-      "marketCapUsd": 32451.67588241219,
-      "holders": 210,
-      "change24h": 33.2482,
-      "priceUsd": 3.246299329439565e-05
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "symbol": "MINT",
       "name": "Mint Desk",
       "address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
       "network": 1399811149,
-      "marketCapUsd": 160457.8183809727,
+      "marketCapUsd": 175970.6101945092,
       "holders": 742,
-      "change24h": 587.1234,
-      "priceUsd": 0.0001654725244249831
+      "change24h": 442.3235,
+      "priceUsd": 0.0001814701295785721
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "PICOLAS",
       "name": "Picolas Cage",
       "address": "DGXqZM4HwpNTVFK7Mm7xXGN1KRmjnYpQgAd9TGtRpump",
       "network": 1399811149,
-      "marketCapUsd": 34218.96235289543,
-      "holders": 79,
-      "change24h": 37.5662,
-      "priceUsd": 3.42189638228063e-05
+      "marketCapUsd": 32823.5408349092,
+      "holders": 71,
+      "change24h": 31.9247,
+      "priceUsd": 3.282354224487829e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "ALM",
       "name": "Asian Lives Matter",
       "address": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
       "network": 56,
-      "marketCapUsd": 105672.4847417541,
-      "holders": 901,
-      "change24h": 291.9728,
-      "priceUsd": 0.0001056724847417541
+      "marketCapUsd": 107618.8071319492,
+      "holders": 893,
+      "change24h": 299.2571,
+      "priceUsd": 0.0001076188071319492
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "TEST",
       "name": "Testicular",
       "address": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
       "network": 1399811149,
-      "marketCapUsd": 130500.2419791258,
-      "holders": 606,
-      "change24h": 474.7048,
-      "priceUsd": 0.0001357521149879529
-    },
-    {
-      "rank": 11,
-      "symbol": "guy",
-      "name": "the little guy",
-      "address": "gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump",
-      "network": 1399811149,
-      "marketCapUsd": 39544.2943748196,
-      "holders": 513,
-      "change24h": 7.797,
-      "priceUsd": 4.171862650621541e-05
+      "marketCapUsd": 195606.1444278281,
+      "holders": 694,
+      "change24h": 778.3617,
+      "priceUsd": 0.0002034795409859207
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "Gooncil",
       "address": "5jngRiTtDLVKCZx349y6SB8HC96YWDcx3dkTHhkUpump",
       "network": 1399811149,
-      "marketCapUsd": 31136.3908895259,
-      "holders": 436,
-      "change24h": 35.196,
-      "priceUsd": 3.204668187190154e-05
+      "marketCapUsd": 31167.89383585051,
+      "holders": 435,
+      "change24h": 35.272,
+      "priceUsd": 3.207910582567558e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
