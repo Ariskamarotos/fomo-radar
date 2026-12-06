@@ -1,108 +1,108 @@
 {
-  "polledAt": "2026-12-06T21:15:31.271631Z",
-  "capturedAt": "2026-12-06T21:15:22.214Z",
+  "polledAt": "2026-12-06T22:15:30.014178Z",
+  "capturedAt": "2026-12-06T22:13:28.068Z",
   "source": "live-fomo",
   "stale": false,
   "count": 14,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Jensen Drama",
-      "name": "Jensen Scandal",
-      "address": "HWtu4B938kPuYEQgUEbeW61iL96k1dmMYhtdDuJNpump",
+      "symbol": "Singularity",
+      "name": "The Singularity",
+      "address": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump",
       "network": 1399811149,
-      "marketCapUsd": 38414.29924467582,
-      "holders": 711,
-      "change24h": 67.2885,
-      "priceUsd": 3.841429924467582e-05
+      "marketCapUsd": 62186.91086552593,
+      "holders": 754,
+      "change24h": 193.2626,
+      "priceUsd": 6.3924712620658e-05
     },
     {
       "rank": 2,
+      "symbol": "Tesla Throne",
+      "name": "Elon Reigns Again",
+      "address": "F5pyxdpZJGbnkGdaf4JNUPKaLhJxg2M36NDn2exCpump",
+      "network": 1399811149,
+      "marketCapUsd": 75045.77307369688,
+      "holders": 787,
+      "change24h": 181.9507,
+      "priceUsd": 7.504577307369688e-05
+    },
+    {
+      "rank": 3,
       "symbol": "SOLARK",
       "name": "Solark",
       "address": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
       "network": 1399811149,
-      "marketCapUsd": 66928.14656633598,
-      "holders": 483,
+      "marketCapUsd": 40935.95635800465,
+      "holders": 381,
       "change24h": 1308.5075,
-      "priceUsd": 6.697700423882097e-05
+      "priceUsd": 4.096583968290169e-05
     },
     {
-      "rank": 3,
+      "rank": 4,
       "symbol": "huang",
       "name": "huang",
       "address": "AYg4UseSZMR6id5hHy6KHRY7NicBvLh7X4tKRzpypump",
       "network": 1399811149,
-      "marketCapUsd": 35044.15718541241,
-      "holders": 241,
-      "change24h": 37.9025,
-      "priceUsd": 3.504415718541241e-05
+      "marketCapUsd": 53617.96511086041,
+      "holders": 214,
+      "change24h": 83.7111,
+      "priceUsd": 5.361796511086041e-05
     },
     {
-      "rank": 4,
+      "rank": 5,
       "symbol": "GRILLBILL",
       "name": "Grill Bill",
       "address": "CzbvcnSJNHr2LooSY7EyGJHnoGaujZJEy1GJMBkppump",
       "network": 1399811149,
-      "marketCapUsd": 51872.4219316462,
-      "holders": 826,
-      "change24h": 100.6735,
-      "priceUsd": 5.187242352506481e-05
+      "marketCapUsd": 111547.9930861366,
+      "holders": 856,
+      "change24h": 316.5359,
+      "priceUsd": 0.0001115479965126712
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "Gemini",
       "name": "Google Gemini",
       "address": "DehSbqp8kC5KUzDasnmh2Hg1QLRYCtA5Ydvr4Rkppump",
       "network": 1399811149,
-      "marketCapUsd": 56222.66666001258,
-      "holders": 2239,
-      "change24h": 111.2332,
-      "priceUsd": 5.627963507172138e-05
+      "marketCapUsd": 118812.3915754015,
+      "holders": 2250,
+      "change24h": 338.9445,
+      "priceUsd": 0.0001189327799105956
     },
     {
-      "rank": 6,
+      "rank": 7,
       "symbol": "GARY",
       "name": "Gary",
       "address": "DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump",
       "network": 1399811149,
-      "marketCapUsd": 73562.86512694346,
-      "holders": 279,
-      "change24h": 193.1325,
-      "priceUsd": 7.356286512694346e-05
+      "marketCapUsd": 58053.07061594447,
+      "holders": 258,
+      "change24h": 152.8064,
+      "priceUsd": 5.805307061594448e-05
     },
     {
-      "rank": 7,
+      "rank": 8,
       "symbol": "SpaceX",
       "name": "SpaceX",
       "address": "7p6PgjaFWtKWYJuPESep66ik1jngrLarRQYCGAwKpump",
       "network": 1399811149,
-      "marketCapUsd": 63221.88243355908,
-      "holders": 2232,
-      "change24h": 138.4868,
-      "priceUsd": 6.322188243355908e-05
+      "marketCapUsd": 66263.06015453662,
+      "holders": 2238,
+      "change24h": 148.9214,
+      "priceUsd": 6.626306015453662e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "UNKNOWN",
       "name": "THE UNKNOWN",
       "address": "6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4",
       "network": 1399811149,
-      "marketCapUsd": 44387.65907981488,
-      "holders": 219,
-      "change24h": 32.9117,
-      "priceUsd": 4.438765907981487e-05
-    },
-    {
-      "rank": 9,
-      "symbol": "LAURA",
-      "name": "Laura Sats",
-      "address": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
-      "network": 1399811149,
-      "marketCapUsd": 224249.6072864443,
-      "holders": 2394,
-      "change24h": 430.3426,
-      "priceUsd": 0.0002277874998992593
+      "marketCapUsd": 33483.62705977885,
+      "holders": 221,
+      "change24h": 31.6962,
+      "priceUsd": 3.348362705977885e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "ELEVENPAY",
       "address": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
       "network": 1399811149,
-      "marketCapUsd": 60048.1636200621,
-      "holders": 289,
-      "change24h": 131.7004,
-      "priceUsd": 6.00481636200621e-05
+      "marketCapUsd": 59712.01773719922,
+      "holders": 282,
+      "change24h": 133.516,
+      "priceUsd": 5.971201773719922e-05
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Mint Desk",
       "address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
       "network": 1399811149,
-      "marketCapUsd": 93265.82798725228,
-      "holders": 767,
-      "change24h": 273.7396,
-      "priceUsd": 9.618061715755532e-05
+      "marketCapUsd": 84843.90240482453,
+      "holders": 754,
+      "change24h": 264.5835,
+      "priceUsd": 8.749548544689682e-05
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "Asian Lives Matter",
       "address": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
       "network": 56,
-      "marketCapUsd": 97819.5124550906,
-      "holders": 871,
-      "change24h": 262.9872,
-      "priceUsd": 9.78195124550906e-05
+      "marketCapUsd": 80707.21253981433,
+      "holders": 868,
+      "change24h": 247.0598,
+      "priceUsd": 8.070721253981432e-05
     },
     {
       "rank": 13,
@@ -143,10 +143,10 @@
       "name": "Testicular",
       "address": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
       "network": 1399811149,
-      "marketCapUsd": 133500.6148630746,
-      "holders": 654,
-      "change24h": 483.2282,
-      "priceUsd": 0.0001388741847202014
+      "marketCapUsd": 137252.3196100735,
+      "holders": 651,
+      "change24h": 523.5444,
+      "priceUsd": 0.0001427769003637569
     },
     {
       "rank": 14,
@@ -154,10 +154,10 @@
       "name": "Gooncil",
       "address": "5jngRiTtDLVKCZx349y6SB8HC96YWDcx3dkTHhkUpump",
       "network": 1399811149,
-      "marketCapUsd": 40770.02026118455,
-      "holders": 438,
-      "change24h": 48.9359,
-      "priceUsd": 4.196196868524745e-05
+      "marketCapUsd": 34596.93043922666,
+      "holders": 445,
+      "change24h": 52.212,
+      "priceUsd": 3.560839732063692e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
