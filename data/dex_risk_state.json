@@ -2,15 +2,15 @@
   "contracts": {
     "solana|4kjruqghdssqkmdffcjv7vb62hpfhtxywc2t6jpqzdnz": {
       "peak": 0.019504746693461666,
-      "price": 0.001047747071319298,
-      "liquidity": 137431.58,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.001026555871662185,
+      "liquidity": 136067.79,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|4cxjzymnof1p6exhxhv1twps2x47cuumlwtge18spump": {
       "peak": 0.013218022310455536,
-      "price": 0.0029748100042051593,
-      "liquidity": 210605.94,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0028910164036532677,
+      "liquidity": 205783.37,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "bsc|0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15": {
       "peak": 3.1366727929416837e-06,
@@ -26,9 +26,9 @@
     },
     "solana|ai66lhzg9mczg1wkdawwqduvaxpnduuv8m3uyq5ppump": {
       "peak": 0.02326872672011996,
-      "price": 0.018112517565569558,
-      "liquidity": 1239662.23,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0178111781426037,
+      "liquidity": 1222726.27,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "bsc|0x1501ee216eed4470ae89d0ae6310954c1e617777": {
       "peak": 0.0009656379671832462,
@@ -38,15 +38,15 @@
     },
     "solana|gexthzhgaswpaq7fi8qrhfubjpimunsyhjiaa7xzpump": {
       "peak": 0.00374733569174748,
-      "price": 0.0003375781012830894,
-      "liquidity": 54553.85,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0003365925110126061,
+      "liquidity": 54545.46,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|2j5sas7xy776qcbpypqbzjyqsatkifgrwjferthnw2zm": {
       "peak": 0.014398023113670107,
-      "price": 0.009080806494768376,
-      "liquidity": 410701.76,
-      "checkedAt": "2026-12-05T16:15:24.923179Z"
+      "price": 0.01085198505233476,
+      "liquidity": 479739.44,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|8wbxhyckbgimalpdvnkxcvzgm1tag4gn69jzfejtpump": {
       "peak": 0.00030695515733489027,
@@ -62,9 +62,9 @@
     },
     "solana|bv1a7cej5arnjqhmw4krqqafesmsd5lwcdnuzq52bmmr": {
       "peak": 0.004429746216793902,
-      "price": 0.00126530489097631,
-      "liquidity": 185103.56,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.001244908052414682,
+      "liquidity": 182992.52,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|dkycjobf7hptl9ryqbrderq2iwvizpfbgwwpwnxdpump": {
       "peak": 0.006441946879975752,
@@ -86,9 +86,9 @@
     },
     "solana|7sl2vnfyschvog5oqy9nmtqu1wceamiqzwoqolqpump": {
       "peak": 0.0020862060643164707,
-      "price": 0.0009158922419179382,
-      "liquidity": 113824.11,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0009048378424879238,
+      "liquidity": 112651.71,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "bsc|0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039": {
       "peak": 0.002147797810793483,
@@ -104,9 +104,9 @@
     },
     "solana|hcrlc9vdgjlek154xdawfb1dmvj98dosqcwthgqidejr": {
       "peak": 0.026173215886930418,
-      "price": 0.019014092788194128,
-      "liquidity": 565202.74,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.01900344399659619,
+      "liquidity": 565907.43,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|bwjfbnexpapg7uoqbyp5kswwgcqba8qcdma2dqiepump": {
       "peak": 0.0005751557245010318,
@@ -128,9 +128,9 @@
     },
     "solana|dew9dsn6qpwynthphcpmmabzp1q4cekr9xqxari98wdp": {
       "peak": 0.020090692019459774,
-      "price": 0.01643196121645926,
-      "liquidity": 501144.72,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.01634398012335769,
+      "liquidity": 499542.75,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|5kjxg6x13axntm98axjgjnqcb82yzwhsnvjvx78cpump": {
       "peak": 0.0007552286388074609,
@@ -224,9 +224,9 @@
     },
     "solana|ce2gx9kgxj6c9mp5b5x1sn9mg87jwebrqby4zqo3pump": {
       "peak": 0.02924013699062128,
-      "price": 0.021859347160255727,
-      "liquidity": 1196291.05,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.021147692184983666,
+      "liquidity": 1174958.62,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|hzbiepf2om658epjnrrqxharz5l9ddm8akpsh2r5pump": {
       "peak": 0.0007677508044857023,
@@ -284,9 +284,9 @@
     },
     "solana|65ih8k736qnhuuhm1tt8x7yjxpj517hppq8brvdwring": {
       "peak": 0.00414327889002345,
-      "price": 0.001973508787723554,
-      "liquidity": 131269.6,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0019621848200450415,
+      "liquidity": 130042.97,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|gm8eysyt8nrssouldeyshbrsudhouoib9en4ew3yetch": {
       "peak": 0.0015970264595918957,
@@ -428,9 +428,9 @@
     },
     "solana|9crcn9rgt8v2imem2baks13yhmeais3rum3rpvtgpump": {
       "peak": 0.043451371012810686,
-      "price": 0.01621209225526278,
-      "liquidity": 669138.21,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.01608622879180938,
+      "liquidity": 664217.43,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|2xcd5qhx5tw6pguo7zfghssanrjjwpa7sz1fu4fwcjjx": {
       "peak": 0.00041894168228063855,
@@ -494,9 +494,9 @@
     },
     "solana|b34nxkzcgsjb9chlushprpxle3wfswyet8cqkzzmpump": {
       "peak": 0.003053546247507837,
-      "price": 0.0004407891429437759,
-      "liquidity": 69392.77,
-      "checkedAt": "2026-12-05T16:15:24.923179Z"
+      "price": 0.00032450069409457904,
+      "liquidity": 62945.6,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|zk42ztz6tdfugd1f7culojmdux2b91auzpfk7hvpump": {
       "peak": 0.0004648853938040201,
@@ -560,9 +560,9 @@
     },
     "solana|cm6fnnmk7nfzstp9czpsqa2v3jjzbcygaxdjysmhpump": {
       "peak": 0.009386508776169795,
-      "price": 0.004444530042551282,
-      "liquidity": 417618.81,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.004443169821551299,
+      "liquidity": 415906.38,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|ejaxervku4kevxn3narjvrtgamajyp9zumeka7jjpump": {
       "peak": 0.0007419459094730145,
@@ -775,10 +775,10 @@
       "checkedAt": "2026-11-24T18:15:28.043521Z"
     },
     "solana|j8psdnp3qewkq2z1jjjfdmaqf7kcaijhr7gbr5kzpump": {
-      "peak": 0.001635534033842749,
-      "price": 0.001635534033842749,
-      "liquidity": 234086.02,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "peak": 0.0018715301577255368,
+      "price": 0.0018715301577255368,
+      "liquidity": 243058.41,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "base|0xb200000000000000000000187f7071d6e321a7d2": {
       "peak": 123.6513481834472,
@@ -919,10 +919,10 @@
       "checkedAt": "2026-11-27T19:15:24.979158Z"
     },
     "solana|anvsl4a6tjkaxjspg7xvshqa7kymfcpw42jpuhvtpump": {
-      "peak": 0.00026965411516551523,
-      "price": 0.00026965411516551523,
-      "liquidity": 43701.07,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "peak": 0.00032437358084132825,
+      "price": 0.00032437358084132825,
+      "liquidity": 47676.55,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|9tkbd3vfamsxseaicd9jvqwpwwaoli4fsgwmzl2cpump": {
       "peak": 0.0009267252670900366,
@@ -992,9 +992,9 @@
     },
     "solana|gxjswdomqkdebhon9alxz8chuusvkg3x8v3najjdpump": {
       "peak": 0.0015225807147440779,
-      "price": 0.0004096189670635775,
-      "liquidity": 77066.19,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.00040606069288430784,
+      "liquidity": 76813.41,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|9mslfyfxbrsbrapczapupmcnmpqntel1vpkh1aeypump": {
       "peak": 0.00037799545595192043,
@@ -1028,9 +1028,9 @@
     },
     "solana|cm65k38bqgepyknqbjgrrdymhyxgh9xtqg2hpqtfpump": {
       "peak": 0.0029042701514487798,
-      "price": 0.0018873655430986954,
-      "liquidity": 175042.11,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0017862895500973723,
+      "liquidity": 178178.32,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|zcrvzm7gafygde8grwasyxnryl47sjlvuqlaf1bdoor": {
       "peak": 0.0013692177845532007,
@@ -1064,9 +1064,9 @@
     },
     "solana|b2hu7pekokmhkmhfza5tfn3yjdwlelq6fg85saoo111": {
       "peak": 0.0014144531633982639,
-      "price": 0.0006774251965574707,
-      "liquidity": 67896.9,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0006348955487952291,
+      "liquidity": 65961.14,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|4te4fqb2c4pfrg4h3srfjky3kukewuqn5getbrrlpump": {
       "peak": 0.0004419343501224049,
@@ -1106,9 +1106,9 @@
     },
     "solana|6gmafsys4gk3fdao5fzzysqppzawsa4rujhacpmpungx": {
       "peak": 0.07504930758114466,
-      "price": 0.052775894887682216,
-      "liquidity": 915181.36,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.052158357411495895,
+      "liquidity": 914824.89,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "ethereum|0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74": {
       "peak": 0.0007046214155148341,
@@ -1124,9 +1124,9 @@
     },
     "solana|f48fcvzsx7yj17mn8ig4gqky6gm4qk3gzrgxtrtegam4": {
       "peak": 0.061440843864638175,
-      "price": 0.010155053981517196,
-      "liquidity": 60526.97,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.009312318775549534,
+      "liquidity": 57613.47,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|4mmqy9bwkxxttsk3w227q5abt6yfy8pmn9ze7wmaxky8": {
       "peak": 0.002427428989654769,
@@ -1154,9 +1154,9 @@
     },
     "solana|5uuh9rtdispq6hks6bp4ndu9pnjpxrxuiw6shbtbhgh2": {
       "peak": 0.024784271985393305,
-      "price": 0.02104114325269064,
-      "liquidity": 1700926.44,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.02083485641741482,
+      "liquidity": 1684400.51,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|5dvxtz5qwgafnhtwu3ls3qrwx1u4lqsfecujgkk4qec6": {
       "peak": 0.0010271017844272988,
@@ -1190,9 +1190,9 @@
     },
     "solana|8timkgvsrat9tm2esko8zvtt99lzlpefum4snzazixaq": {
       "peak": 0.0021725307627277484,
-      "price": 0.0009234751199098623,
-      "liquidity": 107295.73,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0010454689653178707,
+      "liquidity": 111663.6,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "solana|auucehq7sm2i5gmahrpe961vowcty8u6mgrkhcv7pump": {
       "peak": 0.003019242078538114,
@@ -1352,15 +1352,15 @@
     },
     "solana|2v1vcrwbu9qpdfapnz8imwx8dtjzjk8ery55jr5upump": {
       "peak": 0.0006638250638158342,
-      "price": 0.0006638250638158342,
-      "liquidity": 71781.61,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0004716919382394007,
+      "liquidity": 59987.46,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     },
     "base|0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": {
       "peak": 0.0038004166088869817,
-      "price": 0.0038004166088869817,
-      "liquidity": 26058.31,
-      "checkedAt": "2026-12-06T17:15:46.632394Z"
+      "price": 0.0034998351433631093,
+      "liquidity": 24613.21,
+      "checkedAt": "2026-12-06T18:15:23.760673Z"
     }
   }
 }
