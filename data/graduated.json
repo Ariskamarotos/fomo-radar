@@ -1,130 +1,108 @@
 {
-  "polledAt": "2026-12-07T15:15:25.700382Z",
-  "capturedAt": "2026-12-07T15:10:41.834Z",
+  "polledAt": "2026-12-07T16:15:32.371806Z",
+  "capturedAt": "2026-12-07T16:15:32.328Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 11,
+  "count": 9,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "BASALT",
-      "name": "Basalt",
-      "address": "9AVbjg34nf2h9Kwt56Hr1qBzL6pnAgDZYtgewZ84MsRv",
-      "network": 1399811149,
-      "marketCapUsd": 54625.6187059529,
-      "holders": 704,
-      "change24h": -92.3671,
-      "priceUsd": 5.645618115812372e-05
-    },
-    {
-      "rank": 2,
-      "symbol": "QRA",
-      "name": "量子抗逆联盟",
-      "address": "0xb3df8ef1bd81e609ddb6754b44fe782e982b7777",
-      "network": 56,
-      "marketCapUsd": 30786.46840340264,
-      "holders": 183,
-      "change24h": -2.968,
-      "priceUsd": 3.081780955527319e-05
-    },
-    {
-      "rank": 3,
       "symbol": "PQSB",
       "name": "Practical Quantum Safe Bitcoin",
       "address": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
       "network": 1399811149,
-      "marketCapUsd": 49505.08861474849,
-      "holders": 291,
-      "change24h": 13.2227,
-      "priceUsd": 5.043038480920183e-05
+      "marketCapUsd": 47140.910940256086,
+      "holders": 361,
+      "change24h": 1794.0124,
+      "priceUsd": 4.802201845297121e-05
     },
     {
-      "rank": 4,
-      "symbol": "STC",
-      "name": "SHITCOIN",
-      "address": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
-      "network": 1399811149,
-      "marketCapUsd": 47622.54202331874,
-      "holders": 821,
-      "change24h": 15.5204,
-      "priceUsd": 4.909545573578163e-05
-    },
-    {
-      "rank": 5,
+      "rank": 2,
       "symbol": "龙井",
       "name": "龙井",
       "address": "0x16d2577987bc16e06ac9c56566393a5ffb557777",
       "network": 56,
-      "marketCapUsd": 78854.55646650947,
-      "holders": 706,
+      "marketCapUsd": 60156.50004171037,
+      "holders": 690,
       "change24h": 171.2875,
-      "priceUsd": 7.885455646650947e-05
+      "priceUsd": 6.015650004171037e-05
     },
     {
-      "rank": 6,
+      "rank": 3,
       "symbol": "BITCOINER",
       "name": "Bitcoiner",
       "address": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
       "network": 1399811149,
-      "marketCapUsd": 272459.6561636078,
-      "holders": 3709,
-      "change24h": 599.0846,
-      "priceUsd": 0.0002745781873978189
+      "marketCapUsd": 239331.09086695765,
+      "holders": 3516,
+      "change24h": 9267.9632,
+      "priceUsd": 0.00024119202836669153
     },
     {
-      "rank": 7,
+      "rank": 4,
       "symbol": "👍",
       "name": "👍",
       "address": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump",
       "network": 1399811149,
-      "marketCapUsd": 36888.8913323526,
-      "holders": 306,
-      "change24h": 52.6142,
-      "priceUsd": 3.85217467411617e-05
+      "marketCapUsd": 44191.59224137318,
+      "holders": 308,
+      "change24h": 54.4552,
+      "priceUsd": 4.614769549655363e-05
     },
     {
-      "rank": 8,
+      "rank": 5,
+      "symbol": "ECSTASY",
+      "name": "Ecstasy Pill",
+      "address": "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump",
+      "network": 1399811149,
+      "marketCapUsd": 30871.36269826286,
+      "holders": 496,
+      "change24h": -59.453,
+      "priceUsd": 3.249357738847786e-05
+    },
+    {
+      "rank": 6,
       "symbol": "Cockroach",
       "name": "Multi Cycle Cockroach",
       "address": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT",
       "network": 1399811149,
-      "marketCapUsd": 86050.19763134312,
-      "holders": 728,
-      "change24h": 231.1724,
-      "priceUsd": 9.002946348199415e-05
+      "marketCapUsd": 104948.8981105517,
+      "holders": 714,
+      "change24h": 234.3535,
+      "priceUsd": 0.0001098021067935108
     },
     {
-      "rank": 9,
+      "rank": 7,
       "symbol": "SOLARK",
       "name": "Solark",
       "address": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
       "network": 1399811149,
-      "marketCapUsd": 32059.24023074052,
-      "holders": 275,
-      "change24h": -66.7789,
-      "priceUsd": 3.208264353622065e-05
+      "marketCapUsd": 33713.72091523847,
+      "holders": 274,
+      "change24h": -61.4698,
+      "priceUsd": 3.373833199472047e-05
     },
     {
-      "rank": 10,
+      "rank": 8,
       "symbol": "GARY",
       "name": "Gary",
       "address": "DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump",
       "network": 1399811149,
-      "marketCapUsd": 62766.00062418044,
-      "holders": 247,
-      "change24h": 108.4055,
-      "priceUsd": 6.276600062418044e-05
+      "marketCapUsd": 65541.34117142363,
+      "holders": 248,
+      "change24h": 141.5807,
+      "priceUsd": 6.554134117142363e-05
     },
     {
-      "rank": 11,
+      "rank": 9,
       "symbol": "ELEVENPAY",
       "name": "ELEVENPAY",
       "address": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
       "network": 1399811149,
-      "marketCapUsd": 69365.74164626202,
-      "holders": 267,
-      "change24h": 164.7265,
-      "priceUsd": 6.936574164626202e-05
+      "marketCapUsd": 64506.10330189611,
+      "holders": 257,
+      "change24h": 160.4621,
+      "priceUsd": 6.450610330189611e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
