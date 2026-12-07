@@ -1,108 +1,97 @@
 {
-  "polledAt": "2026-12-07T05:15:24.115643Z",
-  "capturedAt": "2026-12-07T05:13:45.726Z",
+  "polledAt": "2026-12-07T06:15:24.418996Z",
+  "capturedAt": "2026-12-07T06:14:52.114Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 9,
+  "count": 8,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Jesus",
-      "name": "So Did Jesus",
-      "address": "AepKuFdWgDtEo7zJcoDWUm8MU2JvN1fgG18D3NRzpump",
+      "symbol": "JENSEN",
+      "name": "Jensen Is Back",
+      "address": "HUvN69yhjkhd6zfqaBXrhWmJLoVFAnkqktyt6yJhpump",
       "network": 1399811149,
-      "marketCapUsd": 53843.48228713401,
-      "holders": 1208,
-      "change24h": 138.894,
-      "priceUsd": 5.384348228713402e-05
+      "marketCapUsd": 48741.94253716804,
+      "holders": 2671,
+      "change24h": 4.4599,
+      "priceUsd": 4.874194253716804e-05
     },
     {
       "rank": 2,
-      "symbol": "CLAUDIA",
-      "name": "Claudia",
-      "address": "EVqs2sYaSxErZMQgKpPHVUTGvJCsKFUZFJi4Tw1BRo8Z",
+      "symbol": "Next",
+      "name": "Next DEX",
+      "address": "8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump",
       "network": 1399811149,
-      "marketCapUsd": 69220.1936232873,
-      "holders": 545,
-      "change24h": 119.0537,
-      "priceUsd": 6.92201936232873e-05
+      "marketCapUsd": 139207.4933370893,
+      "holders": 1254,
+      "change24h": 176.5392,
+      "priceUsd": 0.0001439396925975436
     },
     {
       "rank": 3,
-      "symbol": "美猴王",
-      "name": "西游记之真假美猴王",
-      "address": "0xbcff1e00b2d91e3d77168ea9fb89fc1aea9d7777",
-      "network": 56,
-      "marketCapUsd": 48139.75469575606,
-      "holders": 253,
-      "change24h": 969.9795,
-      "priceUsd": 4.813975469575606e-05
-    },
-    {
-      "rank": 4,
       "symbol": "BITCOINER",
       "name": "Bitcoiner",
       "address": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
       "network": 1399811149,
-      "marketCapUsd": 235891.2646259545,
-      "holders": 3664,
-      "change24h": 473.7467,
-      "priceUsd": 0.0002377191625850395
+      "marketCapUsd": 215274.3013584148,
+      "holders": 3498,
+      "change24h": 321.4495,
+      "priceUsd": 0.0002169424405187201
     },
     {
-      "rank": 5,
+      "rank": 4,
       "symbol": "Cockroach",
       "name": "Multi Cycle Cockroach",
       "address": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT",
       "network": 1399811149,
-      "marketCapUsd": 55182.97094965217,
-      "holders": 729,
-      "change24h": 81.4301,
-      "priceUsd": 5.773482693466893e-05
+      "marketCapUsd": 49938.44063812221,
+      "holders": 730,
+      "change24h": 112.0163,
+      "priceUsd": 5.224777097013834e-05
     },
     {
-      "rank": 6,
+      "rank": 5,
       "symbol": "SOLARK",
       "name": "Solark",
       "address": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
       "network": 1399811149,
-      "marketCapUsd": 36164.36340773168,
-      "holders": 293,
-      "change24h": -55.9929,
-      "priceUsd": 3.619076346082821e-05
+      "marketCapUsd": 34265.32084688181,
+      "holders": 281,
+      "change24h": -58.9754,
+      "priceUsd": 3.429033459534817e-05
     },
     {
-      "rank": 7,
+      "rank": 6,
       "symbol": "GARY",
       "name": "Gary",
       "address": "DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump",
       "network": 1399811149,
-      "marketCapUsd": 41486.46139387137,
-      "holders": 260,
-      "change24h": 57.791,
-      "priceUsd": 4.148646139387137e-05
+      "marketCapUsd": 41314.05366081592,
+      "holders": 258,
+      "change24h": 51.2721,
+      "priceUsd": 4.131405366081591e-05
     },
     {
-      "rank": 8,
+      "rank": 7,
       "symbol": "ELEVENPAY",
       "name": "ELEVENPAY",
       "address": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
       "network": 1399811149,
-      "marketCapUsd": 71838.82799359981,
-      "holders": 275,
-      "change24h": 204.3586,
-      "priceUsd": 7.183882799359982e-05
+      "marketCapUsd": 74208.12823484578,
+      "holders": 278,
+      "change24h": 170.7357,
+      "priceUsd": 7.420812823484578e-05
     },
     {
-      "rank": 9,
+      "rank": 8,
       "symbol": "MINT",
       "name": "Mint Desk",
       "address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
       "network": 1399811149,
-      "marketCapUsd": 88683.51318738608,
-      "holders": 734,
-      "change24h": 273.8465,
-      "priceUsd": 9.145509361937828e-05
+      "marketCapUsd": 88273.88504293827,
+      "holders": 715,
+      "change24h": 264.1699,
+      "priceUsd": 9.103266357626024e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
