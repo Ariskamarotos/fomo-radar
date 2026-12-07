@@ -1,97 +1,97 @@
 {
-  "polledAt": "2026-12-07T04:15:22.526843Z",
-  "capturedAt": "2026-12-07T04:10:26.231Z",
+  "polledAt": "2026-12-07T05:15:23.113881Z",
+  "capturedAt": "2026-12-07T05:15:02.591Z",
   "source": "live-fomo",
   "stale": false,
   "count": 25,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "BITCOINER",
-      "name": "Bitcoiner",
-      "address": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
-      "network": 1399811149,
-      "marketCapUsd": 279920.43433442124,
-      "holders": 3986,
-      "change24h": 15721.8715,
-      "priceUsd": 0.0002820895099525346
+      "symbol": "MEME",
+      "name": "A Meme Coin",
+      "address": "0x385f4f8ae47651ce5f58f5265395a669f8281e18",
+      "network": 4663,
+      "marketCapUsd": 9034351.773359703,
+      "holders": 30396,
+      "change24h": 135.3991,
+      "priceUsd": 0.00903435863947227
     },
     {
       "rank": 2,
       "symbol": "AMC",
       "name": "A Meme Coin",
-      "address": "0x385f4f8ae47651ce5f58f5265395a669f8281e18",
+      "address": "0xe0514a254b465c8c804f77230fb1059f84b21e18",
       "network": 4663,
-      "marketCapUsd": 10646516.024094213,
-      "holders": 29692,
-      "change24h": 183.4775,
-      "priceUsd": 0.01064652411545254
+      "marketCapUsd": 323071.0586604088,
+      "holders": 2448,
+      "change24h": 737.6926,
+      "priceUsd": 0.0003230710586604168
     },
     {
       "rank": 3,
-      "symbol": "Blip",
-      "name": "Blip",
-      "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-      "network": 1399811149,
-      "marketCapUsd": 242940.82042112504,
-      "holders": 4372,
-      "change24h": 11322.1235,
-      "priceUsd": 0.0002567030780867299
-    },
-    {
-      "rank": 4,
       "symbol": "Pois",
       "name": "Pois",
       "address": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
       "network": 1399811149,
-      "marketCapUsd": 2431552.5410034824,
-      "holders": 6071,
-      "change24h": 53.577,
-      "priceUsd": 0.0024355010719349784
+      "marketCapUsd": 2455031.380559508,
+      "holders": 6121,
+      "change24h": 47.7678,
+      "priceUsd": 0.002459018038129297
+    },
+    {
+      "rank": 4,
+      "symbol": "Blip",
+      "name": "Blip",
+      "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+      "network": 1399811149,
+      "marketCapUsd": 242089.6168052154,
+      "holders": 4309,
+      "change24h": 9187.6489,
+      "priceUsd": 0.0002558036549765922
     },
     {
       "rank": 5,
-      "symbol": "币安人",
-      "name": "币安人",
-      "address": "0x0a2679f3f817c54809ea6f9dc74a301d114b084f",
-      "network": 56,
-      "marketCapUsd": 368618.68703432934,
-      "holders": 7562,
-      "change24h": -94.6671,
-      "priceUsd": 1.02677738068015e-09
-    },
-    {
-      "rank": 6,
-      "symbol": "mihao",
-      "name": "ni hao cat",
-      "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "network": 1399811149,
-      "marketCapUsd": 2823315.7176095154,
-      "holders": 49089,
-      "change24h": 3.2555,
-      "priceUsd": 0.0030009934321078655
-    },
-    {
-      "rank": 7,
       "symbol": "AgenC",
       "name": "AgenC",
       "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
       "network": 1399811149,
-      "marketCapUsd": 763607.7684044776,
-      "holders": 4887,
-      "change24h": 58.9262,
-      "priceUsd": 0.001091386839539742
+      "marketCapUsd": 753352.4876351196,
+      "holders": 4896,
+      "change24h": 39.0237,
+      "priceUsd": 0.001076729473637285
     },
     {
-      "rank": 8,
+      "rank": 6,
       "symbol": "CLAUDIA",
       "name": "Claudia",
       "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
       "network": 1399811149,
-      "marketCapUsd": 9900181.487094926,
-      "holders": 18452,
-      "change24h": -4.7875,
-      "priceUsd": 0.010462968851108896
+      "marketCapUsd": 10348632.52374302,
+      "holders": 18436,
+      "change24h": 1.7858,
+      "priceUsd": 0.01093691260999986
+    },
+    {
+      "rank": 7,
+      "symbol": "mihao",
+      "name": "ni hao cat",
+      "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "network": 1399811149,
+      "marketCapUsd": 2935795.572711288,
+      "holders": 49092,
+      "change24h": 9.4137,
+      "priceUsd": 0.003120551901711352
+    },
+    {
+      "rank": 8,
+      "symbol": "ANSEM",
+      "name": "The Black Bull",
+      "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "network": 1399811149,
+      "marketCapUsd": 17357983.070435,
+      "holders": 154454,
+      "change24h": 12.0551,
+      "priceUsd": 0.017357983070435
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "Quantum Inu",
       "address": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
       "network": 1399811149,
-      "marketCapUsd": 863514.9847840284,
-      "holders": 10402,
-      "change24h": 48.9398,
-      "priceUsd": 0.0009065428606503317
+      "marketCapUsd": 788233.4693954099,
+      "holders": 10405,
+      "change24h": 40.2561,
+      "priceUsd": 0.0008274498454566091
     },
     {
       "rank": 10,
@@ -110,32 +110,32 @@
       "name": "Cate",
       "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
       "network": 1399811149,
-      "marketCapUsd": 17376652.49169128,
-      "holders": 144263,
-      "change24h": 0.5261,
-      "priceUsd": 0.01802297597039414
+      "marketCapUsd": 17492548.65245401,
+      "holders": 144264,
+      "change24h": 4.2605,
+      "priceUsd": 0.01814318288144829
     },
     {
       "rank": 11,
+      "symbol": "AI",
+      "name": "Artificial Inu",
+      "address": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+      "network": 4663,
+      "marketCapUsd": 16176805.49085134,
+      "holders": 60443,
+      "change24h": 10.4006,
+      "priceUsd": 0.01636906218876017
+    },
+    {
+      "rank": 12,
       "symbol": "SI",
       "name": "Super Inu",
       "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
       "network": 1399811149,
-      "marketCapUsd": 15778849.687089972,
-      "holders": 51778,
-      "change24h": 12.1969,
-      "priceUsd": 0.015876396579331997
-    },
-    {
-      "rank": 12,
-      "symbol": "Slingoor",
-      "name": "The White Bull",
-      "address": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
-      "network": 1399811149,
-      "marketCapUsd": 224629.3983706547,
-      "holders": 1850,
-      "change24h": -24.214,
-      "priceUsd": 0.0002309265690237167
+      "marketCapUsd": 14978405.83293582,
+      "holders": 51764,
+      "change24h": 10.0439,
+      "priceUsd": 0.01507100427760813
     },
     {
       "rank": 13,
@@ -143,21 +143,21 @@
       "name": "Anonymous Cat",
       "address": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
       "network": 1399811149,
-      "marketCapUsd": 17188464.19377988,
-      "holders": 29895,
-      "change24h": -2.7818,
-      "priceUsd": 0.017809551888329347
+      "marketCapUsd": 16513514.6465042,
+      "holders": 29892,
+      "change24h": -7.0489,
+      "priceUsd": 0.01711021372473934
     },
     {
       "rank": 14,
-      "symbol": "AI",
-      "name": "Artificial Inu",
-      "address": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
-      "network": 4663,
-      "marketCapUsd": 15155303.369471328,
-      "holders": 60427,
-      "change24h": 1.1706,
-      "priceUsd": 0.015335419807371806
+      "symbol": "Slingoor",
+      "name": "The White Bull",
+      "address": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+      "network": 1399811149,
+      "marketCapUsd": 220917.0496908922,
+      "holders": 1845,
+      "change24h": -16.2924,
+      "priceUsd": 0.0002271106968608655
     },
     {
       "rank": 15,
@@ -165,54 +165,54 @@
       "name": "Lean Client",
       "address": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
       "network": 1399811149,
-      "marketCapUsd": 762089.1625767618,
-      "holders": 1179,
-      "change24h": 16.0655,
-      "priceUsd": 0.0007621047852152492
+      "marketCapUsd": 785234.7230543478,
+      "holders": 1161,
+      "change24h": 16.323,
+      "priceUsd": 0.0007852508201710743
     },
     {
       "rank": 16,
-      "symbol": "Rings",
-      "name": "Rings",
-      "address": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
-      "network": 1399811149,
-      "marketCapUsd": 1866453.431128746,
-      "holders": 3238,
-      "change24h": 1.3488,
-      "priceUsd": 0.001955498814081671
-    },
-    {
-      "rank": 17,
       "symbol": "VEIL",
       "name": "VEIL Token",
       "address": "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f",
       "network": 8453,
-      "marketCapUsd": 226238.6722400672,
-      "holders": 110860,
-      "change24h": 596.9902,
-      "priceUsd": 0.002998463321471378
+      "marketCapUsd": 224530.7911291557,
+      "holders": 110855,
+      "change24h": 494.9056,
+      "priceUsd": 0.002975827850630796
     },
     {
-      "rank": 18,
+      "rank": 17,
       "symbol": "奶蛙",
       "name": "奶蛙",
       "address": "0xa184d5ad47c9e756117c6590371bee0d0d477777",
       "network": 56,
-      "marketCapUsd": 3544341.881591977,
-      "holders": 3651,
-      "change24h": 39.8513,
-      "priceUsd": 0.003544341881592197
+      "marketCapUsd": 3645597.444568313,
+      "holders": 3650,
+      "change24h": 25.8591,
+      "priceUsd": 0.003645597444568539
     },
     {
-      "rank": 19,
+      "rank": 18,
       "symbol": "NIO",
       "name": "Nigga Its Over",
       "address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
       "network": 1399811149,
-      "marketCapUsd": 768384.5057524962,
-      "holders": 22131,
-      "change24h": -9.3638,
-      "priceUsd": 0.0008070855692501842
+      "marketCapUsd": 818856.2066682501,
+      "holders": 22132,
+      "change24h": -0.6491,
+      "priceUsd": 0.0008594486180171695
+    },
+    {
+      "rank": 19,
+      "symbol": "Rings",
+      "name": "Rings",
+      "address": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+      "network": 1399811149,
+      "marketCapUsd": 1963478.214041953,
+      "holders": 3235,
+      "change24h": -2.3513,
+      "priceUsd": 0.002057152487706181
     },
     {
       "rank": 20,
@@ -220,65 +220,65 @@
       "name": "WASTED",
       "address": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
       "network": 1399811149,
-      "marketCapUsd": 470970.5982580433,
-      "holders": 8672,
-      "change24h": 78.6608,
-      "priceUsd": 0.0004800638030381975
+      "marketCapUsd": 470698.1241045064,
+      "holders": 8666,
+      "change24h": 82.1127,
+      "priceUsd": 0.0004797860681246799
     },
     {
       "rank": 21,
-      "symbol": "TRIPLET",
-      "name": "Tung Tung Tung Sahur",
-      "address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-      "network": 1399811149,
-      "marketCapUsd": 1696351.3719639508,
-      "holders": 25474,
-      "change24h": 10.5773,
-      "priceUsd": 0.0016965814114375277
+      "symbol": "GM",
+      "name": "GREEN MORNING",
+      "address": "0x13920fe6467e9e3c852b8d365a036c995f0f7777",
+      "network": 56,
+      "marketCapUsd": 1291548.305711776,
+      "holders": 6166,
+      "change24h": 18.9512,
+      "priceUsd": 0.001291548305719518
     },
     {
       "rank": 22,
-      "symbol": "PAID",
-      "name": "Paid",
-      "address": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-      "network": 1399811149,
-      "marketCapUsd": 903384.6599889931,
-      "holders": 36988,
-      "change24h": 8.0294,
-      "priceUsd": 0.00112095210467784
-    },
-    {
-      "rank": 23,
       "symbol": "FLOAT",
       "name": "FLOAT",
       "address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
       "network": 1399811149,
-      "marketCapUsd": 975311.9144153717,
-      "holders": 12521,
-      "change24h": 19.2511,
-      "priceUsd": 0.001182223775328826
+      "marketCapUsd": 954528.8871504889,
+      "holders": 12513,
+      "change24h": 18.0995,
+      "priceUsd": 0.001157031640799659
     },
     {
-      "rank": 24,
-      "symbol": "ANSEM",
-      "name": "The Black Bull",
-      "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-      "network": 1399811149,
-      "marketCapUsd": 15858033.321537845,
-      "holders": 154452,
-      "change24h": 4.1383,
-      "priceUsd": 0.015858033321537846
-    },
-    {
-      "rank": 25,
+      "rank": 23,
       "symbol": "GTA6",
       "name": "GTA VI",
       "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
       "network": 1399811149,
-      "marketCapUsd": 986634.8643015585,
-      "holders": 79924,
-      "change24h": -5.1329,
-      "priceUsd": 0.0009995939330985153
+      "marketCapUsd": 994970.4165179005,
+      "holders": 79915,
+      "change24h": 0.1559,
+      "priceUsd": 0.001008038965743159
+    },
+    {
+      "rank": 24,
+      "symbol": "TROLL",
+      "name": "TROLL",
+      "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "network": 1399811149,
+      "marketCapUsd": 20720105.07315222,
+      "holders": 69313,
+      "change24h": 5.8197,
+      "priceUsd": 0.02074619253892983
+    },
+    {
+      "rank": 25,
+      "symbol": "Warren",
+      "name": "Warren Currency",
+      "address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "network": 1399811149,
+      "marketCapUsd": 172447.1730190103,
+      "holders": 5761,
+      "change24h": -8.0959,
+      "priceUsd": 0.008211928312104079
     }
   ],
   "warning": "Unofficial third-party API. Not an independently verified security audit."
