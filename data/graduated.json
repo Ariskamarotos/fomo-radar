@@ -1,89 +1,144 @@
 {
-  "polledAt": "2026-12-08T19:15:25.742571Z",
-  "capturedAt": "2026-12-08T19:11:33.674Z",
+  "polledAt": "2026-12-08T20:15:25.069038Z",
+  "capturedAt": "2026-12-08T20:12:44.610Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 14,
+  "count": 19,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "TariffsDon",
+      "name": "Tax the world.",
+      "address": "B4MMU5xsPdtJDnzVx8aqoz7Ws8qkP7epp3KgdTZqfYcu",
+      "network": 1399811149,
+      "marketCapUsd": 30252.4667422942,
+      "holders": 575,
+      "change24h": 1236.249,
+      "priceUsd": 3.02524667422942e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "lean",
+      "name": "leancoin",
+      "address": "9ZC1Bhq6agae9PDqgT2eG8ZCqrtLMFsK6pVKXf9Npump",
+      "network": 1399811149,
+      "marketCapUsd": 41050.70413834928,
+      "holders": 468,
+      "change24h": 64.9193,
+      "priceUsd": 4.27339379158257e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "SEEKIA",
+      "name": "Seekia",
+      "address": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
+      "network": 1399811149,
+      "marketCapUsd": 32631.00107671893,
+      "holders": 46,
+      "change24h": 31.2566,
+      "priceUsd": 3.263100107671893e-05
+    },
+    {
+      "rank": 4,
+      "symbol": "ELON CARES",
+      "name": "Elon Gives Back",
+      "address": "ETHBLCdszhEVerqFhrTwn5cGxrzDvQeh5ye4vUt1pump",
+      "network": 1399811149,
+      "marketCapUsd": 41097.65168130858,
+      "holders": 542,
+      "change24h": 59.7434,
+      "priceUsd": 4.109765168130858e-05
+    },
+    {
+      "rank": 5,
+      "symbol": "R.I.P FRANK",
+      "name": "Frank Miller Legacy",
+      "address": "E1YxwuP3DiTEbiMRBhR8N2VBtM6D8RJ2Hg4Ecc2ypump",
+      "network": 1399811149,
+      "marketCapUsd": 67062.14658146254,
+      "holders": 614,
+      "change24h": 161.2758,
+      "priceUsd": 6.706214658146255e-05
+    },
+    {
+      "rank": 6,
+      "symbol": "SATOSHI",
+      "name": "21 Million Secrets",
+      "address": "BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd",
+      "network": 1399811149,
+      "marketCapUsd": 35801.25520379707,
+      "holders": 796,
+      "change24h": -41.2161,
+      "priceUsd": 3.782494920370637e-05
+    },
+    {
+      "rank": 7,
       "symbol": "jim",
       "name": "Jim Rainbow",
       "address": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
       "network": 1399811149,
-      "marketCapUsd": 334122.4261375818,
-      "holders": 1194,
-      "change24h": 381.4289,
-      "priceUsd": 0.0003341224261375818
+      "marketCapUsd": 136581.2198399369,
+      "holders": 1216,
+      "change24h": 176.4514,
+      "priceUsd": 0.0001365812357559837
     },
     {
-      "rank": 2,
-      "symbol": "Poppy",
-      "name": "Justice For Poppy",
-      "address": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "rank": 8,
+      "symbol": "Goji",
+      "name": "Goji",
+      "address": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
       "network": 1399811149,
-      "marketCapUsd": 124040.4499643702,
-      "holders": 1183,
-      "change24h": 458.3552,
-      "priceUsd": 0.0001284552385583531
+      "marketCapUsd": 37119.02177244645,
+      "holders": 432,
+      "change24h": 42.9934,
+      "priceUsd": 3.864569598356349e-05
     },
     {
-      "rank": 3,
+      "rank": 9,
       "symbol": "401k",
       "name": "Buy and retire",
       "address": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7",
       "network": 4663,
-      "marketCapUsd": 238761.1692002158,
-      "holders": 1380,
-      "change24h": 569.4772,
-      "priceUsd": 0.0002387611692002158
+      "marketCapUsd": 163675.7638212912,
+      "holders": 1212,
+      "change24h": 368.9585,
+      "priceUsd": 0.0001636757638212912
     },
     {
-      "rank": 4,
-      "symbol": "MrBeast",
-      "name": "MrBeast",
-      "address": "8QkmeGShes8eiKSi9oMc2QxsnG6q2P1nAi6cWcTJpump",
-      "network": 1399811149,
-      "marketCapUsd": 76753.26446287367,
-      "holders": 2277,
-      "change24h": 202.8994,
-      "priceUsd": 7.675326446287367e-05
-    },
-    {
-      "rank": 5,
+      "rank": 10,
       "symbol": "SATINU",
       "name": "Satoshi Inu",
       "address": "EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump",
       "network": 1399811149,
-      "marketCapUsd": 58682.07502038157,
-      "holders": 979,
-      "change24h": 140.6441,
-      "priceUsd": 5.868207502038157e-05
+      "marketCapUsd": 121376.1518966793,
+      "holders": 976,
+      "change24h": 391.3409,
+      "priceUsd": 0.0001213761518966793
     },
     {
-      "rank": 6,
+      "rank": 11,
       "symbol": "Shitcoin",
       "name": "Shitcoin",
       "address": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
       "network": 1399811149,
-      "marketCapUsd": 116669.8726696695,
-      "holders": 2368,
-      "change24h": 633.4246,
-      "priceUsd": 0.0001215324318308044
+      "marketCapUsd": 35606.65001076287,
+      "holders": 1978,
+      "change24h": 47.1662,
+      "priceUsd": 3.709066436985478e-05
     },
     {
-      "rank": 7,
+      "rank": 12,
       "symbol": "屎壳郎 2027",
       "name": "屎壳郎 2027",
       "address": "0x63a473ad8dd371fac0e2f8f3f3743464e2817777",
       "network": 56,
-      "marketCapUsd": 37296.80683295894,
+      "marketCapUsd": 38509.66787379127,
       "holders": 1147,
-      "change24h": 20.8466,
-      "priceUsd": 3.734884955895833e-05
+      "change24h": 24.6539,
+      "priceUsd": 3.856340298582e-05
     },
     {
-      "rank": 8,
+      "rank": 13,
       "symbol": "币安人",
       "name": "币安人",
       "address": "0xd40d652852873b5b3fa0ad133e493233c8867777",
@@ -94,7 +149,7 @@
       "priceUsd": 7.632535903395186e-05
     },
     {
-      "rank": 9,
+      "rank": 14,
       "symbol": "鲸来人生",
       "name": "鲸来人生",
       "address": "0xcbe1d071ac706644bd5982bf5237686d16c27777",
@@ -105,59 +160,59 @@
       "priceUsd": 7.767352604948074e-05
     },
     {
-      "rank": 10,
+      "rank": 15,
       "symbol": "喜气羊羊",
       "name": "喜气羊羊",
       "address": "0xbc5ec862b0f5e79c67ecc0dc8ad976448b1c7777",
       "network": 56,
-      "marketCapUsd": 268370.2763383663,
-      "holders": 4156,
-      "change24h": 347.1204,
-      "priceUsd": 0.0002683702763383663
+      "marketCapUsd": 268451.9299733873,
+      "holders": 4157,
+      "change24h": 347.311,
+      "priceUsd": 0.0002684519299733873
     },
     {
-      "rank": 11,
+      "rank": 16,
       "symbol": "ALM",
       "name": "Asian Lives Matter",
       "address": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff",
       "network": 56,
-      "marketCapUsd": 395058.2526860665,
-      "holders": 2822,
-      "change24h": 659.4823,
-      "priceUsd": 0.0003950582526866203
+      "marketCapUsd": 367591.0083765774,
+      "holders": 2783,
+      "change24h": 697.7586,
+      "priceUsd": 0.0003675910083770927
     },
     {
-      "rank": 12,
+      "rank": 17,
       "symbol": "ballhog",
       "name": "BALLHOG",
       "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
       "network": 1399811149,
-      "marketCapUsd": 54058.22969266271,
-      "holders": 874,
-      "change24h": 125.7176,
-      "priceUsd": 5.521832153331427e-05
+      "marketCapUsd": 36560.97259347801,
+      "holders": 866,
+      "change24h": 50.1743,
+      "priceUsd": 3.734557257451912e-05
     },
     {
-      "rank": 13,
+      "rank": 18,
       "symbol": "屎壳郎",
       "name": "Scarab",
       "address": "0x792a8226cfba102a5262fc4c5f31b1aa47fe7777",
       "network": 56,
-      "marketCapUsd": 65871.77845523017,
-      "holders": 779,
-      "change24h": 196.8765,
-      "priceUsd": 7.763981806025885e-05
+      "marketCapUsd": 60646.57368441775,
+      "holders": 778,
+      "change24h": 173.5361,
+      "priceUsd": 7.1481126777782e-05
     },
     {
-      "rank": 14,
+      "rank": 19,
       "symbol": "Washington",
       "name": "Washington",
       "address": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
       "network": 1399811149,
-      "marketCapUsd": 62969.25285964349,
-      "holders": 667,
-      "change24h": 159.2912,
-      "priceUsd": 6.525896897439283e-05
+      "marketCapUsd": 74893.16105925891,
+      "holders": 648,
+      "change24h": 205.3345,
+      "priceUsd": 7.76164596530049e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
