@@ -1,12 +1,56 @@
 {
-  "polledAt": "2026-12-08T16:15:29.438312Z",
-  "capturedAt": "2026-12-08T16:15:29.420Z",
+  "polledAt": "2026-12-08T17:15:34.287533Z",
+  "capturedAt": "2026-12-08T17:15:34.259Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 18,
+  "count": 21,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "POPDOG",
+      "name": "POPDOG",
+      "address": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump",
+      "network": 1399811149,
+      "marketCapUsd": 47378.16287943626,
+      "holders": 266,
+      "change24h": 1267.8494,
+      "priceUsd": 4.737862680331812e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "SpaceX",
+      "name": "SpaceX Official",
+      "address": "GHmcqgFdh2KEQ1ZGoS7LB4QnKEw32hsAH2gMLr2ypump",
+      "network": 1399811149,
+      "marketCapUsd": 50858.07772788183,
+      "holders": 2228,
+      "change24h": 102.7456,
+      "priceUsd": 5.085807772788183e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "STRN",
+      "name": "Saturn",
+      "address": "D8nWcqir2A4YgZrs8uc5PabRzGBvXH7DT2iM1fo6pump",
+      "network": 1399811149,
+      "marketCapUsd": 38422.56877183449,
+      "holders": 2708,
+      "change24h": 48.4492,
+      "priceUsd": 3.842256877183449e-05
+    },
+    {
+      "rank": 4,
+      "symbol": "QSOL",
+      "name": "Quantum SOL",
+      "address": "F9HnMj3KNBkcadisfyvfhurvSqNEw3egNUHh6Ehopump",
+      "network": 1399811149,
+      "marketCapUsd": 55090.39699826851,
+      "holders": 563,
+      "change24h": 124.3858,
+      "priceUsd": 5.509039699826851e-05
+    },
+    {
+      "rank": 5,
       "symbol": "伤心青蛙",
       "name": "伤心青蛙",
       "address": "0x67f3d4460dde21304a6c06d4f7bb7c2ed00b7777",
@@ -17,7 +61,7 @@
       "priceUsd": 4.760866809577882e-05
     },
     {
-      "rank": 2,
+      "rank": 6,
       "symbol": "Jackson",
       "name": "Jackson's Red Jacket",
       "address": "6eqwP75VSQBphDD61H6gPu9afTcaUSQywTWq9Pgppump",
@@ -28,7 +72,7 @@
       "priceUsd": 4.169445197362867e-05
     },
     {
-      "rank": 3,
+      "rank": 7,
       "symbol": "KIT",
       "name": "KIT",
       "address": "0x2599e20731a3108c4a52c08fe363b5fa01ea7777",
@@ -39,29 +83,29 @@
       "priceUsd": 0.0001702822058983538
     },
     {
-      "rank": 4,
+      "rank": 8,
       "symbol": "Shitcoin",
       "name": "Shitcoin",
       "address": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
       "network": 1399811149,
-      "marketCapUsd": 102253.660566209,
-      "holders": 1600,
-      "change24h": 9.188,
-      "priceUsd": 0.0001065153352605666
+      "marketCapUsd": 216381.7598773552,
+      "holders": 2365,
+      "change24h": 715.1602,
+      "priceUsd": 0.0002254000828153424
     },
     {
-      "rank": 5,
+      "rank": 9,
       "symbol": "屎壳郎 2027",
       "name": "屎壳郎 2027",
       "address": "0x63a473ad8dd371fac0e2f8f3f3743464e2817777",
       "network": 56,
-      "marketCapUsd": 57004.49676425644,
-      "holders": 1144,
-      "change24h": 86.0409,
-      "priceUsd": 5.708403894648993e-05
+      "marketCapUsd": 43557.34219721704,
+      "holders": 1162,
+      "change24h": 41.1872,
+      "priceUsd": 4.36181206664137e-05
     },
     {
-      "rank": 6,
+      "rank": 10,
       "symbol": "币安人",
       "name": "币安人",
       "address": "0xd40d652852873b5b3fa0ad133e493233c8867777",
@@ -72,7 +116,7 @@
       "priceUsd": 6.349055218414074e-05
     },
     {
-      "rank": 7,
+      "rank": 11,
       "symbol": "鲸来人生",
       "name": "鲸来人生",
       "address": "0xcbe1d071ac706644bd5982bf5237686d16c27777",
@@ -83,18 +127,18 @@
       "priceUsd": 7.444167270234366e-05
     },
     {
-      "rank": 8,
+      "rank": 12,
       "symbol": "喜气羊羊",
       "name": "喜气羊羊",
       "address": "0xbc5ec862b0f5e79c67ecc0dc8ad976448b1c7777",
       "network": 56,
-      "marketCapUsd": 258555.2349147759,
-      "holders": 4089,
-      "change24h": 329.0796,
-      "priceUsd": 0.0002585552349147759
+      "marketCapUsd": 259597.4208589625,
+      "holders": 4161,
+      "change24h": 332.4179,
+      "priceUsd": 0.0002595974208589625
     },
     {
-      "rank": 9,
+      "rank": 13,
       "symbol": "ALM",
       "name": "Asian Lives Matter",
       "address": "0x779002c410ddd743a59322aa73eee205a1de7777",
@@ -105,51 +149,51 @@
       "priceUsd": 3.870106009123977e-05
     },
     {
-      "rank": 10,
+      "rank": 14,
       "symbol": "ALM",
       "name": "Asian Lives Matter",
       "address": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff",
       "network": 56,
-      "marketCapUsd": 493733.3759950651,
-      "holders": 3038,
-      "change24h": 961.6864,
-      "priceUsd": 0.0004937333759957573
+      "marketCapUsd": 542576.9096630259,
+      "holders": 2975,
+      "change24h": 1092.1454,
+      "priceUsd": 0.0005425769096637865
     },
     {
-      "rank": 11,
+      "rank": 15,
       "symbol": "ballhog",
       "name": "BALLHOG",
       "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
       "network": 1399811149,
-      "marketCapUsd": 73944.10490480612,
-      "holders": 951,
-      "change24h": 202.4472,
-      "priceUsd": 7.553094844837099e-05
+      "marketCapUsd": 72746.49377177628,
+      "holders": 930,
+      "change24h": 204.5666,
+      "priceUsd": 7.430763653099064e-05
     },
     {
-      "rank": 12,
+      "rank": 16,
       "symbol": "XStrategy",
       "name": "X Strategy",
       "address": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
       "network": 1399811149,
-      "marketCapUsd": 47179.85487856555,
-      "holders": 426,
-      "change24h": 7.2554,
-      "priceUsd": 4.888388283618829e-05
+      "marketCapUsd": 34623.01101303622,
+      "holders": 417,
+      "change24h": -21.3334,
+      "priceUsd": 3.587351462088215e-05
     },
     {
-      "rank": 13,
+      "rank": 17,
       "symbol": "屎壳郎",
       "name": "Scarab",
       "address": "0x792a8226cfba102a5262fc4c5f31b1aa47fe7777",
       "network": 56,
-      "marketCapUsd": 61370.2805222585,
-      "holders": 785,
-      "change24h": 176.3922,
-      "priceUsd": 7.233412435180544e-05
+      "marketCapUsd": 58044.08520257034,
+      "holders": 795,
+      "change24h": 161.8335,
+      "priceUsd": 6.841370189609491e-05
     },
     {
-      "rank": 14,
+      "rank": 18,
       "symbol": "Washington",
       "name": "Washington",
       "address": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
@@ -160,18 +204,18 @@
       "priceUsd": 7.302712506701033e-05
     },
     {
-      "rank": 15,
+      "rank": 19,
       "symbol": "喵喵",
       "name": "Miaomiaocoin",
       "address": "0xd4bc80146ee610023876cbe642740b9b994b7777",
       "network": 56,
-      "marketCapUsd": 100703.6755312676,
-      "holders": 819,
-      "change24h": 258.7598,
-      "priceUsd": 0.0001007036755312675
+      "marketCapUsd": 84343.1516443629,
+      "holders": 810,
+      "change24h": 202.2991,
+      "priceUsd": 8.43431516443629e-05
     },
     {
-      "rank": 16,
+      "rank": 20,
       "symbol": "Pikku",
       "name": "Pikku",
       "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
@@ -182,26 +226,15 @@
       "priceUsd": 7.171156344344894e-05
     },
     {
-      "rank": 17,
+      "rank": 21,
       "symbol": "SANTAHAT",
       "name": "Santa Hat",
       "address": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
       "network": 1399811149,
-      "marketCapUsd": 161271.7337409238,
-      "holders": 3124,
-      "change24h": 584.582,
-      "priceUsd": 0.0001631298841120353
-    },
-    {
-      "rank": 18,
-      "symbol": "SHRINCS",
-      "name": "SHRINCS",
-      "address": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
-      "network": 1399811149,
-      "marketCapUsd": 103525.0536440313,
-      "holders": 483,
-      "change24h": 141.078,
-      "priceUsd": 0.0001089692691916889
+      "marketCapUsd": 150915.3137011141,
+      "holders": 3136,
+      "change24h": 535.4194,
+      "priceUsd": 0.0001526541388483071
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
