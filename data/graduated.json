@@ -1,45 +1,89 @@
 {
-  "polledAt": "2026-12-09T21:15:29.298406Z",
-  "capturedAt": "2026-12-09T21:13:55.123Z",
+  "polledAt": "2026-12-09T22:15:27.015161Z",
+  "capturedAt": "2026-12-09T22:15:26.972Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 12,
+  "count": 14,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "MERGE",
-      "name": "The Merge",
-      "address": "GbUMoUXUbrJHTUbHq2gwj7fx6KuDyRCywVxLiU8wpump",
+      "symbol": "$1",
+      "name": "$1 and a dream",
+      "address": "AevQraDZtzR9LWxZcmJMiKGqHHWW9JMbfy4ihqpNpump",
       "network": 1399811149,
-      "marketCapUsd": 38729.86957966637,
-      "holders": 689,
-      "change24h": 58.3064,
-      "priceUsd": 3.872986957966637e-05
+      "marketCapUsd": 47662.03459107252,
+      "holders": 819,
+      "change24h": 0,
+      "priceUsd": 4.853427623068656e-05
     },
     {
       "rank": 2,
+      "symbol": "QWALLET",
+      "name": "QWallet",
+      "address": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+      "network": 1399811149,
+      "marketCapUsd": 33504.00770673724,
+      "holders": 521,
+      "change24h": 1579.7027,
+      "priceUsd": 3.350456307155861e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "Netflix",
+      "name": "Cancel Netflix",
+      "address": "6WPSsfXaJyZYofrwEW4CSx7XH9hWEm2i2RXnmmCcYabi",
+      "network": 1399811149,
+      "marketCapUsd": 31836.2728792027,
+      "holders": 517,
+      "change24h": 1152.9672,
+      "priceUsd": 3.186382403033986e-05
+    },
+    {
+      "rank": 4,
+      "symbol": "ELON AGREES",
+      "name": "Policy Choice",
+      "address": "9rupuJKcWS19ZajhkV7tejWL79v7mR7HG9pp4pBMpump",
+      "network": 1399811149,
+      "marketCapUsd": 48827.93130807689,
+      "holders": 692,
+      "change24h": 84.1511,
+      "priceUsd": 4.882793130807689e-05
+    },
+    {
+      "rank": 5,
+      "symbol": "SONIC4",
+      "name": "Sonic 4: Speed Rush",
+      "address": "2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump",
+      "network": 1399811149,
+      "marketCapUsd": 50276.24327781153,
+      "holders": 570,
+      "change24h": 86.9583,
+      "priceUsd": 5.035057405531696e-05
+    },
+    {
+      "rank": 6,
       "symbol": "EXPERIMENT",
       "name": "Experiment",
       "address": "JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump",
       "network": 1399811149,
-      "marketCapUsd": 257066.6811872014,
-      "holders": 1726,
-      "change24h": 608.5185,
-      "priceUsd": 0.0002751280887740126
+      "marketCapUsd": 52853.23324358866,
+      "holders": 1228,
+      "change24h": 55.6497,
+      "priceUsd": 5.803908421461073e-05
     },
     {
-      "rank": 3,
+      "rank": 7,
       "symbol": "MADDENGIFS",
       "name": "Madden GIFs",
       "address": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
       "network": 1399811149,
-      "marketCapUsd": 45721.58329028991,
-      "holders": 262,
-      "change24h": 103.0775,
-      "priceUsd": 4.572162016707427e-05
+      "marketCapUsd": 46869.13695804164,
+      "holders": 247,
+      "change24h": 82.1119,
+      "priceUsd": 4.686917476038644e-05
     },
     {
-      "rank": 4,
+      "rank": 8,
       "symbol": "PQC",
       "name": "Post-Quantum Cat",
       "address": "2CofXzGXd6NhKpmByNY59o2Kg2ajJ68myZ4dNrq8pump",
@@ -50,92 +94,70 @@
       "priceUsd": 0.0002163892357111126
     },
     {
-      "rank": 5,
+      "rank": 9,
       "symbol": "TWO",
       "name": "TwoStrangers",
       "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "network": 1399811149,
-      "marketCapUsd": 722136.1900428535,
-      "holders": 3504,
-      "change24h": 2316.5647,
-      "priceUsd": 0.0007530422532785729
+      "marketCapUsd": 560558.1808356827,
+      "holders": 3610,
+      "change24h": 1860.8444,
+      "priceUsd": 0.0005845490108523577
     },
     {
-      "rank": 6,
+      "rank": 10,
       "symbol": "团结",
       "name": "团结就是力量",
       "address": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777",
       "network": 56,
-      "marketCapUsd": 42119.25367667185,
-      "holders": 469,
-      "change24h": 44.4699,
-      "priceUsd": 4.211925367667185e-05
+      "marketCapUsd": 44984.18507889543,
+      "holders": 471,
+      "change24h": 50.5048,
+      "priceUsd": 4.498418507889543e-05
     },
     {
-      "rank": 7,
+      "rank": 11,
       "symbol": "JOSE",
       "name": "The Hero Father",
       "address": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
       "network": 1399811149,
-      "marketCapUsd": 53369.94589921204,
-      "holders": 837,
-      "change24h": 87.1724,
-      "priceUsd": 5.637807617035114e-05
+      "marketCapUsd": 39306.4579242145,
+      "holders": 845,
+      "change24h": 44.4759,
+      "priceUsd": 4.15219172794924e-05
     },
     {
-      "rank": 8,
+      "rank": 12,
       "symbol": "LDR",
       "name": "Lean Directory",
       "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
       "network": 1399811149,
-      "marketCapUsd": 136694.4595788123,
-      "holders": 1054,
-      "change24h": 466.2276,
-      "priceUsd": 0.0001438550537006079
+      "marketCapUsd": 103163.8749172873,
+      "holders": 1062,
+      "change24h": 400.9457,
+      "priceUsd": 0.0001085680049646245
     },
     {
-      "rank": 9,
-      "symbol": "niggly",
-      "name": "nigglykitty",
-      "address": "FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6",
-      "network": 1399811149,
-      "marketCapUsd": 34498.93491647454,
-      "holders": 303,
-      "change24h": 53.4186,
-      "priceUsd": 3.567447590912741e-05
-    },
-    {
-      "rank": 10,
+      "rank": 13,
       "symbol": "SATOSHI",
       "name": "The Satoshi Files",
       "address": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm",
       "network": 1399811149,
-      "marketCapUsd": 34674.97879018403,
-      "holders": 1022,
-      "change24h": -20.9714,
-      "priceUsd": 3.615936864492228e-05
+      "marketCapUsd": 31635.19342609312,
+      "holders": 1006,
+      "change24h": -27.9677,
+      "priceUsd": 3.298945410087305e-05
     },
     {
-      "rank": 11,
+      "rank": 14,
       "symbol": "Mio",
       "name": "みお Mio",
       "address": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
       "network": 1399811149,
-      "marketCapUsd": 49778.50087603111,
-      "holders": 371,
-      "change24h": 117.651,
-      "priceUsd": 5.254960720194813e-05
-    },
-    {
-      "rank": 12,
-      "symbol": "RUMORS",
-      "name": "Hearing Rumors",
-      "address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
-      "network": 1399811149,
-      "marketCapUsd": 60168.64795262027,
-      "holders": 2206,
-      "change24h": 133.0904,
-      "priceUsd": 6.196384799173756e-05
+      "marketCapUsd": 62096.06044730085,
+      "holders": 359,
+      "change24h": 158.486,
+      "priceUsd": 6.555721119179171e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
