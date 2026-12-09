@@ -1,53 +1,53 @@
 {
-  "polledAt": "2026-12-09T16:15:23.940341Z",
-  "capturedAt": "2026-12-09T16:13:52.648Z",
+  "polledAt": "2026-12-09T17:15:28.135278Z",
+  "capturedAt": "2026-12-09T17:15:28.090Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 16,
+  "count": 14,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "Pumpball",
-      "name": "Pumpball",
-      "address": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+      "symbol": "Anthropic",
+      "name": "Anthropic | Official Team",
+      "address": "5cSwAks5oMexDXePiMVmgQCWSDX3nj3n6gLssDaiVpAC",
       "network": 1399811149,
-      "marketCapUsd": 36321.02491284603,
-      "holders": 1012,
-      "change24h": 103.3957,
-      "priceUsd": 3.632102491284604e-05
+      "marketCapUsd": 32512.92508637951,
+      "holders": 552,
+      "change24h": 27.2565,
+      "priceUsd": 3.251292508637951e-05
     },
     {
       "rank": 2,
-      "symbol": "TopP",
-      "name": "Top Pedo",
-      "address": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+      "symbol": "SONIC4",
+      "name": "Sonic 4: Speed Rush",
+      "address": "2EFwDjKXvpi5EbZbFfcSUVMMAy5TFyQRNmG3u32Mpump",
       "network": 1399811149,
-      "marketCapUsd": 67017.50893502755,
-      "holders": 822,
-      "change24h": 165.8063,
-      "priceUsd": 6.741929268029776e-05
+      "marketCapUsd": 51268.5221719696,
+      "holders": 605,
+      "change24h": 99.3384,
+      "priceUsd": 5.12685221719696e-05
     },
     {
       "rank": 3,
-      "symbol": "FIGHT",
-      "name": "FIGHT",
-      "address": "CPoKGGrRnyztDaFQABD8zKs8DrVfE3MezgoMEAPWAD7w",
+      "symbol": "NO DEAL",
+      "name": "Merger Failed",
+      "address": "Ax6ujKSuiRTdbwN23TGg4ee8v7Gc6TaQ56aLMqRmpump",
       "network": 1399811149,
-      "marketCapUsd": 45537.43966279014,
-      "holders": 1109,
-      "change24h": 64.0533,
-      "priceUsd": 4.553743966279014e-05
+      "marketCapUsd": 53478.90733452372,
+      "holders": 725,
+      "change24h": 102.869,
+      "priceUsd": 5.347890733452372e-05
     },
     {
       "rank": 4,
-      "symbol": "QC",
-      "name": "Quantum Cat",
-      "address": "0xd86e4841a3f8c7baef2ffd69743b90aa18c97777",
-      "network": 56,
-      "marketCapUsd": 55026.29379451027,
-      "holders": 707,
-      "change24h": 73.0611,
-      "priceUsd": 5.502629379451027e-05
+      "symbol": "Patchup",
+      "name": "Dr. Patchup",
+      "address": "Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31",
+      "network": 1399811149,
+      "marketCapUsd": 93168.83627349246,
+      "holders": 1018,
+      "change24h": 287.8072,
+      "priceUsd": 9.455788696563821e-05
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "首创全球公排系统羊年最火IP",
       "address": "0xe8ef58e6a2259b5cc3a544b5cb4a64b5ee4d7777",
       "network": 56,
-      "marketCapUsd": 321443.5176898303,
-      "holders": 835,
-      "change24h": 651.6831,
-      "priceUsd": 0.000321465168746621
+      "marketCapUsd": 381844.1040674637,
+      "holders": 847,
+      "change24h": 776.4469,
+      "priceUsd": 0.0003818698234487154
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "TwoStrangers",
       "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "network": 1399811149,
-      "marketCapUsd": 169619.112231728,
-      "holders": 1746,
-      "change24h": 553.0014,
-      "priceUsd": 0.0001768784250489016
+      "marketCapUsd": 115799.1807375972,
+      "holders": 1616,
+      "change24h": 335.6812,
+      "priceUsd": 0.0001207551227059658
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "The Hero Father",
       "address": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
       "network": 1399811149,
-      "marketCapUsd": 46059.08724759031,
-      "holders": 953,
-      "change24h": 60.6354,
-      "priceUsd": 4.865515011173796e-05
+      "marketCapUsd": 33490.93883933416,
+      "holders": 858,
+      "change24h": 25.2647,
+      "priceUsd": 3.537861373264816e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "Lean Directory",
       "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
       "network": 1399811149,
-      "marketCapUsd": 159000.6835707374,
-      "holders": 1007,
-      "change24h": 589.6492,
-      "priceUsd": 0.0001673297655514278
+      "marketCapUsd": 142865.9090048458,
+      "holders": 1054,
+      "change24h": 525.4611,
+      "priceUsd": 0.0001503497879519311
     },
     {
       "rank": 9,
@@ -99,87 +99,65 @@
       "name": "The Satoshi Files",
       "address": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm",
       "network": 1399811149,
-      "marketCapUsd": 45875.15587995369,
-      "holders": 1098,
-      "change24h": 4.1642,
-      "priceUsd": 4.783736949855153e-05
+      "marketCapUsd": 45618.32357242906,
+      "holders": 1058,
+      "change24h": 3.7127,
+      "priceUsd": 4.757118350381709e-05
     },
     {
       "rank": 10,
-      "symbol": "LASER",
-      "name": "LASER EYES",
-      "address": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
-      "network": 1399811149,
-      "marketCapUsd": 31569.36891074632,
-      "holders": 139,
-      "change24h": 1390.4833,
-      "priceUsd": 3.156936891074632e-05
-    },
-    {
-      "rank": 11,
       "symbol": "Mio",
       "name": "みお Mio",
       "address": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
       "network": 1399811149,
-      "marketCapUsd": 39429.87331853197,
-      "holders": 310,
-      "change24h": 55.547,
-      "priceUsd": 4.162488460774705e-05
+      "marketCapUsd": 36864.31261186193,
+      "holders": 305,
+      "change24h": 64.5642,
+      "priceUsd": 3.891650237413945e-05
     },
     {
-      "rank": 12,
+      "rank": 11,
       "symbol": "Clownflare",
       "name": "Clownflare",
       "address": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump",
       "network": 1399811149,
-      "marketCapUsd": 81318.61929898005,
-      "holders": 1227,
-      "change24h": 187.788,
-      "priceUsd": 8.266334171606214e-05
+      "marketCapUsd": 80477.3545997893,
+      "holders": 1198,
+      "change24h": 197.6439,
+      "priceUsd": 8.180468664441815e-05
     },
     {
-      "rank": 13,
+      "rank": 12,
       "symbol": "RUMORS",
       "name": "Hearing Rumors",
       "address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
       "network": 1399811149,
-      "marketCapUsd": 111700.464361057,
-      "holders": 2333,
-      "change24h": 312.5175,
-      "priceUsd": 0.0001150331747478401
+      "marketCapUsd": 68469.22245043037,
+      "holders": 2269,
+      "change24h": 150.5275,
+      "priceUsd": 7.051207956960867e-05
     },
     {
-      "rank": 14,
+      "rank": 13,
       "symbol": "jim",
       "name": "Jim Rainbow",
       "address": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
       "network": 1399811149,
-      "marketCapUsd": 129390.0894093504,
-      "holders": 1050,
-      "change24h": 158.8276,
-      "priceUsd": 0.0001293901044874023
+      "marketCapUsd": 121423.7948955425,
+      "holders": 1032,
+      "change24h": 140.5055,
+      "priceUsd": 0.0001214238090452681
     },
     {
-      "rank": 15,
+      "rank": 14,
       "symbol": "401k",
       "name": "Buy and retire",
       "address": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7",
       "network": 4663,
-      "marketCapUsd": 98354.78082460773,
-      "holders": 784,
-      "change24h": 178.2794,
-      "priceUsd": 9.835478082460773e-05
-    },
-    {
-      "rank": 16,
-      "symbol": "SHIPORDIE",
-      "name": "SHIPORDIE",
-      "address": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-      "network": 1399811149,
-      "marketCapUsd": 35403.35981668873,
-      "holders": 332,
-      "change24h": 52.4106,
-      "priceUsd": 3.660970877038759e-05
+      "marketCapUsd": 81948.93646746883,
+      "holders": 757,
+      "change24h": 134.8259,
+      "priceUsd": 8.194893646746883e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
