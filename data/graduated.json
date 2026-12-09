@@ -1,152 +1,152 @@
 {
-  "polledAt": "2026-12-09T15:15:30.783586Z",
-  "capturedAt": "2026-12-09T15:15:30.768Z",
+  "polledAt": "2026-12-09T16:15:23.940341Z",
+  "capturedAt": "2026-12-09T16:13:52.648Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 15,
+  "count": 16,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "Pumpball",
+      "name": "Pumpball",
+      "address": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+      "network": 1399811149,
+      "marketCapUsd": 36321.02491284603,
+      "holders": 1012,
+      "change24h": 103.3957,
+      "priceUsd": 3.632102491284604e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "TopP",
+      "name": "Top Pedo",
+      "address": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+      "network": 1399811149,
+      "marketCapUsd": 67017.50893502755,
+      "holders": 822,
+      "change24h": 165.8063,
+      "priceUsd": 6.741929268029776e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "address": "CPoKGGrRnyztDaFQABD8zKs8DrVfE3MezgoMEAPWAD7w",
+      "network": 1399811149,
+      "marketCapUsd": 45537.43966279014,
+      "holders": 1109,
+      "change24h": 64.0533,
+      "priceUsd": 4.553743966279014e-05
+    },
+    {
+      "rank": 4,
       "symbol": "QC",
       "name": "Quantum Cat",
       "address": "0xd86e4841a3f8c7baef2ffd69743b90aa18c97777",
       "network": 56,
-      "marketCapUsd": 65683.62116495876,
-      "holders": 778,
-      "change24h": 1869.5789,
-      "priceUsd": 6.568362116495876e-05
+      "marketCapUsd": 55026.29379451027,
+      "holders": 707,
+      "change24h": 73.0611,
+      "priceUsd": 5.502629379451027e-05
     },
     {
-      "rank": 2,
-      "symbol": "AGENT",
-      "name": "AI Agent Army",
-      "address": "CYm7DFLFWmWY7F1y4CyuZZfTohksc3JhYkkuMXgHEthd",
-      "network": 1399811149,
-      "marketCapUsd": 60824.947768317106,
-      "holders": 654,
-      "change24h": 2318.9361,
-      "priceUsd": 6.082494776831711e-05
-    },
-    {
-      "rank": 3,
+      "rank": 5,
       "symbol": "羊礼",
       "name": "首创全球公排系统羊年最火IP",
       "address": "0xe8ef58e6a2259b5cc3a544b5cb4a64b5ee4d7777",
       "network": 56,
-      "marketCapUsd": 308468.20413628453,
-      "holders": 738,
-      "change24h": 3537.787,
-      "priceUsd": 0.0003084889812316009
+      "marketCapUsd": 321443.5176898303,
+      "holders": 835,
+      "change24h": 651.6831,
+      "priceUsd": 0.000321465168746621
     },
     {
-      "rank": 4,
+      "rank": 6,
       "symbol": "TWO",
       "name": "TwoStrangers",
       "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "network": 1399811149,
-      "marketCapUsd": 250696.87602334606,
-      "holders": 1714,
-      "change24h": 9817.0718,
-      "priceUsd": 0.0002614261330121185
+      "marketCapUsd": 169619.112231728,
+      "holders": 1746,
+      "change24h": 553.0014,
+      "priceUsd": 0.0001768784250489016
     },
     {
-      "rank": 5,
-      "symbol": "羊了个羊🔥",
-      "name": "羊了个羊🔥",
-      "address": "0xc27de09c40aacc578e0dbb03c3ae284274057777",
-      "network": 56,
-      "marketCapUsd": 30949.785578102867,
-      "holders": 558,
-      "change24h": 1087.36,
-      "priceUsd": 3.0949785578102865e-05
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "symbol": "JOSE",
       "name": "The Hero Father",
       "address": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
       "network": 1399811149,
-      "marketCapUsd": 37290.68190589433,
-      "holders": 959,
-      "change24h": 2987.9995,
-      "priceUsd": 3.939252456626315e-05
+      "marketCapUsd": 46059.08724759031,
+      "holders": 953,
+      "change24h": 60.6354,
+      "priceUsd": 4.865515011173796e-05
     },
     {
-      "rank": 7,
+      "rank": 8,
       "symbol": "LDR",
       "name": "Lean Directory",
       "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
       "network": 1399811149,
-      "marketCapUsd": 159807.99686108265,
-      "holders": 1012,
-      "change24h": 9567.6114,
-      "priceUsd": 0.00016817936909127625
+      "marketCapUsd": 159000.6835707374,
+      "holders": 1007,
+      "change24h": 589.6492,
+      "priceUsd": 0.0001673297655514278
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "SATOSHI",
       "name": "The Satoshi Files",
       "address": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm",
       "network": 1399811149,
-      "marketCapUsd": 63337.08733668259,
-      "holders": 1139,
-      "change24h": 46.4788,
-      "priceUsd": 6.604631505664094e-05
+      "marketCapUsd": 45875.15587995369,
+      "holders": 1098,
+      "change24h": 4.1642,
+      "priceUsd": 4.783736949855153e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "LASER",
       "name": "LASER EYES",
       "address": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
       "network": 1399811149,
-      "marketCapUsd": 30438.23044454547,
+      "marketCapUsd": 31569.36891074632,
       "holders": 139,
       "change24h": 1390.4833,
-      "priceUsd": 3.043823044454547e-05
+      "priceUsd": 3.156936891074632e-05
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "Mio",
       "name": "みお Mio",
       "address": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
       "network": 1399811149,
-      "marketCapUsd": 33364.87893570498,
-      "holders": 301,
-      "change24h": 59.0061,
-      "priceUsd": 3.522225964133219e-05
+      "marketCapUsd": 39429.87331853197,
+      "holders": 310,
+      "change24h": 55.547,
+      "priceUsd": 4.162488460774705e-05
     },
     {
-      "rank": 11,
+      "rank": 12,
       "symbol": "Clownflare",
       "name": "Clownflare",
       "address": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump",
       "network": 1399811149,
-      "marketCapUsd": 89694.99440329621,
-      "holders": 1239,
-      "change24h": 188.782,
-      "priceUsd": 9.117823244538232e-05
+      "marketCapUsd": 81318.61929898005,
+      "holders": 1227,
+      "change24h": 187.788,
+      "priceUsd": 8.266334171606214e-05
     },
     {
-      "rank": 12,
+      "rank": 13,
       "symbol": "RUMORS",
       "name": "Hearing Rumors",
       "address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
       "network": 1399811149,
-      "marketCapUsd": 128410.89376689638,
-      "holders": 2315,
-      "change24h": 4850.8324,
-      "priceUsd": 0.00013224217881912064
-    },
-    {
-      "rank": 13,
-      "symbol": "401K9",
-      "name": "Dog Invest",
-      "address": "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA",
-      "network": 1399811149,
-      "marketCapUsd": 35224.8924031505,
-      "holders": 426,
-      "change24h": 2309.8222,
-      "priceUsd": 3.799657120289008e-05
+      "marketCapUsd": 111700.464361057,
+      "holders": 2333,
+      "change24h": 312.5175,
+      "priceUsd": 0.0001150331747478401
     },
     {
       "rank": 14,
@@ -154,10 +154,10 @@
       "name": "Jim Rainbow",
       "address": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
       "network": 1399811149,
-      "marketCapUsd": 104525.4012935613,
-      "holders": 1072,
-      "change24h": 111.5838,
-      "priceUsd": 0.0001045254134740879
+      "marketCapUsd": 129390.0894093504,
+      "holders": 1050,
+      "change24h": 158.8276,
+      "priceUsd": 0.0001293901044874023
     },
     {
       "rank": 15,
@@ -165,10 +165,21 @@
       "name": "Buy and retire",
       "address": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7",
       "network": 4663,
-      "marketCapUsd": 82082.32187859423,
-      "holders": 783,
-      "change24h": 164.292,
-      "priceUsd": 8.208232187859423e-05
+      "marketCapUsd": 98354.78082460773,
+      "holders": 784,
+      "change24h": 178.2794,
+      "priceUsd": 9.835478082460773e-05
+    },
+    {
+      "rank": 16,
+      "symbol": "SHIPORDIE",
+      "name": "SHIPORDIE",
+      "address": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
+      "network": 1399811149,
+      "marketCapUsd": 35403.35981668873,
+      "holders": 332,
+      "change24h": 52.4106,
+      "priceUsd": 3.660970877038759e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
