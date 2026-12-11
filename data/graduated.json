@@ -1,174 +1,174 @@
 {
-  "polledAt": "2026-12-11T06:15:40.111865Z",
-  "capturedAt": "2026-12-11T06:15:40.085Z",
+  "polledAt": "2026-12-11T07:15:25.633943Z",
+  "capturedAt": "2026-12-11T07:14:39.425Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 19,
+  "count": 20,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "FOLD",
-      "name": "The Fold",
-      "address": "CVPgwBPjtqZre96t83BQ88LRFsbBsJo3VN6DZquZpump",
-      "network": 1399811149,
-      "marketCapUsd": 51040.58408292375,
-      "holders": 1189,
-      "change24h": 92.147,
-      "priceUsd": 5.116707161009847e-05
+      "symbol": "FROG",
+      "name": "FROGCOIN",
+      "address": "0x84d29ebf1ee69fc79031cb308f11d3fd3be4ffff",
+      "network": 56,
+      "marketCapUsd": 98882.49588042803,
+      "holders": 763,
+      "change24h": 160.4726,
+      "priceUsd": 9.888249588042803e-05
     },
     {
       "rank": 2,
+      "symbol": "COMM",
+      "name": "Commodities",
+      "address": "35Tz5yF4SFpyYxKt5Gy4q8aWJbrck2CHQYqfceRCpump",
+      "network": 1399811149,
+      "marketCapUsd": 56210.42579647448,
+      "holders": 2668,
+      "change24h": 128.7075,
+      "priceUsd": 5.670263922021718e-05
+    },
+    {
+      "rank": 3,
+      "symbol": "🔪",
+      "name": "🔪",
+      "address": "83kRRHgFyRJi6qDyamu6X8HzvT3V28sugvezo2rfpump",
+      "network": 1399811149,
+      "marketCapUsd": 39829.05610532692,
+      "holders": 341,
+      "change24h": -18.1797,
+      "priceUsd": 3.982905610532692e-05
+    },
+    {
+      "rank": 4,
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "address": "3VgQjxRhsUdSh7dtutMkoBkbbSAUDWLeYrA5YBD7pump",
+      "network": 1399811149,
+      "marketCapUsd": 62480.24869662302,
+      "holders": 2257,
+      "change24h": 111.1984,
+      "priceUsd": 6.351463809029832e-05
+    },
+    {
+      "rank": 5,
+      "symbol": "MERKLE",
+      "name": "Merkle",
+      "address": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB",
+      "network": 1399811149,
+      "marketCapUsd": 41783.98544436764,
+      "holders": 275,
+      "change24h": 65.9283,
+      "priceUsd": 4.178398544436764e-05
+    },
+    {
+      "rank": 6,
       "symbol": "Alfred",
       "name": "Alfred",
       "address": "DNVaupRJh93vsfob6QU6T2JLnUKWUUCaZVebY3fmpump",
       "network": 1399811149,
-      "marketCapUsd": 73012.87012033245,
-      "holders": 785,
-      "change24h": 69.3474,
-      "priceUsd": 7.578599100248424e-05
+      "marketCapUsd": 62888.10905512172,
+      "holders": 633,
+      "change24h": -100,
+      "priceUsd": 6.527668905895675e-05
     },
     {
-      "rank": 3,
-      "symbol": "Meta",
-      "name": "Meta | Official Team",
-      "address": "EKheS6c8VGF9zToTEPTNnQGiMg91iTvznMVv1dobpsH8",
-      "network": 1399811149,
-      "marketCapUsd": 53982.68735317676,
-      "holders": 575,
-      "change24h": 80.4176,
-      "priceUsd": 5.649504216820321e-05
-    },
-    {
-      "rank": 4,
+      "rank": 7,
       "symbol": "DOT",
       "name": "Dot",
       "address": "7GjPkHLiuvE3pk9ARFVCjDTzfRQ8nqSJJxbUDYNE3zUM",
       "network": 1399811149,
-      "marketCapUsd": 109693.3116776963,
-      "holders": 471,
-      "change24h": 107.207,
-      "priceUsd": 0.0001126816322010648
+      "marketCapUsd": 52744.95073438948,
+      "holders": 367,
+      "change24h": 41.9459,
+      "priceUsd": 5.418185528556904e-05
     },
     {
-      "rank": 5,
-      "symbol": "SB",
-      "name": "Shrincs Book",
-      "address": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH",
-      "network": 1399811149,
-      "marketCapUsd": 37926.31814032893,
-      "holders": 218,
-      "change24h": 1238.704,
-      "priceUsd": 3.792739288730099e-05
-    },
-    {
-      "rank": 6,
+      "rank": 8,
       "symbol": "QSI",
       "name": "QSI",
       "address": "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump",
       "network": 1399811149,
-      "marketCapUsd": 45672.71777896,
+      "marketCapUsd": 45995.25044044326,
       "holders": 61,
-      "change24h": -1.5873,
-      "priceUsd": 4.567271777896e-05
+      "change24h": -2.2021,
+      "priceUsd": 4.599525044044326e-05
     },
     {
-      "rank": 7,
+      "rank": 9,
       "symbol": "Sasha",
       "name": "Crypto Kitty",
       "address": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
       "network": 1399811149,
-      "marketCapUsd": 43403.14021886388,
-      "holders": 379,
-      "change24h": -21.9538,
-      "priceUsd": 4.340314021886388e-05
+      "marketCapUsd": 38088.07858040529,
+      "holders": 368,
+      "change24h": -27.4377,
+      "priceUsd": 3.808807858040528e-05
     },
     {
-      "rank": 8,
+      "rank": 10,
       "symbol": "Minechy",
       "name": "Minechy",
       "address": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump",
       "network": 1399811149,
-      "marketCapUsd": 246016.8226011899,
-      "holders": 1791,
-      "change24h": 382.4,
-      "priceUsd": 0.00025590755082708
+      "marketCapUsd": 260619.5655954079,
+      "holders": 2065,
+      "change24h": 663.7511,
+      "priceUsd": 0.0002710962312618028
     },
     {
-      "rank": 9,
-      "symbol": "柯曼尼奇",
-      "name": "柯曼尼奇",
-      "address": "0x99af3012737ba9b80b688d84ea9d7f8a907f7777",
-      "network": 56,
-      "marketCapUsd": 31461.570929087,
-      "holders": 322,
-      "change24h": -1.9919,
-      "priceUsd": 3.1461570929087e-05
-    },
-    {
-      "rank": 10,
+      "rank": 11,
       "symbol": "OPENFACE",
       "name": "OpenFace",
       "address": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump",
       "network": 1399811149,
-      "marketCapUsd": 74496.89694009087,
-      "holders": 499,
-      "change24h": 242.5617,
-      "priceUsd": 7.861183948447614e-05
+      "marketCapUsd": 73714.9922707455,
+      "holders": 494,
+      "change24h": 192.3873,
+      "priceUsd": 7.778674519352638e-05
     },
     {
-      "rank": 11,
+      "rank": 12,
       "symbol": "MOONCAT",
       "name": "MOONCAT",
       "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
       "network": 1399811149,
-      "marketCapUsd": 830743.424018728,
-      "holders": 4588,
-      "change24h": 1532.0811,
-      "priceUsd": 0.0008452859272613337
+      "marketCapUsd": 520466.1990653416,
+      "holders": 4804,
+      "change24h": 1170.3301,
+      "priceUsd": 0.0005295771726458836
     },
     {
-      "rank": 12,
+      "rank": 13,
       "symbol": "SPACEMOON",
       "name": "SpaceMoon",
       "address": "0x0b767a053ac9ebfb3800d6e7cc26be5446f57777",
       "network": 56,
-      "marketCapUsd": 68860.248320641,
-      "holders": 374,
-      "change24h": 27.7115,
-      "priceUsd": 7.607612260860153e-05
+      "marketCapUsd": 59085.74732949382,
+      "holders": 369,
+      "change24h": 30.8077,
+      "priceUsd": 6.527735040002801e-05
     },
     {
-      "rank": 13,
+      "rank": 14,
       "symbol": "CALYPSO",
       "name": "Calypsocoin",
       "address": "GdgACarjSiwUc3GpFXd79Aju9npBBwzHngsV4UdJpump",
       "network": 1399811149,
-      "marketCapUsd": 31723.67942353068,
-      "holders": 197,
-      "change24h": -33.627,
-      "priceUsd": 3.340391912255677e-05
+      "marketCapUsd": 32770.71648596517,
+      "holders": 191,
+      "change24h": -25.6806,
+      "priceUsd": 3.450641233858449e-05
     },
     {
-      "rank": 14,
+      "rank": 15,
       "symbol": "ABTC",
       "name": "Anime Bitcoin",
       "address": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
       "network": 1399811149,
-      "marketCapUsd": 42761.3370514128,
-      "holders": 562,
-      "change24h": -5.7856,
-      "priceUsd": 4.512832449176234e-05
-    },
-    {
-      "rank": 15,
-      "symbol": "AYKANYSH",
-      "name": "AY KANYSH",
-      "address": "0xf1968bea106e7f7411994fe00e37de08af747777",
-      "network": 56,
-      "marketCapUsd": 36339.59839767282,
-      "holders": 453,
-      "change24h": 10.0377,
-      "priceUsd": 3.633959839767282e-05
+      "marketCapUsd": 35108.22513919426,
+      "holders": 550,
+      "change24h": -12.8412,
+      "priceUsd": 3.705158644844246e-05
     },
     {
       "rank": 16,
@@ -176,10 +176,10 @@
       "name": "AY KANYSH",
       "address": "0xc91f0754b0ce6ca48665501b03d9127cfcaa7777",
       "network": 56,
-      "marketCapUsd": 48087.09538913241,
+      "marketCapUsd": 48406.86514717755,
       "holders": 355,
-      "change24h": 79.3342,
-      "priceUsd": 4.808709538913241e-05
+      "change24h": 49.2409,
+      "priceUsd": 4.840686514717755e-05
     },
     {
       "rank": 17,
@@ -187,10 +187,10 @@
       "name": "bob",
       "address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
       "network": 1399811149,
-      "marketCapUsd": 147463.3839386621,
-      "holders": 2155,
-      "change24h": 588.6194,
-      "priceUsd": 0.0001524623825088413
+      "marketCapUsd": 140822.2003384668,
+      "holders": 2194,
+      "change24h": 533.7051,
+      "priceUsd": 0.0001455960844845196
     },
     {
       "rank": 18,
@@ -198,10 +198,10 @@
       "name": "EverGrow Coin",
       "address": "0xc65de44591906abc4ee66a228432caefbb4d7777",
       "network": 56,
-      "marketCapUsd": 183937.1276731484,
-      "holders": 845,
-      "change24h": 262.439,
-      "priceUsd": 0.0001923149741953442
+      "marketCapUsd": 153922.4296862873,
+      "holders": 835,
+      "change24h": 287.8822,
+      "priceUsd": 0.0001609331866147453
     },
     {
       "rank": 19,
@@ -209,10 +209,21 @@
       "name": "Tappr",
       "address": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
       "network": 1399811149,
-      "marketCapUsd": 76685.64842250857,
-      "holders": 552,
-      "change24h": 215.0769,
-      "priceUsd": 7.869366722466317e-05
+      "marketCapUsd": 77191.12726281233,
+      "holders": 559,
+      "change24h": 214.9002,
+      "priceUsd": 7.92123820620055e-05
+    },
+    {
+      "rank": 20,
+      "symbol": "羊来",
+      "name": "派只小羊来告诉你2027你会一切顺利",
+      "address": "0x0a5f0c2ed75264746aa61ce0fc37ae2a8f717777",
+      "network": 56,
+      "marketCapUsd": 35269.62025360621,
+      "holders": 234,
+      "change24h": -13.5756,
+      "priceUsd": 3.526962025360621e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
