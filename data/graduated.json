@@ -1,20 +1,20 @@
 {
-  "polledAt": "2026-12-13T18:15:24.979339Z",
-  "capturedAt": "2026-12-13T18:15:24.953Z",
+  "polledAt": "2026-12-13T19:15:24.470918Z",
+  "capturedAt": "2026-12-13T19:10:56.793Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 14,
+  "count": 13,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "SOL",
-      "name": "Solana",
-      "address": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+      "symbol": "TOKEN",
+      "name": "TOKEN",
+      "address": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump",
       "network": 1399811149,
-      "marketCapUsd": 102595.6899364133,
-      "holders": 2537,
-      "change24h": 344.7162,
-      "priceUsd": 0.0001025956899364133
+      "marketCapUsd": 39452.92754113796,
+      "holders": 254,
+      "change24h": 4063.7513,
+      "priceUsd": 3.957471467051749e-05
     },
     {
       "rank": 2,
@@ -22,10 +22,10 @@
       "name": "have you seen this woman?",
       "address": "67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y",
       "network": 1399811149,
-      "marketCapUsd": 67521.97504862607,
-      "holders": 754,
-      "change24h": 179.8907,
-      "priceUsd": 7.199006087731799e-05
+      "marketCapUsd": 31657.69162575247,
+      "holders": 595,
+      "change24h": 2803.7066,
+      "priceUsd": 3.375255456807989e-05
     },
     {
       "rank": 3,
@@ -33,10 +33,10 @@
       "name": "EPEP",
       "address": "6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS",
       "network": 1399811149,
-      "marketCapUsd": 68522.45726003917,
-      "holders": 488,
-      "change24h": 212.869,
-      "priceUsd": 6.852246000516335e-05
+      "marketCapUsd": 122520.8464628021,
+      "holders": 567,
+      "change24h": 6161.2253,
+      "priceUsd": 0.000122520851371192
     },
     {
       "rank": 4,
@@ -44,10 +44,10 @@
       "name": "Vibed",
       "address": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
       "network": 1399811149,
-      "marketCapUsd": 63688.59953152238,
-      "holders": 353,
-      "change24h": 37.4375,
-      "priceUsd": 6.447409632670957e-05
+      "marketCapUsd": 98736.22604831778,
+      "holders": 395,
+      "change24h": 2342.1345,
+      "priceUsd": 9.995397914228313e-05
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "共识群1136688130",
       "address": "0xcc499abe597a8ab213d97d2b68706c5ed70d7777",
       "network": 56,
-      "marketCapUsd": 78653.72037147275,
-      "holders": 1272,
-      "change24h": 180.0283,
-      "priceUsd": 7.865372037147275e-05
+      "marketCapUsd": 78689.67757204892,
+      "holders": 1283,
+      "change24h": 176.0106,
+      "priceUsd": 7.868967757204893e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "Brume",
       "address": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
       "network": 1399811149,
-      "marketCapUsd": 57767.08360965711,
-      "holders": 1221,
-      "change24h": 144.2007,
-      "priceUsd": 5.918961125247618e-05
+      "marketCapUsd": 51499.62367193599,
+      "holders": 1193,
+      "change24h": 155.1098,
+      "priceUsd": 5.276781368068106e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "雪球X",
       "address": "0xe9ea40f832d8f61783f2f354de30a80740e97777",
       "network": 56,
-      "marketCapUsd": 99524.15279215455,
-      "holders": 19263,
-      "change24h": 259.8213,
-      "priceUsd": 0.0001031796342743813
+      "marketCapUsd": 90925.67035880692,
+      "holders": 21150,
+      "change24h": 1519.2194,
+      "priceUsd": 9.426533309323685e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "翔",
       "address": "0x570759414e78b49ae860702e7801d28036b07777",
       "network": 56,
-      "marketCapUsd": 41878.52405885339,
-      "holders": 406,
-      "change24h": 11.853,
-      "priceUsd": 4.187852405885339e-05
+      "marketCapUsd": 38397.66299964442,
+      "holders": 405,
+      "change24h": 33.1599,
+      "priceUsd": 3.839766299964441e-05
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "Oldest AI Agent",
       "address": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
       "network": 1399811149,
-      "marketCapUsd": 53607.35769049848,
-      "holders": 1069,
-      "change24h": 53.0812,
-      "priceUsd": 5.596716745704643e-05
+      "marketCapUsd": 70027.99526630233,
+      "holders": 1067,
+      "change24h": 153.6593,
+      "priceUsd": 7.311064575087346e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "销毁王 迎春羊",
       "address": "0xc73c6f62f2028f849eaf81d2ac15d929d42a7777",
       "network": 56,
-      "marketCapUsd": 35707.89781807039,
-      "holders": 41625,
-      "change24h": 24.4553,
-      "priceUsd": 3.767327144088361e-05
+      "marketCapUsd": 37831.4752117483,
+      "holders": 42123,
+      "change24h": 1160.3778,
+      "priceUsd": 3.991373118414148e-05
     },
     {
       "rank": 11,
@@ -121,43 +121,32 @@
       "name": "Bitcoin",
       "address": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
       "network": 1399811149,
-      "marketCapUsd": 40054.54898136845,
-      "holders": 293,
-      "change24h": 62.9237,
-      "priceUsd": 0.001907391215504733
+      "marketCapUsd": 49721.90368319958,
+      "holders": 319,
+      "change24h": 91.4335,
+      "priceUsd": 0.002367749100049089
     },
     {
       "rank": 12,
-      "symbol": "RETURN",
-      "name": "Return",
-      "address": "DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9",
-      "network": 1399811149,
-      "marketCapUsd": 36741.29405666466,
-      "holders": 469,
-      "change24h": 52.0971,
-      "priceUsd": 3.773411049192911e-05
-    },
-    {
-      "rank": 13,
       "symbol": "TAIL",
       "name": "RTAIL",
       "address": "7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH",
       "network": 1399811149,
-      "marketCapUsd": 119423.4148228494,
-      "holders": 277,
-      "change24h": 324.8666,
-      "priceUsd": 0.0001194234289175273
+      "marketCapUsd": 87529.38728001066,
+      "holders": 266,
+      "change24h": 5754.5467,
+      "priceUsd": 8.752942278080911e-05
     },
     {
-      "rank": 14,
+      "rank": 13,
       "symbol": "CONCENTRIC",
       "name": "Concentric",
       "address": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
       "network": 1399811149,
-      "marketCapUsd": 48357.06343769432,
-      "holders": 1576,
-      "change24h": 140.069,
-      "priceUsd": 4.96841151172357e-05
+      "marketCapUsd": 55508.84691280608,
+      "holders": 1527,
+      "change24h": 2826.3529,
+      "priceUsd": 5.703216332799651e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
