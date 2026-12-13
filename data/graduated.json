@@ -1,42 +1,42 @@
 {
-  "polledAt": "2026-12-13T13:15:23.361497Z",
-  "capturedAt": "2026-12-13T13:11:39.024Z",
+  "polledAt": "2026-12-13T14:15:28.429141Z",
+  "capturedAt": "2026-12-13T14:15:28.413Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 20,
+  "count": 18,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "CONCENTRIC",
+      "name": "Concentric",
+      "address": "8WbV9jHxdeYNGwiBNLJGUonRekdZe9hehJ14VzZspump",
+      "network": 1399811149,
+      "marketCapUsd": 36426.83731823918,
+      "holders": 1002,
+      "change24h": 30.6471,
+      "priceUsd": 3.642683731823918e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "蝴蝶首富人生",
+      "name": "共识群1136688130",
+      "address": "0xcc499abe597a8ab213d97d2b68706c5ed70d7777",
+      "network": 56,
+      "marketCapUsd": 32406.603940926074,
+      "holders": 1089,
+      "change24h": 1216.2164,
+      "priceUsd": 3.240660394092607e-05
+    },
+    {
+      "rank": 3,
       "symbol": "FUCKOFF",
       "name": "fuckoff hq",
       "address": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo",
       "network": 1399811149,
-      "marketCapUsd": 50402.00081210976,
-      "holders": 544,
-      "change24h": 573.4214,
-      "priceUsd": 5.259606133302541e-05
-    },
-    {
-      "rank": 2,
-      "symbol": "TA",
-      "name": "Trump Accounts",
-      "address": "3LFuiQtCBaoPWcLm7kGogPzU6PDbQeZpunPQ154Zpump",
-      "network": 1399811149,
-      "marketCapUsd": 39120.77304845614,
-      "holders": 998,
-      "change24h": 59.4207,
-      "priceUsd": 3.912077304845614e-05
-    },
-    {
-      "rank": 3,
-      "symbol": "QPANIC",
-      "name": "Quantum Panic",
-      "address": "HNwUtpJo78WsVN9sbHU51uVXiwrkKmqRywx2Ei2MQkTP",
-      "network": 1399811149,
-      "marketCapUsd": 46387.76877356605,
-      "holders": 706,
-      "change24h": 172.231,
-      "priceUsd": 4.740762662046961e-05
+      "marketCapUsd": 54997.914548331995,
+      "holders": 780,
+      "change24h": 5525.0189,
+      "priceUsd": 5.7977924524352404e-05
     },
     {
       "rank": 4,
@@ -44,186 +44,164 @@
       "name": "Brume",
       "address": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
       "network": 1399811149,
-      "marketCapUsd": 38223.53633619636,
-      "holders": 1174,
-      "change24h": 396.1766,
-      "priceUsd": 3.916080220805404e-05
+      "marketCapUsd": 118468.1328865611,
+      "holders": 1152,
+      "change24h": 3194.4164,
+      "priceUsd": 0.00012137304824762691
     },
     {
       "rank": 5,
-      "symbol": "PRINTER",
-      "name": "Stranger Printer",
-      "address": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
-      "network": 1399811149,
-      "marketCapUsd": 32110.03637749052,
-      "holders": 961,
-      "change24h": 49.483,
-      "priceUsd": 3.298576922853318e-05
-    },
-    {
-      "rank": 6,
       "symbol": "Linda",
       "name": "Justice For Linda Mattox",
       "address": "FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9",
       "network": 1399811149,
-      "marketCapUsd": 57424.75558106523,
-      "holders": 537,
-      "change24h": 107.3543,
-      "priceUsd": 5.902827403032341e-05
+      "marketCapUsd": 56121.45229814546,
+      "holders": 531,
+      "change24h": 2505.9992,
+      "priceUsd": 5.768858490990063e-05
     },
     {
-      "rank": 7,
+      "rank": 6,
       "symbol": "雪球X",
       "name": "雪球X",
       "address": "0xe9ea40f832d8f61783f2f354de30a80740e97777",
       "network": 56,
-      "marketCapUsd": 122960.0571339163,
-      "holders": 9217,
-      "change24h": 276.2273,
-      "priceUsd": 0.0001248325453136206
+      "marketCapUsd": 84028.91629605243,
+      "holders": 11295,
+      "change24h": 1269.0659,
+      "priceUsd": 8.530854446299738e-05
+    },
+    {
+      "rank": 7,
+      "symbol": "翔",
+      "name": "翔 ",
+      "address": "0x570759414e78b49ae860702e7801d28036b07777",
+      "network": 56,
+      "marketCapUsd": 31800.297273160075,
+      "holders": 443,
+      "change24h": 882.3592,
+      "priceUsd": 3.1800297273160075e-05
     },
     {
       "rank": 8,
-      "symbol": "翔",
-      "name": "翔",
-      "address": "0x570759414e78b49ae860702e7801d28036b07777",
-      "network": 56,
-      "marketCapUsd": 41796.9479462696,
-      "holders": 501,
-      "change24h": 125.2058,
-      "priceUsd": 4.179694794626959e-05
-    },
-    {
-      "rank": 9,
-      "symbol": "ZK256",
-      "name": "Oldest AI Agent",
-      "address": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-      "network": 1399811149,
-      "marketCapUsd": 30953.02298623247,
-      "holders": 1300,
-      "change24h": 46.7693,
-      "priceUsd": 3.231558307301774e-05
-    },
-    {
-      "rank": 10,
       "symbol": "迎春羊",
       "name": "销毁王 迎春羊",
       "address": "0xc73c6f62f2028f849eaf81d2ac15d929d42a7777",
       "network": 56,
-      "marketCapUsd": 30452.6163801729,
-      "holders": 33482,
-      "change24h": -10.7727,
-      "priceUsd": 3.212873770448547e-05
+      "marketCapUsd": 35899.56693354477,
+      "holders": 36310,
+      "change24h": 1171.0537,
+      "priceUsd": 3.787549008312601e-05
     },
     {
-      "rank": 11,
+      "rank": 9,
       "symbol": "老吴",
       "name": "老吴内个内个内个",
       "address": "0xf9d289654822355e20d5dacb303bda7198097777",
       "network": 56,
-      "marketCapUsd": 45544.53306711555,
-      "holders": 418,
-      "change24h": 86.0491,
-      "priceUsd": 4.554453306711554e-05
+      "marketCapUsd": 40190.25278637444,
+      "holders": 419,
+      "change24h": 50.6157,
+      "priceUsd": 4.019025278637444e-05
     },
     {
-      "rank": 12,
+      "rank": 10,
       "symbol": "Fatcoin",
       "name": "Fatcoin",
       "address": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
       "network": 1399811149,
-      "marketCapUsd": 36771.44647032235,
-      "holders": 847,
-      "change24h": 75.5401,
-      "priceUsd": 3.677157438405456e-05
+      "marketCapUsd": 30622.13372264986,
+      "holders": 803,
+      "change24h": 1722.1257,
+      "priceUsd": 3.0622240245286e-05
     },
     {
-      "rank": 13,
+      "rank": 11,
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "address": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+      "network": 1399811149,
+      "marketCapUsd": 31872.60831793679,
+      "holders": 251,
+      "change24h": 26.4104,
+      "priceUsd": 0.001517768509867234
+    },
+    {
+      "rank": 12,
       "symbol": "RETURN",
       "name": "Return",
       "address": "DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9",
       "network": 1399811149,
-      "marketCapUsd": 43833.3800168527,
-      "holders": 491,
-      "change24h": 120.0599,
-      "priceUsd": 4.501783748388712e-05
+      "marketCapUsd": 41497.21514646977,
+      "holders": 481,
+      "change24h": 62.6235,
+      "priceUsd": 4.261854519955882e-05
     },
     {
-      "rank": 14,
+      "rank": 13,
       "symbol": "TAIL",
       "name": "RTAIL",
       "address": "7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH",
       "network": 1399811149,
-      "marketCapUsd": 60023.32895240146,
-      "holders": 249,
-      "change24h": 132.0013,
-      "priceUsd": 6.002333603651884e-05
+      "marketCapUsd": 80413.99733478656,
+      "holders": 250,
+      "change24h": 115.4394,
+      "priceUsd": 8.041400682546637e-05
     },
     {
-      "rank": 15,
+      "rank": 14,
       "symbol": "CONCENTRIC",
       "name": "Concentric",
       "address": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
       "network": 1399811149,
-      "marketCapUsd": 119360.8701046655,
-      "holders": 1852,
-      "change24h": 486.6424,
-      "priceUsd": 0.0001226364627871699
+      "marketCapUsd": 141645.44820816338,
+      "holders": 1856,
+      "change24h": 8107.1245,
+      "priceUsd": 0.00014553259140051678
     },
     {
-      "rank": 16,
+      "rank": 15,
       "symbol": "MORPH",
       "name": "Morph Liquidity",
       "address": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
       "network": 1399811149,
-      "marketCapUsd": 39871.04966284304,
-      "holders": 294,
-      "change24h": 87.2037,
-      "priceUsd": 4.370990996085161e-05
+      "marketCapUsd": 35447.83929754321,
+      "holders": 318,
+      "change24h": 61.8528,
+      "priceUsd": 3.886082451062986e-05
+    },
+    {
+      "rank": 16,
+      "symbol": "CRAP",
+      "name": "WHAT THE CRAP",
+      "address": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump",
+      "network": 1399811149,
+      "marketCapUsd": 35382.82594220713,
+      "holders": 1751,
+      "change24h": 1390.6622,
+      "priceUsd": 3.820455296206437e-05
     },
     {
       "rank": 17,
-      "symbol": "RAGEPROMPT",
-      "name": "rageprompt",
-      "address": "AShuGx4XeDNja4hKx3emdQoXD2PfrzPiMbhFHnmWpump",
-      "network": 1399811149,
-      "marketCapUsd": 144979.6102094862,
-      "holders": 842,
-      "change24h": 247.1752,
-      "priceUsd": 0.000149072725233172
-    },
-    {
-      "rank": 18,
       "symbol": "Krillion",
       "name": "One In A Krillion",
       "address": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
       "network": 1399811149,
-      "marketCapUsd": 43096.75221122852,
-      "holders": 735,
-      "change24h": 81.3601,
-      "priceUsd": 4.444524571566353e-05
+      "marketCapUsd": 44511.05577690569,
+      "holders": 729,
+      "change24h": 1756.8765,
+      "priceUsd": 4.590380271283521e-05
     },
     {
-      "rank": 19,
+      "rank": 18,
       "symbol": "FAUCAT",
       "name": "Faucat",
       "address": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
       "network": 1399811149,
-      "marketCapUsd": 71107.75103938904,
-      "holders": 1125,
-      "change24h": 182.6741,
-      "priceUsd": 7.641674667224818e-05
-    },
-    {
-      "rank": 20,
-      "symbol": "FAIR",
-      "name": "Fair",
-      "address": "0xbcff5be89cb1ee282e74d9350dfc803300bc7777",
-      "network": 56,
-      "marketCapUsd": 44453.49908386658,
-      "holders": 386,
-      "change24h": 132.0538,
-      "priceUsd": 4.445349908386658e-05
+      "marketCapUsd": 84661.79655654181,
+      "holders": 1155,
+      "change24h": 3891.7167,
+      "priceUsd": 9.098275456208629e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
