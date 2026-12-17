@@ -1,31 +1,31 @@
 {
-  "polledAt": "2026-12-17T02:15:23.273115Z",
-  "capturedAt": "2026-12-17T02:14:46.552Z",
+  "polledAt": "2026-12-17T03:15:18.564790Z",
+  "capturedAt": "2026-12-17T03:11:33.739Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 14,
+  "count": 13,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "BTC",
-      "name": "Big Titty Coin",
-      "address": "CtMhvnZ8Sg6b19u6ATyxPhwdFKnJNpTJdHqrCBRftYh",
+      "symbol": "ORDYNALS",
+      "name": "ordynals",
+      "address": "HhAUJo1m6XnGh8vmGT1AXZRmpN7ZXWTnArUqt8Sdpump",
       "network": 1399811149,
-      "marketCapUsd": 35195.42559312796,
-      "holders": 601,
-      "change24h": 68.3066,
-      "priceUsd": 3.519542559312796e-05
+      "marketCapUsd": 37959.10132499917,
+      "holders": 50,
+      "change24h": -95.6597,
+      "priceUsd": 3.798540492276952e-05
     },
     {
       "rank": 2,
-      "symbol": "PQC",
-      "name": "Post Quantum",
-      "address": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+      "symbol": "0772",
+      "name": "SIMD 0772",
+      "address": "AdhEhfngPger88HZGByVDsiJ2KYify64HnbhD73TWrHB",
       "network": 1399811149,
-      "marketCapUsd": 37706.4052353962,
-      "holders": 207,
-      "change24h": -20.4692,
-      "priceUsd": 3.799781958087532e-05
+      "marketCapUsd": 43398.201546178156,
+      "holders": 397,
+      "change24h": 2013.7024,
+      "priceUsd": 4.339820165226831e-05
     },
     {
       "rank": 3,
@@ -33,10 +33,10 @@
       "name": "Astraeus",
       "address": "0x46cee840dbb767b9787e7edf746bc264e42c7777",
       "network": 4663,
-      "marketCapUsd": 37672.49677750878,
-      "holders": 126,
-      "change24h": 1180.9161,
-      "priceUsd": 3.767249677750878e-05
+      "marketCapUsd": 36120.441728040736,
+      "holders": 131,
+      "change24h": 971.524,
+      "priceUsd": 3.6120441728040735e-05
     },
     {
       "rank": 4,
@@ -44,10 +44,10 @@
       "name": "SHIBU",
       "address": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
       "network": 1399811149,
-      "marketCapUsd": 61395.61094519684,
-      "holders": 504,
-      "change24h": 178.3454,
-      "priceUsd": 6.394801355134369e-05
+      "marketCapUsd": 51791.54192787085,
+      "holders": 498,
+      "change24h": 106.7822,
+      "priceUsd": 5.394630108356002e-05
     },
     {
       "rank": 5,
@@ -55,10 +55,10 @@
       "name": "HandsOn",
       "address": "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY",
       "network": 1399811149,
-      "marketCapUsd": 37656.23429947196,
-      "holders": 515,
-      "change24h": 73.2018,
-      "priceUsd": 3.972922275259186e-05
+      "marketCapUsd": 40847.722193840054,
+      "holders": 533,
+      "change24h": 2364.4843,
+      "priceUsd": 4.309640313656691e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "bitBeanieBabies",
       "address": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
       "network": 1399811149,
-      "marketCapUsd": 78425.065881475,
-      "holders": 1545,
-      "change24h": 74.6986,
-      "priceUsd": 8.085542731980702e-05
+      "marketCapUsd": 57558.37133461197,
+      "holders": 1531,
+      "change24h": 34.0652,
+      "priceUsd": 5.934268982432821e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "Loot",
       "address": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
       "network": 1399811149,
-      "marketCapUsd": 64203.05592044789,
-      "holders": 618,
-      "change24h": 205.6157,
-      "priceUsd": 6.959275987236737e-05
+      "marketCapUsd": 57877.73871969641,
+      "holders": 630,
+      "change24h": 3678.2899,
+      "priceUsd": 6.273644634090734e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "羊年吉祥物",
       "address": "0x49966c09341957669dcd21532a3f891f3c6fffff",
       "network": 56,
-      "marketCapUsd": 244068.1043427426,
-      "holders": 428,
-      "change24h": 518.1904,
-      "priceUsd": 0.0002441515106923414
+      "marketCapUsd": 266194.79748310026,
+      "holders": 512,
+      "change24h": 10464.1481,
+      "priceUsd": 0.0002662857652742422
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "原生隐私字符",
       "address": "0xb4230d77bc9b3c520e7fe7dbf6144832c19a7777",
       "network": 56,
-      "marketCapUsd": 56632.25069342412,
-      "holders": 401,
-      "change24h": 160.034,
-      "priceUsd": 5.663225069342413e-05
+      "marketCapUsd": 53386.59071740659,
+      "holders": 399,
+      "change24h": 150.546,
+      "priceUsd": 5.33865907174066e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "宫百万",
       "address": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
       "network": 56,
-      "marketCapUsd": 46532.03127147069,
-      "holders": 432,
-      "change24h": 62.802,
-      "priceUsd": 4.653203127147069e-05
+      "marketCapUsd": 45911.6694528867,
+      "holders": 434,
+      "change24h": 63.3134,
+      "priceUsd": 4.59116694528867e-05
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Cybercat",
       "address": "7JmUG1WABQT4RZNnpD6Y4HjmGxa5xopqwijmHowypump",
       "network": 1399811149,
-      "marketCapUsd": 61823.01796256161,
-      "holders": 450,
-      "change24h": 164.3202,
-      "priceUsd": 6.437322436028807e-05
+      "marketCapUsd": 74732.17835478151,
+      "holders": 444,
+      "change24h": 239.0644,
+      "priceUsd": 7.781488906087825e-05
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "nojak",
       "address": "8hFXhqnJzUfYofgenpymsuiGfZUNxWUd4sokREBDTRiX",
       "network": 1399811149,
-      "marketCapUsd": 36672.91595979597,
-      "holders": 276,
-      "change24h": 50.0802,
-      "priceUsd": 0.003667291595979964
+      "marketCapUsd": 33718.75888005804,
+      "holders": 302,
+      "change24h": 39.9004,
+      "priceUsd": 0.003371875888006141
     },
     {
       "rank": 13,
@@ -143,21 +143,10 @@
       "name": "Achi",
       "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
       "network": 1399811149,
-      "marketCapUsd": 206991.8083445215,
-      "holders": 3947,
-      "change24h": 654.4635,
-      "priceUsd": 0.0002151004849836236
-    },
-    {
-      "rank": 14,
-      "symbol": "Matrioshka",
-      "name": "Matrioshka Brain",
-      "address": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
-      "network": 1399811149,
-      "marketCapUsd": 184958.4764942093,
-      "holders": 739,
-      "change24h": 583.5061,
-      "priceUsd": 0.0001899856129845528
+      "marketCapUsd": 229458.2080558287,
+      "holders": 3890,
+      "change24h": 10033.8359,
+      "priceUsd": 0.0002384469812164346
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
