@@ -1,31 +1,31 @@
 {
-  "polledAt": "2026-12-17T07:15:24.546380Z",
-  "capturedAt": "2026-12-17T07:14:13.832Z",
+  "polledAt": "2026-12-17T08:15:19.658748Z",
+  "capturedAt": "2026-12-17T08:15:19.647Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 14,
+  "count": 13,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "1nu",
-      "name": "1nu",
-      "address": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
+      "symbol": "Claude AI",
+      "name": "Claude | Official",
+      "address": "LWEgfcbKr1fDsC7PsFEoGY71GoEUZrFroWUt2ccaj17",
       "network": 1399811149,
-      "marketCapUsd": 41197.90366814791,
-      "holders": 620,
-      "change24h": -7.2813,
-      "priceUsd": 4.263610057847342e-05
+      "marketCapUsd": 44396.01601042224,
+      "holders": 622,
+      "change24h": 1448.4588,
+      "priceUsd": 4.4396016010422236e-05
     },
     {
       "rank": 2,
-      "symbol": "Anthropic",
-      "name": "Anthropic | Official Team",
-      "address": "DUGfwd3m1beBnckdEAFUPs9yJ2nJ7vjhLSP3AcFmpump",
+      "symbol": "ORDYNALS",
+      "name": "ordynals",
+      "address": "E42bMG93EJULJg34g2fhikKS2vV8bCxrdKK1rupRpump",
       "network": 1399811149,
-      "marketCapUsd": 36606.68485462297,
-      "holders": 2677,
-      "change24h": 1822.5138,
-      "priceUsd": 3.668017989025459e-05
+      "marketCapUsd": 45534.58622230509,
+      "holders": 1284,
+      "change24h": 1816.4587,
+      "priceUsd": 4.720449523988315e-05
     },
     {
       "rank": 3,
@@ -33,54 +33,54 @@
       "name": "Souvenir Toy Drive",
       "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
       "network": 1399811149,
-      "marketCapUsd": 168947.5530625803,
-      "holders": 604,
-      "change24h": 2774.7444,
-      "priceUsd": 0.00017080537379251073
+      "marketCapUsd": 186969.85453606828,
+      "holders": 640,
+      "change24h": 2744.9287,
+      "priceUsd": 0.00018902585632675725
     },
     {
       "rank": 4,
+      "symbol": "TRUMPEDO",
+      "name": "TRUMPEDO",
+      "address": "5RbTZnGPRnEut7e2NYnNPvgPDPUg27dpoEGCRZcSpump",
+      "network": 1399811149,
+      "marketCapUsd": 34994.18232886298,
+      "holders": 577,
+      "change24h": 1544.0791,
+      "priceUsd": 3.626852649602703e-05
+    },
+    {
+      "rank": 5,
       "symbol": "GrinchInu",
       "name": "Grinch Inu ",
       "address": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
       "network": 1399811149,
-      "marketCapUsd": 43274.01836753714,
-      "holders": 203,
-      "change24h": 1533.5639,
-      "priceUsd": 4.327401836753714e-05
+      "marketCapUsd": 48187.48657077167,
+      "holders": 237,
+      "change24h": 1739.2542,
+      "priceUsd": 4.818748657077167e-05
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "绵绵吉祥喜气洋洋",
       "name": "2027春晚主题",
       "address": "0x1ecb62fa38df6f2d7fbf08d4b8c2bd8044ff7777",
       "network": 56,
-      "marketCapUsd": 38744.3691513945,
-      "holders": 343,
-      "change24h": 19.9071,
-      "priceUsd": 3.87443691513945e-05
+      "marketCapUsd": 37774.89740971089,
+      "holders": 342,
+      "change24h": 716.8724,
+      "priceUsd": 3.777489740971089e-05
     },
     {
-      "rank": 6,
+      "rank": 7,
       "symbol": "PQC",
       "name": "Post Quantum",
       "address": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
       "network": 1399811149,
-      "marketCapUsd": 46917.93138144421,
-      "holders": 284,
-      "change24h": -1.2277,
-      "priceUsd": 4.728053710265793e-05
-    },
-    {
-      "rank": 7,
-      "symbol": "Astraeus",
-      "name": "Astraeus",
-      "address": "0x46cee840dbb767b9787e7edf746bc264e42c7777",
-      "network": 4663,
-      "marketCapUsd": 37302.90506204608,
-      "holders": 133,
-      "change24h": 1180.9161,
-      "priceUsd": 3.730290506204608e-05
+      "marketCapUsd": 65223.478180157435,
+      "holders": 290,
+      "change24h": 1692.1558,
+      "priceUsd": 6.572755851041123e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "SHIBU",
       "address": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
       "network": 1399811149,
-      "marketCapUsd": 46208.24067800017,
-      "holders": 490,
-      "change24h": 118.4907,
-      "priceUsd": 4.812925802950542e-05
+      "marketCapUsd": 53715.70166330821,
+      "holders": 489,
+      "change24h": 150.3088,
+      "priceUsd": 5.595051444653208e-05
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "HandsOn",
       "address": "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY",
       "network": 1399811149,
-      "marketCapUsd": 53201.75970304767,
-      "holders": 616,
-      "change24h": 2978.7705,
-      "priceUsd": 5.651372659341748e-05
+      "marketCapUsd": 54736.82690060863,
+      "holders": 618,
+      "change24h": 3510.7764,
+      "priceUsd": 5.8144356264122035e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "bitBeanieBabies",
       "address": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
       "network": 1399811149,
-      "marketCapUsd": 101491.1544067974,
-      "holders": 1628,
-      "change24h": 127.334,
-      "priceUsd": 0.0001046363429530967
+      "marketCapUsd": 98930.5275773526,
+      "holders": 1632,
+      "change24h": 2916.4809,
+      "priceUsd": 0.00010199636286156328
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "Loot",
       "address": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
       "network": 1399811149,
-      "marketCapUsd": 142808.86701071783,
-      "holders": 709,
-      "change24h": 10287.6356,
-      "priceUsd": 0.0001547973542230792
+      "marketCapUsd": 106190.7481578546,
+      "holders": 755,
+      "change24h": 407.4056,
+      "priceUsd": 0.0001151052256199998
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "羊年吉祥物",
       "address": "0x49966c09341957669dcd21532a3f891f3c6fffff",
       "network": 56,
-      "marketCapUsd": 263686.8908854768,
-      "holders": 650,
-      "change24h": 526.8203,
-      "priceUsd": 0.0002637770016398707
+      "marketCapUsd": 246711.4916719538,
+      "holders": 638,
+      "change24h": 527.6521,
+      "priceUsd": 0.0002467958013566619
     },
     {
       "rank": 13,
@@ -143,21 +143,10 @@
       "name": "Fuoyang",
       "address": "0xa453df7cb863a9422746f63c2b6fda89967a7777",
       "network": 56,
-      "marketCapUsd": 34801.04672450387,
+      "marketCapUsd": 32822.3503102869,
       "holders": 1059,
-      "change24h": 24.6182,
-      "priceUsd": 3.496217260674007e-05
-    },
-    {
-      "rank": 14,
-      "symbol": "恩皮西",
-      "name": "原生隐私字符",
-      "address": "0xb4230d77bc9b3c520e7fe7dbf6144832c19a7777",
-      "network": 56,
-      "marketCapUsd": 65679.66616605045,
-      "holders": 392,
-      "change24h": 209.2109,
-      "priceUsd": 6.567966616605044e-05
+      "change24h": 15.8833,
+      "priceUsd": 3.297431499665615e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
