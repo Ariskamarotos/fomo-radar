@@ -1,64 +1,64 @@
 {
-  "polledAt": "2026-12-17T05:15:17.969437Z",
-  "capturedAt": "2026-12-17T05:15:17.955Z",
+  "polledAt": "2026-12-17T06:15:25.351710Z",
+  "capturedAt": "2026-12-17T06:15:25.299Z",
   "source": "live-fomo",
   "stale": false,
   "count": 17,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "TOYS",
+      "name": "Souvenir Toy Drive",
+      "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+      "network": 1399811149,
+      "marketCapUsd": 294164.7306242633,
+      "holders": 592,
+      "change24h": 309.1565,
+      "priceUsd": 0.0002973994938668182
+    },
+    {
+      "rank": 2,
       "symbol": "TikTok US",
       "name": "TikTok | Official Team",
       "address": "5B6uzkriG9WBzgoMnS4yALSLyjhB54nfVtPyg2yjpump",
       "network": 1399811149,
-      "marketCapUsd": 37010.65987505247,
-      "holders": 162,
-      "change24h": 53.1026,
-      "priceUsd": 3.703917389224774e-05
+      "marketCapUsd": 45441.84310036497,
+      "holders": 171,
+      "change24h": 73.6445,
+      "priceUsd": 4.547685273002094e-05
     },
     {
-      "rank": 2,
+      "rank": 3,
       "symbol": "ORDYNALS",
       "name": "ordynals",
       "address": "3d1FYEMXEaWGW54zQR5P8wYALkMijUbWHJVha5qqpump",
       "network": 1399811149,
-      "marketCapUsd": 37375.11936581842,
-      "holders": 1286,
-      "change24h": 52.3686,
-      "priceUsd": 3.766955682775825e-05
+      "marketCapUsd": 69612.61516230731,
+      "holders": 1271,
+      "change24h": 171.8581,
+      "priceUsd": 7.016101640022091e-05
     },
     {
-      "rank": 3,
+      "rank": 4,
       "symbol": "TRUMPEDO",
       "name": "TRUMPEDO",
       "address": "5RbTZnGPRnEut7e2NYnNPvgPDPUg27dpoEGCRZcSpump",
       "network": 1399811149,
-      "marketCapUsd": 44754.23466379346,
-      "holders": 574,
-      "change24h": 138.5641,
-      "priceUsd": 4.638227582179028e-05
+      "marketCapUsd": 62274.59454600415,
+      "holders": 692,
+      "change24h": 234.4197,
+      "priceUsd": 6.454237910448922e-05
     },
     {
-      "rank": 4,
+      "rank": 5,
       "symbol": "TWO",
       "name": "TwoStrangers",
       "address": "4cCuL3bz2DwGShp3K26sUutm2x7ojJGxLNcXgJRBpump",
       "network": 1399811149,
-      "marketCapUsd": 58588.65470666715,
-      "holders": 162,
-      "change24h": 136.7182,
-      "priceUsd": 5.954671545187088e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "spinn",
-      "name": "catgospinn",
-      "address": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
-      "network": 1399811149,
-      "marketCapUsd": 34422.55712005609,
-      "holders": 139,
-      "change24h": 51.562,
-      "priceUsd": 3.464541673831307e-05
+      "marketCapUsd": 44062.19125863037,
+      "holders": 155,
+      "change24h": 70.8898,
+      "priceUsd": 4.478271054694489e-05
     },
     {
       "rank": 6,
@@ -66,10 +66,10 @@
       "name": "poichonk",
       "address": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
       "network": 1399811149,
-      "marketCapUsd": 87400.44876642371,
-      "holders": 1081,
-      "change24h": 147.6563,
-      "priceUsd": 9.009082265127088e-05
+      "marketCapUsd": 38402.65189320014,
+      "holders": 868,
+      "change24h": -17.348,
+      "priceUsd": 3.958479398023689e-05
     },
     {
       "rank": 7,
@@ -77,10 +77,10 @@
       "name": "2027春晚主题",
       "address": "0x1ecb62fa38df6f2d7fbf08d4b8c2bd8044ff7777",
       "network": 56,
-      "marketCapUsd": 40779.16534210523,
-      "holders": 370,
-      "change24h": 36.9377,
-      "priceUsd": 4.077916534210523e-05
+      "marketCapUsd": 31846.31914065485,
+      "holders": 342,
+      "change24h": 8.5202,
+      "priceUsd": 3.184631914065485e-05
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "Post Quantum",
       "address": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
       "network": 1399811149,
-      "marketCapUsd": 55075.52193765515,
-      "holders": 281,
-      "change24h": 27.8458,
-      "priceUsd": 5.550117368242334e-05
+      "marketCapUsd": 48899.1404553204,
+      "holders": 291,
+      "change24h": 0.386,
+      "priceUsd": 4.927705797149088e-05
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "Astraeus",
       "address": "0x46cee840dbb767b9787e7edf746bc264e42c7777",
       "network": 4663,
-      "marketCapUsd": 38031.69147022931,
-      "holders": 136,
+      "marketCapUsd": 36993.31668127714,
+      "holders": 132,
       "change24h": 1180.9161,
-      "priceUsd": 3.803169147022931e-05
+      "priceUsd": 3.699331668127714e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "SHIBU",
       "address": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
       "network": 1399811149,
-      "marketCapUsd": 44382.93791161144,
-      "holders": 499,
-      "change24h": 101.3096,
-      "priceUsd": 4.622807186581494e-05
+      "marketCapUsd": 48109.80357364199,
+      "holders": 495,
+      "change24h": 110.19,
+      "priceUsd": 5.010987468837017e-05
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "HandsOn",
       "address": "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY",
       "network": 1399811149,
-      "marketCapUsd": 44772.56316357989,
-      "holders": 587,
-      "change24h": 120.2951,
-      "priceUsd": 4.723730793111454e-05
+      "marketCapUsd": 39453.23352673495,
+      "holders": 591,
+      "change24h": 88.8173,
+      "priceUsd": 4.190931400016126e-05
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "bitBeanieBabies",
       "address": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
       "network": 1399811149,
-      "marketCapUsd": 85566.45762648521,
-      "holders": 1644,
-      "change24h": 96.5458,
-      "priceUsd": 8.821814332310785e-05
+      "marketCapUsd": 104360.7222675535,
+      "holders": 1611,
+      "change24h": 135.4363,
+      "priceUsd": 0.0001075948380905325
     },
     {
       "rank": 13,
@@ -143,10 +143,10 @@
       "name": "Loot",
       "address": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
       "network": 1399811149,
-      "marketCapUsd": 106692.3774520837,
-      "holders": 653,
-      "change24h": 401.6597,
-      "priceUsd": 0.0001156489655793794
+      "marketCapUsd": 110478.3376576972,
+      "holders": 632,
+      "change24h": 448.2685,
+      "priceUsd": 0.0001197527487357771
     },
     {
       "rank": 14,
@@ -154,10 +154,10 @@
       "name": "羊年吉祥物",
       "address": "0x49966c09341957669dcd21532a3f891f3c6fffff",
       "network": 56,
-      "marketCapUsd": 305117.9101425088,
-      "holders": 641,
-      "change24h": 669.837,
-      "priceUsd": 0.0003052221792814474
+      "marketCapUsd": 253413.0243275856,
+      "holders": 632,
+      "change24h": 544.4246,
+      "priceUsd": 0.0002534996241533059
     },
     {
       "rank": 15,
@@ -165,10 +165,10 @@
       "name": "Fuoyang",
       "address": "0xa453df7cb863a9422746f63c2b6fda89967a7777",
       "network": 56,
-      "marketCapUsd": 33797.5353404789,
-      "holders": 1052,
-      "change24h": 21.0731,
-      "priceUsd": 3.395401505047881e-05
+      "marketCapUsd": 37355.4636971975,
+      "holders": 1057,
+      "change24h": 33.7514,
+      "priceUsd": 3.752841631245075e-05
     },
     {
       "rank": 16,
@@ -176,10 +176,10 @@
       "name": "原生隐私字符",
       "address": "0xb4230d77bc9b3c520e7fe7dbf6144832c19a7777",
       "network": 56,
-      "marketCapUsd": 69394.11377917496,
-      "holders": 398,
-      "change24h": 184.5144,
-      "priceUsd": 6.939411377917496e-05
+      "marketCapUsd": 52404.78076013269,
+      "holders": 388,
+      "change24h": 137.2011,
+      "priceUsd": 5.24047807601327e-05
     },
     {
       "rank": 17,
@@ -187,10 +187,10 @@
       "name": "宫百万",
       "address": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
       "network": 56,
-      "marketCapUsd": 53418.79702836551,
-      "holders": 425,
-      "change24h": 85.2119,
-      "priceUsd": 5.341879702836551e-05
+      "marketCapUsd": 58663.9289018648,
+      "holders": 451,
+      "change24h": 108.3313,
+      "priceUsd": 5.86639289018648e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
