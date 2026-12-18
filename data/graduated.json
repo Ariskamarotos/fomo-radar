@@ -1,64 +1,64 @@
 {
-  "polledAt": "2026-12-18T02:15:22.913375Z",
-  "capturedAt": "2026-12-18T02:15:22.860Z",
+  "polledAt": "2026-12-18T03:15:20.705912Z",
+  "capturedAt": "2026-12-18T03:10:45.886Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 15,
+  "count": 16,
   "tokens": [
     {
       "rank": 1,
+      "symbol": "X Money",
+      "name": "X Money",
+      "address": "4dpZuLSWtU7RSz3ARwKPssqaMqTjQrZpE56nLkrBpump",
+      "network": 1399811149,
+      "marketCapUsd": 35912.8830620524,
+      "holders": 176,
+      "change24h": 37.2374,
+      "priceUsd": 3.626921086941031e-05
+    },
+    {
+      "rank": 2,
+      "symbol": "HAMI",
+      "name": "Hamachi",
+      "address": "4d4YrAJU2ymqmm3gywgMDm1ha7jDnkfsCMbgTKQEpump",
+      "network": 1399811149,
+      "marketCapUsd": 44849.7951014787,
+      "holders": 632,
+      "change24h": 2.4061,
+      "priceUsd": 4.693756558932942e-05
+    },
+    {
+      "rank": 3,
       "symbol": "喜气洋洋",
       "name": "XQYY",
       "address": "0x79da8e49da3c4068c633404947e56c7151ed4444",
       "network": 56,
-      "marketCapUsd": 42029.33507166937,
-      "holders": 200,
-      "change24h": 4.3592,
-      "priceUsd": 4.202933507166937e-05
+      "marketCapUsd": 83769.31962033984,
+      "holders": 279,
+      "change24h": 1382.7056,
+      "priceUsd": 8.376931962033984e-05
     },
     {
-      "rank": 2,
+      "rank": 4,
       "symbol": "SAYLORMOON",
       "name": "Saylor Moon",
       "address": "HkybU71JS65BjYd9iMXykkjzhi2xo5uAQD9pAM1EETCH",
       "network": 1399811149,
-      "marketCapUsd": 50540.17718231149,
-      "holders": 265,
-      "change24h": 1136.0689,
-      "priceUsd": 5.054024051742953e-05
+      "marketCapUsd": 56225.03377618337,
+      "holders": 243,
+      "change24h": 21.993,
+      "priceUsd": 5.622510423535763e-05
     },
     {
-      "rank": 3,
-      "symbol": "ROBMAS",
-      "name": "Robmas",
-      "address": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
-      "network": 1399811149,
-      "marketCapUsd": 53525.09199242502,
-      "holders": 382,
-      "change24h": 141.1711,
-      "priceUsd": 5.566904532483254e-05
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "symbol": "Worgl",
       "name": "Worgl",
       "address": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump",
       "network": 1399811149,
-      "marketCapUsd": 56202.25592636361,
-      "holders": 693,
-      "change24h": 139.2701,
-      "priceUsd": 5.793697352733676e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "ARTEX",
-      "name": "ARTEX",
-      "address": "0xf82200fd4b9c5f24040ee8d42feec0a5d4e17777",
-      "network": 56,
-      "marketCapUsd": 38004.66839264304,
-      "holders": 374,
-      "change24h": 56.6606,
-      "priceUsd": 3.800466839264304e-05
+      "marketCapUsd": 44737.91960766372,
+      "holders": 684,
+      "change24h": 99.0928,
+      "priceUsd": 4.611878333448669e-05
     },
     {
       "rank": 6,
@@ -66,109 +66,120 @@
       "name": "effective optimism",
       "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
       "network": 1399811149,
-      "marketCapUsd": 54852.26103472894,
-      "holders": 579,
-      "change24h": 141.7866,
-      "priceUsd": 5.776560219640104e-05
+      "marketCapUsd": 60214.28381009502,
+      "holders": 582,
+      "change24h": 156.5095,
+      "priceUsd": 6.341254894663875e-05
     },
     {
       "rank": 7,
+      "symbol": "katakana",
+      "name": "Air Katakana",
+      "address": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
+      "network": 1399811149,
+      "marketCapUsd": 40028.8610696861,
+      "holders": 732,
+      "change24h": 73.1158,
+      "priceUsd": 4.226523489718739e-05
+    },
+    {
+      "rank": 8,
       "symbol": "SBLXI",
       "name": "Super Bowl LXI",
       "address": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump",
       "network": 1399811149,
-      "marketCapUsd": 33770.85476665192,
-      "holders": 206,
-      "change24h": 53.6227,
-      "priceUsd": 3.580242189298791e-05
+      "marketCapUsd": 43177.82924871684,
+      "holders": 195,
+      "change24h": 91.9255,
+      "priceUsd": 4.577529558749788e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "CLAWD",
       "name": "Clawd",
       "address": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
       "network": 4663,
-      "marketCapUsd": 103418.0328603825,
-      "holders": 351,
-      "change24h": 84.4865,
-      "priceUsd": 0.0001034180328603825
+      "marketCapUsd": 90508.82407139559,
+      "holders": 356,
+      "change24h": 61.0975,
+      "priceUsd": 9.050882407139559e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "HOS",
       "name": "HumanityOS",
       "address": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
       "network": 1399811149,
-      "marketCapUsd": 111253.910887859,
-      "holders": 592,
-      "change24h": 384.6979,
-      "priceUsd": 0.000117420832568544
+      "marketCapUsd": 88722.52080574546,
+      "holders": 642,
+      "change24h": 278.2499,
+      "priceUsd": 9.364050375803448e-05
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "404",
       "name": "404 Protocol",
       "address": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
       "network": 1399811149,
-      "marketCapUsd": 39631.68728413857,
-      "holders": 511,
-      "change24h": 68.8249,
-      "priceUsd": 4.169042881594398e-05
-    },
-    {
-      "rank": 11,
-      "symbol": "善绵绵",
-      "name": "星星人",
-      "address": "0x015dbbef154fefac79f4318ed165f2196625ffff",
-      "network": 56,
-      "marketCapUsd": 93396.63969298998,
-      "holders": 649,
-      "change24h": 67.4556,
-      "priceUsd": 9.339663969298998e-05
+      "marketCapUsd": 113402.2145120132,
+      "holders": 643,
+      "change24h": 473.1315,
+      "priceUsd": 0.00011929310296046
     },
     {
       "rank": 12,
       "symbol": "善绵绵",
       "name": "星星人",
-      "address": "0x9b972910289fe7e4a6d708773697befc7dbe7777",
+      "address": "0x015dbbef154fefac79f4318ed165f2196625ffff",
       "network": 56,
-      "marketCapUsd": 35723.21614767847,
-      "holders": 580,
-      "change24h": -6.2908,
-      "priceUsd": 3.572321614767847e-05
+      "marketCapUsd": 97064.08541632118,
+      "holders": 658,
+      "change24h": 86.7725,
+      "priceUsd": 9.706408541632118e-05
     },
     {
       "rank": 13,
       "symbol": "善绵绵",
-      "name": "善绵绵",
-      "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "name": "星星人",
+      "address": "0x9b972910289fe7e4a6d708773697befc7dbe7777",
       "network": 56,
-      "marketCapUsd": 1001761.067024204,
-      "holders": 2224,
-      "change24h": 3005.9646,
-      "priceUsd": 0.001001761067024204
+      "marketCapUsd": 41362.61476741495,
+      "holders": 567,
+      "change24h": 11.8566,
+      "priceUsd": 4.136261476741495e-05
     },
     {
       "rank": 14,
+      "symbol": "善绵绵",
+      "name": "善绵绵",
+      "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "network": 56,
+      "marketCapUsd": 879148.5900468206,
+      "holders": 2247,
+      "change24h": 2705.7491,
+      "priceUsd": 0.0008791485900468206
+    },
+    {
+      "rank": 15,
       "symbol": "美祥善",
       "name": "美绵绵祥绵绵善绵绵",
       "address": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
       "network": 56,
-      "marketCapUsd": 30368.99558165564,
-      "holders": 365,
-      "change24h": 8.0564,
-      "priceUsd": 3.036899558165564e-05
+      "marketCapUsd": 31184.79435753032,
+      "holders": 373,
+      "change24h": 10.4452,
+      "priceUsd": 3.118479435753032e-05
     },
     {
-      "rank": 15,
+      "rank": 16,
       "symbol": "TOYS",
       "name": "Souvenir Toy Drive",
       "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
       "network": 1399811149,
-      "marketCapUsd": 142320.8329026126,
-      "holders": 876,
-      "change24h": 211.0315,
-      "priceUsd": 0.0001438868414196347
+      "marketCapUsd": 126719.9210539821,
+      "holders": 867,
+      "change24h": 179.3182,
+      "priceUsd": 0.0001281133899146176
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
