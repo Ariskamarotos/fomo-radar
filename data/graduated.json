@@ -1,185 +1,185 @@
 {
-  "polledAt": "2026-12-18T13:15:22.583849Z",
-  "capturedAt": "2026-12-18T13:14:18.899Z",
+  "polledAt": "2026-12-18T14:15:24.765175Z",
+  "capturedAt": "2026-12-18T14:12:33.267Z",
   "source": "live-fomo",
   "stale": false,
   "count": 17,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "TESLA SI",
-      "name": "Tesla Super Intelligence",
-      "address": "DXpYH5hW5sAXG1J8UQ1wQBobWxaafjqiiNty4zAgWKSt",
+      "symbol": "AMC",
+      "name": "A Merry Christmas",
+      "address": "C5BUMM7Phn54DZaJdgwv4wFwbqQbSMKt5kwg7S3MvLY7",
       "network": 1399811149,
-      "marketCapUsd": 37559.54820655536,
-      "holders": 580,
-      "change24h": 65.1549,
-      "priceUsd": 3.7909484166254505e-05
+      "marketCapUsd": 34231.72755978669,
+      "holders": 611,
+      "change24h": 1762.2242,
+      "priceUsd": 3.456460565133565e-05
     },
     {
       "rank": 2,
-      "symbol": "X Money",
-      "name": "X Money",
-      "address": "36HFvXvqFq9Yxy6BudAPiYh3pfuhNNKRQxmfAReepump",
+      "symbol": "ASTRA 6.3",
+      "name": "ASTRA 6.3",
+      "address": "CPMXyiynWyuybc6nM6iMbJy3EKdzPo2De2AZdmh2pump",
       "network": 1399811149,
-      "marketCapUsd": 42073.94989632849,
-      "holders": 2681,
-      "change24h": 77.8069,
-      "priceUsd": 4.255174395827462e-05
+      "marketCapUsd": 48758.80266634818,
+      "holders": 2664,
+      "change24h": 1399.1347,
+      "priceUsd": 4.8973965936769556e-05
     },
     {
       "rank": 3,
+      "symbol": "2HEARTS",
+      "name": "Two Hearts",
+      "address": "3hDtRdF7SvmvNhiqPaxkVH4oUvDHr6mKEqmNLg9apump",
+      "network": 1399811149,
+      "marketCapUsd": 37185.53837591735,
+      "holders": 933,
+      "change24h": 974.0731,
+      "priceUsd": 3.85009495968305e-05
+    },
+    {
+      "rank": 4,
+      "symbol": "gitworth",
+      "name": "gitworth",
+      "address": "DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump",
+      "network": 1399811149,
+      "marketCapUsd": 93294.75315034033,
+      "holders": 820,
+      "change24h": 5792.1974,
+      "priceUsd": 9.800174185742185e-05
+    },
+    {
+      "rank": 5,
       "symbol": "HALO",
       "name": "Halo",
       "address": "BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1",
       "network": 1399811149,
-      "marketCapUsd": 76220.9176942271,
-      "holders": 680,
-      "change24h": 5880.0796,
-      "priceUsd": 7.869317965181792e-05
-    },
-    {
-      "rank": 4,
-      "symbol": "Donut",
-      "name": "Roaring Kitty",
-      "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
-      "network": 1399811149,
-      "marketCapUsd": 47494.51825541608,
-      "holders": 508,
-      "change24h": 3232.6624,
-      "priceUsd": 5.038724886674728e-05
-    },
-    {
-      "rank": 5,
-      "symbol": "ragebait",
-      "name": "ragebait",
-      "address": "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump",
-      "network": 1399811149,
-      "marketCapUsd": 30757.09642859879,
-      "holders": 253,
-      "change24h": 1823.5816,
-      "priceUsd": 3.241477382045871e-05
+      "marketCapUsd": 32305.48826821837,
+      "holders": 557,
+      "change24h": 1934.9122,
+      "priceUsd": 3.3353332247049945e-05
     },
     {
       "rank": 6,
+      "symbol": "PEERSWAP",
+      "name": "PeerSwap",
+      "address": "2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH",
+      "network": 1399811149,
+      "marketCapUsd": 45138.84247150659,
+      "holders": 470,
+      "change24h": 1208.6855,
+      "priceUsd": 4.759138543865646e-05
+    },
+    {
+      "rank": 7,
+      "symbol": "豆豆",
+      "name": "豆豆",
+      "address": "0xa7fb28baeaf44d0dbd343a0668076add4a5c7777",
+      "network": 56,
+      "marketCapUsd": 32151.6131203394,
+      "holders": 278,
+      "change24h": 10.5522,
+      "priceUsd": 3.21516131203394e-05
+    },
+    {
+      "rank": 8,
       "symbol": "羊千金",
       "name": "千金羊",
       "address": "0xea63d72282f6d675ec5036bc53eefdd0182f7777",
       "network": 56,
-      "marketCapUsd": 149209.3821516874,
-      "holders": 3894,
-      "change24h": 11.0992,
-      "priceUsd": 0.00014944261198223142
+      "marketCapUsd": 152940.7590306895,
+      "holders": 3902,
+      "change24h": 5.3918,
+      "priceUsd": 0.0001531798213925706
     },
     {
-      "rank": 7,
+      "rank": 9,
       "symbol": "富羊羊",
       "name": "羊年暴富",
       "address": "0x98262a0d5a5641c3261c1cb905c9baf5170a7777",
       "network": 56,
-      "marketCapUsd": 39334.81393780522,
-      "holders": 29556,
-      "change24h": 782.3755,
-      "priceUsd": 4.021312113217274e-05
+      "marketCapUsd": 41140.30783795757,
+      "holders": 33107,
+      "change24h": 822.6054,
+      "priceUsd": 4.205892991177e-05
     },
     {
-      "rank": 8,
+      "rank": 10,
       "symbol": "Ah-Dai",
       "name": "Ah-Dai",
       "address": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
       "network": 1399811149,
-      "marketCapUsd": 55369.49259478426,
-      "holders": 542,
-      "change24h": 150.7294,
-      "priceUsd": 5.7593031718334e-05
+      "marketCapUsd": 51099.33344915421,
+      "holders": 588,
+      "change24h": 3008.5701,
+      "priceUsd": 5.3151390670321715e-05
     },
     {
-      "rank": 9,
+      "rank": 11,
       "symbol": "SAYLORMOON",
       "name": "Saylor Moon",
       "address": "HkybU71JS65BjYd9iMXykkjzhi2xo5uAQD9pAM1EETCH",
       "network": 1399811149,
-      "marketCapUsd": 55313.858642471496,
-      "holders": 297,
-      "change24h": 1420.1471,
-      "priceUsd": 5.53139279597941e-05
+      "marketCapUsd": 74912.22526056893,
+      "holders": 298,
+      "change24h": 1938.8061,
+      "priceUsd": 7.491231913785417e-05
     },
     {
-      "rank": 10,
+      "rank": 12,
       "symbol": "Worgl",
       "name": "Worgl",
       "address": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump",
       "network": 1399811149,
-      "marketCapUsd": 57799.87241937412,
+      "marketCapUsd": 61577.35894685015,
       "holders": 661,
-      "change24h": 3128.419,
-      "priceUsd": 5.958946324238383e-05
+      "change24h": 181.7325,
+      "priceUsd": 6.34839077308492e-05
     },
     {
-      "rank": 11,
+      "rank": 13,
       "symbol": "e/opt",
       "name": "effective optimism",
       "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
       "network": 1399811149,
-      "marketCapUsd": 70775.42869131586,
-      "holders": 541,
-      "change24h": 3795.4102,
-      "priceUsd": 7.453464613582231e-05
+      "marketCapUsd": 55063.65614016962,
+      "holders": 520,
+      "change24h": 142.8357,
+      "priceUsd": 5.798834710351562e-05
     },
     {
-      "rank": 12,
+      "rank": 14,
       "symbol": "DEVILCAT",
       "name": "Devil Cat",
       "address": "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump",
       "network": 1399811149,
-      "marketCapUsd": 34207.59464674679,
-      "holders": 192,
-      "change24h": 35.4791,
-      "priceUsd": 3.420763682540624e-05
+      "marketCapUsd": 39180.73678149902,
+      "holders": 179,
+      "change24h": 2099.2148,
+      "priceUsd": 3.9180785092143796e-05
     },
     {
-      "rank": 13,
+      "rank": 15,
       "symbol": "EARTH",
       "name": "Earth (modded)",
       "address": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
       "network": 1399811149,
-      "marketCapUsd": 314897.79171906266,
-      "holders": 1394,
-      "change24h": 10955.9742,
-      "priceUsd": 0.00035010751058886817
+      "marketCapUsd": 362033.1651794816,
+      "holders": 1407,
+      "change24h": 11147.9241,
+      "priceUsd": 0.0004025132393582417
     },
     {
-      "rank": 14,
-      "symbol": "katakana",
-      "name": "Air Katakana",
-      "address": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
-      "network": 1399811149,
-      "marketCapUsd": 32300.2499500683,
-      "holders": 736,
-      "change24h": 36.867,
-      "priceUsd": 3.410483373486118e-05
-    },
-    {
-      "rank": 15,
+      "rank": 16,
       "symbol": "CLAWD",
       "name": "Clawd",
       "address": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
       "network": 4663,
-      "marketCapUsd": 256276.1902218328,
-      "holders": 787,
-      "change24h": 5688.6244,
-      "priceUsd": 0.0002562761902218328
-    },
-    {
-      "rank": 16,
-      "symbol": "HOS",
-      "name": "HumanityOS",
-      "address": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
-      "network": 1399811149,
-      "marketCapUsd": 84155.4996561914,
-      "holders": 569,
-      "change24h": 4879.0324,
-      "priceUsd": 8.882032780683286e-05
+      "marketCapUsd": 254233.5732684812,
+      "holders": 794,
+      "change24h": 354.7079,
+      "priceUsd": 0.0002542335732684812
     },
     {
       "rank": 17,
@@ -187,10 +187,10 @@
       "name": "404 Protocol",
       "address": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
       "network": 1399811149,
-      "marketCapUsd": 47083.00488136319,
-      "holders": 693,
-      "change24h": 108.3504,
-      "priceUsd": 4.952881893153241e-05
+      "marketCapUsd": 31332.37229003702,
+      "holders": 677,
+      "change24h": 1897.5818,
+      "priceUsd": 3.295999050525503e-05
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
