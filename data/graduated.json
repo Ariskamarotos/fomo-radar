@@ -1,31 +1,31 @@
 {
-  "polledAt": "2026-12-18T05:15:23.689979Z",
-  "capturedAt": "2026-12-18T05:15:23.684Z",
+  "polledAt": "2026-12-18T06:15:23.001624Z",
+  "capturedAt": "2026-12-18T06:10:35.852Z",
   "source": "live-fomo",
   "stale": false,
   "count": 15,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "回首羊",
-      "name": "回首羊",
-      "address": "0x2cb3259147c06e9a10d408e009875ad0cf5c7777",
-      "network": 56,
-      "marketCapUsd": 47974.19061815303,
-      "holders": 377,
-      "change24h": 1294.1227,
-      "priceUsd": 4.797419061815303e-05
+      "symbol": "NVIDIA",
+      "name": "NVIDIA MEME Token",
+      "address": "AJU98sAo4Ap1JPman1HjwcHTyG3LhE28Mhp7Xvucpump",
+      "network": 1399811149,
+      "marketCapUsd": 60430.22467396341,
+      "holders": 1276,
+      "change24h": 1555.8252,
+      "priceUsd": 6.043022467396341e-05
     },
     {
       "rank": 2,
-      "symbol": "Zerocoin",
-      "name": "Zerocoin",
-      "address": "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump",
+      "symbol": "Ah-Dai",
+      "name": "Ah-Dai",
+      "address": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
       "network": 1399811149,
-      "marketCapUsd": 38509.69125119071,
-      "holders": 817,
-      "change24h": 1838.9495,
-      "priceUsd": 3.955772794932756e-05
+      "marketCapUsd": 40588.271181015734,
+      "holders": 349,
+      "change24h": 1638.7363,
+      "priceUsd": 4.221821706395243e-05
     },
     {
       "rank": 3,
@@ -33,32 +33,32 @@
       "name": "Singularity",
       "address": "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K",
       "network": 1399811149,
-      "marketCapUsd": 145169.24447473238,
-      "holders": 689,
-      "change24h": 6814.6377,
-      "priceUsd": 0.0001494141594433137
+      "marketCapUsd": 120155.95945013834,
+      "holders": 728,
+      "change24h": 7743.5692,
+      "priceUsd": 0.00012366945731726348
     },
     {
       "rank": 4,
-      "symbol": "喜气洋洋",
-      "name": "XQYY",
-      "address": "0x79da8e49da3c4068c633404947e56c7151ed4444",
-      "network": 56,
-      "marketCapUsd": 55781.89031400533,
-      "holders": 306,
-      "change24h": 1382.7056,
-      "priceUsd": 5.578189031400533e-05
-    },
-    {
-      "rank": 5,
       "symbol": "SAYLORMOON",
       "name": "Saylor Moon",
       "address": "HkybU71JS65BjYd9iMXykkjzhi2xo5uAQD9pAM1EETCH",
       "network": 1399811149,
-      "marketCapUsd": 81860.85067848473,
-      "holders": 264,
-      "change24h": 81.5227,
-      "priceUsd": 8.186095326353546e-05
+      "marketCapUsd": 112814.3205634218,
+      "holders": 315,
+      "change24h": 145.234,
+      "priceUsd": 0.000112814461938239
+    },
+    {
+      "rank": 5,
+      "symbol": "Worgl",
+      "name": "Worgl",
+      "address": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump",
+      "network": 1399811149,
+      "marketCapUsd": 36878.572210115846,
+      "holders": 659,
+      "change24h": 2015.1006,
+      "priceUsd": 3.801685228904126e-05
     },
     {
       "rank": 6,
@@ -66,109 +66,109 @@
       "name": "effective optimism",
       "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
       "network": 1399811149,
-      "marketCapUsd": 61946.99427510586,
-      "holders": 582,
-      "change24h": 2981.6674,
-      "priceUsd": 6.523729185181687e-05
+      "marketCapUsd": 53060.6109538914,
+      "holders": 573,
+      "change24h": 138.9281,
+      "priceUsd": 5.587891072264312e-05
     },
     {
       "rank": 7,
+      "symbol": "DEVILCAT",
+      "name": "Devil Cat",
+      "address": "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump",
+      "network": 1399811149,
+      "marketCapUsd": 34233.83391535431,
+      "holders": 172,
+      "change24h": 45.768,
+      "priceUsd": 3.423387612636731e-05
+    },
+    {
+      "rank": 8,
       "symbol": "katakana",
       "name": "Air Katakana",
       "address": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
       "network": 1399811149,
-      "marketCapUsd": 40835.91773730386,
-      "holders": 707,
-      "change24h": 2443.277,
-      "priceUsd": 4.311738104176101e-05
+      "marketCapUsd": 34493.123595811834,
+      "holders": 711,
+      "change24h": 2268.3952,
+      "priceUsd": 3.642022111437847e-05
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "SBLXI",
       "name": "Super Bowl LXI",
       "address": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump",
       "network": 1399811149,
-      "marketCapUsd": 32699.57977847558,
-      "holders": 212,
-      "change24h": 43.4011,
-      "priceUsd": 3.466532528362105e-05
+      "marketCapUsd": 34759.13133614667,
+      "holders": 204,
+      "change24h": 52.498,
+      "priceUsd": 3.68502803550807e-05
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "CLAWD",
       "name": "Clawd",
       "address": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
       "network": 4663,
-      "marketCapUsd": 119387.1151482075,
-      "holders": 382,
-      "change24h": 113.402,
-      "priceUsd": 0.0001193871151482075
+      "marketCapUsd": 132309.1554140201,
+      "holders": 400,
+      "change24h": 129.3914,
+      "priceUsd": 0.0001323091554140201
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "HOS",
       "name": "HumanityOS",
       "address": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
       "network": 1399811149,
-      "marketCapUsd": 98357.47965145565,
-      "holders": 610,
-      "change24h": 5104.4535,
-      "priceUsd": 0.0001038095385398078
+      "marketCapUsd": 107402.26548131985,
+      "holders": 602,
+      "change24h": 6434.2067,
+      "priceUsd": 0.00011335568639268946
     },
     {
-      "rank": 11,
+      "rank": 12,
       "symbol": "404",
       "name": "404 Protocol",
       "address": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
       "network": 1399811149,
-      "marketCapUsd": 138735.95367817307,
-      "holders": 638,
-      "change24h": 8541.9556,
-      "priceUsd": 0.0001459428502138701
-    },
-    {
-      "rank": 12,
-      "symbol": "善绵绵",
-      "name": "星星人",
-      "address": "0x015dbbef154fefac79f4318ed165f2196625ffff",
-      "network": 56,
-      "marketCapUsd": 108220.2227805756,
-      "holders": 669,
-      "change24h": 98.8428,
-      "priceUsd": 0.0001082202227805756
+      "marketCapUsd": 101152.15627904415,
+      "holders": 653,
+      "change24h": 6614.0111,
+      "priceUsd": 0.00010640669272283276
     },
     {
       "rank": 13,
       "symbol": "善绵绵",
       "name": "星星人",
-      "address": "0x9b972910289fe7e4a6d708773697befc7dbe7777",
+      "address": "0x015dbbef154fefac79f4318ed165f2196625ffff",
       "network": 56,
-      "marketCapUsd": 40491.25545897047,
-      "holders": 556,
-      "change24h": 7.2169,
-      "priceUsd": 4.049125545897047e-05
+      "marketCapUsd": 116731.0839784253,
+      "holders": 677,
+      "change24h": 114.1425,
+      "priceUsd": 0.0001167310839784253
     },
     {
       "rank": 14,
       "symbol": "善绵绵",
-      "name": "善绵绵",
-      "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "name": "星星人",
+      "address": "0x9b972910289fe7e4a6d708773697befc7dbe7777",
       "network": 56,
-      "marketCapUsd": 1425372.0633475352,
-      "holders": 2344,
-      "change24h": 29776.7492,
-      "priceUsd": 0.0014253720633475352
+      "marketCapUsd": 47110.13706079526,
+      "holders": 563,
+      "change24h": 25.0554,
+      "priceUsd": 4.711013706079526e-05
     },
     {
       "rank": 15,
-      "symbol": "TOYS",
-      "name": "Souvenir Toy Drive",
-      "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
-      "network": 1399811149,
-      "marketCapUsd": 115626.4495916534,
-      "holders": 836,
-      "change24h": 154.5055,
-      "priceUsd": 0.0001168987299820967
+      "symbol": "善绵绵",
+      "name": "善绵绵",
+      "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "network": 56,
+      "marketCapUsd": 1373581.0026095156,
+      "holders": 2367,
+      "change24h": 30263.9335,
+      "priceUsd": 0.0013735810026095155
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
