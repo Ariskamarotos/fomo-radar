@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-31T23:15:49.666307Z",
-  "fresh": false,
-  "reason": "http_402",
+  "checkedAt": "2027-01-01T00:15:20.596235Z",
+  "fresh": true,
+  "reason": "fresh",
   "message": "Upstream freshness is mandatory. No stale data was relabeled as current."
 }
