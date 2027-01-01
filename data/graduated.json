@@ -1,31 +1,31 @@
 {
-  "polledAt": "2027-01-01T03:15:17.823850Z",
-  "capturedAt": "2027-01-01T03:12:30.017Z",
+  "polledAt": "2027-01-01T04:15:37.217219Z",
+  "capturedAt": "2027-01-01T04:10:43.072Z",
   "source": "live-fomo",
   "stale": false,
-  "count": 20,
+  "count": 21,
   "tokens": [
     {
       "rank": 1,
-      "symbol": "JackieChan",
-      "name": "Kung Fu Coin",
-      "address": "k3saeQRSusM4JppUcpLijuyPbGPy2DZHprLcpWLpump",
+      "symbol": "AGENT4",
+      "name": "Agent-4",
+      "address": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
       "network": 1399811149,
-      "marketCapUsd": 32938.5259890518,
-      "holders": 969,
-      "change24h": 837.5239,
-      "priceUsd": 3.320389625073293e-05
+      "marketCapUsd": 39292.74737907362,
+      "holders": 4431,
+      "change24h": 1373.173,
+      "priceUsd": 4.090882724537295e-05
     },
     {
       "rank": 2,
-      "symbol": "MOONCOIN",
-      "name": "BINANCE TO THE MOON",
-      "address": "0xca52000000000000000000daad25e5864a497777",
-      "network": 56,
-      "marketCapUsd": 73106.52704736927,
-      "holders": 712,
-      "change24h": 136.2905,
-      "priceUsd": 7.310652704736926e-05
+      "symbol": "Mogwarts",
+      "name": "Clav Riddle",
+      "address": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+      "network": 1399811149,
+      "marketCapUsd": 83751.01901945178,
+      "holders": 901,
+      "change24h": 263.9781,
+      "priceUsd": 8.576085794946816e-05
     },
     {
       "rank": 3,
@@ -33,10 +33,10 @@
       "name": "the curse is lifted",
       "address": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
       "network": 1399811149,
-      "marketCapUsd": 119589.8389756763,
-      "holders": 1528,
-      "change24h": 318.4932,
-      "priceUsd": 0.000122554746377982
+      "marketCapUsd": 351477.2792934931,
+      "holders": 2071,
+      "change24h": 1338.6172,
+      "priceUsd": 0.0003602108634785779
     },
     {
       "rank": 4,
@@ -44,10 +44,10 @@
       "name": "Near is for everyone",
       "address": "DrjNergPdELqmrdBt9MzKU97W3uB7LnGZup8NkQyiJLe",
       "network": 1399811149,
-      "marketCapUsd": 65808.60913133902,
-      "holders": 610,
-      "change24h": 174.6439,
-      "priceUsd": 6.814819781454563e-05
+      "marketCapUsd": 55437.01839353365,
+      "holders": 606,
+      "change24h": 85.0738,
+      "priceUsd": 5.740788242752921e-05
     },
     {
       "rank": 5,
@@ -55,32 +55,32 @@
       "name": "NEO ROBOT",
       "address": "AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump",
       "network": 1399811149,
-      "marketCapUsd": 71007.43591039942,
-      "holders": 175,
-      "change24h": 1020.6814,
-      "priceUsd": 7.169294935525427e-05
+      "marketCapUsd": 58279.21766617459,
+      "holders": 171,
+      "change24h": 1020.6976,
+      "priceUsd": 6.051401634588349e-05
     },
     {
       "rank": 6,
-      "symbol": "SF",
-      "name": "SF RACING",
-      "address": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
-      "network": 1399811149,
-      "marketCapUsd": 213268.9406381738,
-      "holders": 1420,
-      "change24h": 378.3141,
-      "priceUsd": 0.0002193739240417144
+      "symbol": "币安喜羊羊",
+      "name": "扣扣共识群：1105298590",
+      "address": "0xf0ace9fc82ee1c6d792af01d064c0ee0dfc27777",
+      "network": 56,
+      "marketCapUsd": 31496.14535291856,
+      "holders": 16571,
+      "change24h": 619.8007,
+      "priceUsd": 3.167504848415915e-05
     },
     {
       "rank": 7,
       "symbol": "SF",
       "name": "SF RACING",
-      "address": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
+      "address": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
       "network": 1399811149,
-      "marketCapUsd": 63599.23685793671,
-      "holders": 838,
-      "change24h": 160.1402,
-      "priceUsd": 6.543294486843725e-05
+      "marketCapUsd": 186418.6978840874,
+      "holders": 1410,
+      "change24h": 282.0715,
+      "priceUsd": 0.0001917555356845494
     },
     {
       "rank": 8,
@@ -88,10 +88,10 @@
       "name": "Self-Transmitting Disease",
       "address": "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw",
       "network": 1399811149,
-      "marketCapUsd": 54451.93721155732,
-      "holders": 11505,
-      "change24h": 93.0185,
-      "priceUsd": 5.677830825248689e-05
+      "marketCapUsd": 50144.15611822604,
+      "holders": 13232,
+      "change24h": 131.9358,
+      "priceUsd": 5.228837261879443e-05
     },
     {
       "rank": 9,
@@ -99,10 +99,10 @@
       "name": "Optimi",
       "address": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
       "network": 1399811149,
-      "marketCapUsd": 37770.6107117647,
-      "holders": 1112,
-      "change24h": -17.8699,
-      "priceUsd": 3.922042987298965e-05
+      "marketCapUsd": 32948.88647596315,
+      "holders": 1079,
+      "change24h": -28.9076,
+      "priceUsd": 3.421362448399856e-05
     },
     {
       "rank": 10,
@@ -110,10 +110,10 @@
       "name": "Zoltoad AI",
       "address": "4Y86oodM3ef3fL4mrwWVxkgtdzSQS6K2sbD7Dde8pump",
       "network": 1399811149,
-      "marketCapUsd": 40604.78074890842,
-      "holders": 253,
-      "change24h": 74.8723,
-      "priceUsd": 4.190560557745023e-05
+      "marketCapUsd": 41194.72617357106,
+      "holders": 250,
+      "change24h": 77.3928,
+      "priceUsd": 4.251445064007993e-05
     },
     {
       "rank": 11,
@@ -121,10 +121,10 @@
       "name": "leanboy",
       "address": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
       "network": 1399811149,
-      "marketCapUsd": 606793.7112022769,
-      "holders": 4100,
-      "change24h": 2324.6069,
-      "priceUsd": 0.0006579096271925746
+      "marketCapUsd": 441671.2718872368,
+      "holders": 4014,
+      "change24h": 1658.1629,
+      "priceUsd": 0.0004788773787651038
     },
     {
       "rank": 12,
@@ -132,10 +132,10 @@
       "name": "大风起兮云飞扬",
       "address": "0x11036c3cc8263ad0805b3c106e217a4f440c7777",
       "network": 56,
-      "marketCapUsd": 47672.39214107449,
-      "holders": 1947,
-      "change24h": 67.2124,
-      "priceUsd": 6.191219758581102e-05
+      "marketCapUsd": 36954.89431175434,
+      "holders": 1931,
+      "change24h": 29.2006,
+      "priceUsd": 4.812046102962667e-05
     },
     {
       "rank": 13,
@@ -143,10 +143,10 @@
       "name": "The Thunder Dragon",
       "address": "0xca520000000000000000005d9f4c8f525aaa7777",
       "network": 56,
-      "marketCapUsd": 128332.5268100004,
-      "holders": 710,
-      "change24h": 287.6428,
-      "priceUsd": 0.0001283325578670551
+      "marketCapUsd": 212628.9716581764,
+      "holders": 905,
+      "change24h": 531.968,
+      "priceUsd": 0.0002126290231153539
     },
     {
       "rank": 14,
@@ -154,10 +154,10 @@
       "name": "2027第一金凤标",
       "address": "0xcd494c481755d433abf90a25e4e03d4a92707777",
       "network": 56,
-      "marketCapUsd": 49743.82737585777,
-      "holders": 49792,
-      "change24h": 66.0593,
-      "priceUsd": 5.219375588785804e-05
+      "marketCapUsd": 43938.36743821876,
+      "holders": 50519,
+      "change24h": 45.9714,
+      "priceUsd": 4.615599260613606e-05
     },
     {
       "rank": 15,
@@ -165,10 +165,10 @@
       "name": "量子孙悟空",
       "address": "0xca520000000000000000002ed9339e74403a7777",
       "network": 56,
-      "marketCapUsd": 37790.42966257565,
-      "holders": 188,
-      "change24h": -1.2648,
-      "priceUsd": 3.779042966257565e-05
+      "marketCapUsd": 36030.71315903506,
+      "holders": 185,
+      "change24h": -5.8578,
+      "priceUsd": 3.603071315903506e-05
     },
     {
       "rank": 16,
@@ -176,10 +176,10 @@
       "name": "Self Aware Meme",
       "address": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
       "network": 1399811149,
-      "marketCapUsd": 226013.3978027786,
-      "holders": 193842,
-      "change24h": 861.2639,
-      "priceUsd": 0.0002379694145421122
+      "marketCapUsd": 173846.2423169468,
+      "holders": 195458,
+      "change24h": 567.832,
+      "priceUsd": 0.0001830442072052438
     },
     {
       "rank": 17,
@@ -187,43 +187,54 @@
       "name": "蚂蚁发射台",
       "address": "0x2e3a82a26303e0b2a64edb2dfda1b47f3f5d7777",
       "network": 56,
-      "marketCapUsd": 57766.36734903448,
-      "holders": 195091,
-      "change24h": 114.1713,
-      "priceUsd": 6.357321094137423e-05
+      "marketCapUsd": 50246.39663823205,
+      "holders": 199501,
+      "change24h": 109.6073,
+      "priceUsd": 5.555771881229426e-05
     },
     {
       "rank": 18,
+      "symbol": "7777",
+      "name": "7777",
+      "address": "0xc4ce217dfe04392e65ed0ac7bd85d3c8c37a7777",
+      "network": 56,
+      "marketCapUsd": 205404.6448725789,
+      "holders": 5650,
+      "change24h": 5.6859,
+      "priceUsd": 0.0002054046448725789
+    },
+    {
+      "rank": 19,
       "symbol": "faucet",
       "name": "self-replicating faucet",
       "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
       "network": 1399811149,
-      "marketCapUsd": 181371.9929793208,
-      "holders": 247784,
-      "change24h": 668.419,
-      "priceUsd": 0.0001871069169206535
+      "marketCapUsd": 173552.6105810599,
+      "holders": 249102,
+      "change24h": 582.8164,
+      "priceUsd": 0.0001790420974050881
     },
     {
-      "rank": 19,
+      "rank": 20,
       "symbol": "火球",
       "name": "火球",
       "address": "0x966350300ffb8500a4fa33ce4866b93043a17777",
       "network": 56,
-      "marketCapUsd": 151096.2860761714,
-      "holders": 488,
-      "change24h": 382.0795,
-      "priceUsd": 0.0001521508919276724
+      "marketCapUsd": 132262.9598642605,
+      "holders": 495,
+      "change24h": 337.6956,
+      "priceUsd": 0.000133398311698285
     },
     {
-      "rank": 20,
+      "rank": 21,
       "symbol": "火羊",
       "name": "火羊",
       "address": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
       "network": 56,
-      "marketCapUsd": 417520.9498682444,
-      "holders": 860,
-      "change24h": 1141.7907,
-      "priceUsd": 0.0004178805581450472
+      "marketCapUsd": 375180.2177209191,
+      "holders": 864,
+      "change24h": 1034.4336,
+      "priceUsd": 0.0003755033581804043
     }
   ],
   "warning": "Narrative discovery candidates only; no security verification or buy recommendation."
